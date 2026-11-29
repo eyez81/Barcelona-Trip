@@ -127,6 +127,34 @@
         "access": "Liceu כ־5 דקות; כיכר קטלוניה 8–10 דקות",
         "booking": "לפי ההזמנה",
         "about": "מלון מרכזי ליד הרמבלה ולה בוקריה."
+      },
+      "sourceLinks": [
+        {
+          "label": "מלון במפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Hotel+Silken+Ramblas+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-1.webp",
+        "thumbnail": "./images/places/item-1-thumb.webp",
+        "creditKey": "item-1",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3829722,
+        2.170047
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/10678321069",
+        "precision": "place"
       }
     },
     "2": {
@@ -155,6 +183,33 @@
         "access": "Aerobús לכיכר קטלוניה",
         "booking": "לא נדרש בדרך כלל",
         "about": "T-familiar: שמונה נסיעות משותפות, מתקפים לכל נוסע; אינו מכסה תחנות מטרו בשדה. בדקו טרמינל ועלות כרטיס פיזי."
+      },
+      "sourceLinks": [
+        {
+          "label": "תעריפים",
+          "url": "https://www.tmb.cat/en/barcelona-fares-metro-bus/transport-ticket-fares"
+        },
+        {
+          "label": "שעות מטרו",
+          "url": "https://www.tmb.cat/en/barcelona-transport/operating-hours-metro-bus"
+        },
+        {
+          "label": "Aerobús",
+          "url": "https://aerobusbarcelona.es/en/"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-2.webp",
+        "thumbnail": "./images/places/item-2-thumb.webp",
+        "creditKey": "item-2",
+        "illustrative": false,
+        "nearbyPhoto": false
       }
     },
     "3": {
@@ -175,6 +230,25 @@
         "access": "—",
         "booking": "—",
         "about": "6.12 הגעה בערב; 7 ו־9 ימים מלאים; 8 יום משחק; 10 יציאה בבוקר. שקיעה סביב 17:20. בחג חלק מהחנויות סגורות. מטרו בדרך כלל עד חצות בחג, בערב שלפניו עד 02:00; לבדוק הארכה."
+      },
+      "sourceLinks": [
+        {
+          "label": "תחזית רשמית AEMET",
+          "url": "https://www.aemet.es/en/eltiempo/prediccion/municipios/barcelona-id08019"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-3.webp",
+        "thumbnail": "./images/places/item-3-thumb.webp",
+        "creditKey": "item-3",
+        "illustrative": false,
+        "nearbyPhoto": false
       }
     },
     "4": {
@@ -205,12 +279,48 @@
       "text": "09:00 עד יציאה אחרונה מכיכר קטלוניה ב־18:00; כל סיבוב סביב שעתיים ללא עצירות, תדירות כ־10–25 דקות. הדרכה מוקלטת בעברית. כרטיס יום ~€29.70 באינטרנט (€33 בקופה), יומיים ~€39.60 (€44 בקופה); שלושה כרטיסי יום ~€89.10 ללא הנחת גיל. בן 13 בתעריף מבוגר. בדקו תעריף סבא בקנייה. הכרטיס הרגיל ניתן למימוש בתוך 180 יום לפי המפעיל, לא צריך לבחור שעה. מומלץ יום אחד, ורק אם רוצים יום יבש ונעים",
       "fields": {
         "address": "Plaça de Catalunya",
-        "hours": "09:00–18:00 (יציאה אחרונה)",
-        "price": "יום €29.70 אונליין / €33 בקופה; יומיים €39.60 / €44; שלושה ליום כ־€89.10",
-        "duration": "כשעתיים לקו; כל 10–25 דקות",
+        "hours": "09:00–18:00; יציאה אחרונה מכיכר קטלוניה ב־18:00",
+        "price": "מחיר עדכני: יש לבדוק באתר הרשמי. גיל 13 בתעריף מבוגר; הנחת אזרח ותיק מעל גיל 65 בהתאם לתנאים.",
+        "duration": "כשעתיים לכל קו; תדירות 10–25 דקות",
         "access": "8–10 דקות מהמלון",
         "booking": "גמיש; לפי המפעיל מימוש בתוך 180 יום",
         "about": "שני קווים בכרטיס אחד, הדרכה בעברית. גיל 13 כמבוגר; לבדוק הנחת סבא. מומלץ ביום יבש."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים ותנאים",
+          "url": "https://www.barcelonabusturistic.cat/en/fares-and-prices"
+        },
+        {
+          "label": "שעות",
+          "url": "https://www.barcelonabusturistic.cat/en/timetables"
+        },
+        {
+          "label": "שיבושים",
+          "url": "https://www.barcelonabusturistic.cat/en/service-information"
+        },
+        {
+          "label": "תחנת התחלה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Barcelona+Bus+Turistic+Placa+Catalunya"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.barcelonabusturistic.cat/en/fares-and-prices",
+        "verifiedFields": [
+          "hours",
+          "duration",
+          "childAgeBand",
+          "priceCategories"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-4.webp",
+        "thumbnail": "./images/places/item-4-thumb.webp",
+        "creditKey": "item-4",
+        "illustrative": false,
+        "nearbyPhoto": false
       }
     },
     "5": {
@@ -225,12 +335,35 @@
       "text": "סדר התחנות לפי האתר ב־29.11: Catalunya → Casa Batlló → Sant Antoni → CaixaForum → Poble Espanyol → MNAC → Anella Olímpica → Fundació Joan Miró → Telefèric → Miramar → World Trade Center → La Rambla–Colom → Barceloneta → Port Olímpic–Zoo → Bogatell → Nova Mar Bella → Fòrum → Diagonal Mar → Poblenou → Torre Glòries (חלופה Badajoz 160) → Sagrada Família → Arc de Triomf → Catalunya. תחנת כיכר אספניה אינה ברשימה הנוכחית. ירידה ב־CaixaForum נוחה לכיכר ולמזרקה; חזרו לאותה תחנה כדי להגיע לארמון ללא טיפוס. מומלצות 3–4 ירידות: CaixaForum, MNAC, Miramar, Sagrada Família. שאר התחנות לפי כוח וזמן. המסלול חד־כיווני; לא ניתן לקפוץ לתחנה קודמת בלי סיבוב או תחבורה אחרת. אין צורך לרדת בנמל ביום האוטובוס אם מתכננים לטייל שם בנפרד",
       "fields": {
         "address": "Plaça de Catalunya",
-        "hours": "09:00–18:00",
+        "hours": "09:00–18:00; יציאה אחרונה מכיכר קטלוניה ב־18:00",
         "price": "כלול בכרטיס",
-        "duration": "כשעתיים ללא ירידות",
+        "duration": "כשעתיים לכל קו; תדירות 10–25 דקות",
         "access": "כיכר קטלוניה",
         "booking": "ראו כרטיס משותף",
         "about": "מומלץ לרדת ב־CaixaForum, MNAC, Miramar וסגרדה פמיליה. מסלול חד־כיווני; תחנת כיכר אספניה אינה ברשימה הנוכחית."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה ותחנות רשמיות",
+          "url": "https://www.barcelonabusturistic.cat/en/red-route"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.barcelonabusturistic.cat/en/timetables",
+        "verifiedFields": [
+          "hours",
+          "duration",
+          "childAgeBand"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-4.webp",
+        "thumbnail": "./images/places/item-4-thumb.webp",
+        "creditKey": "item-5",
+        "illustrative": false,
+        "nearbyPhoto": false
       }
     },
     "6": {
@@ -245,12 +378,35 @@
       "text": "Catalunya → Casa Batlló → La Pedrera → Sant Pau → Park Güell → Tibidabo/Plaça Kennedy → Sarrià → Monestir de Pedralbes → Palau Reial/Pavellons Güell → Futbol Club Barcelona → Les Corts → Francesc Macià → Eixample → Sant Antoni → Catalunya. סגרדה פמיליה במסלול האדום ברשימה הנוכחית. הבחירה שלכם: סיבוב מלא בישיבה, בלי ירידות, אלא אם מחליטים אחרת. בתחנת הקבוצה עלולים להיות שיבושים בימי משחק או עבודות; בדקו באפליקציית Hola Barcelona. אם שני המסלולים באותו יום: התחילו באדום, השאירו זמן לכחול לפני היציאה האחרונה",
       "fields": {
         "address": "Plaça de Catalunya",
-        "hours": "09:00–18:00",
+        "hours": "09:00–18:00; יציאה אחרונה מכיכר קטלוניה ב־18:00",
         "price": "כלול בכרטיס",
-        "duration": "כשעתיים",
+        "duration": "כשעתיים לכל קו; תדירות 10–25 דקות",
         "access": "כיכר קטלוניה",
         "booking": "ראו כרטיס משותף",
         "about": "מומלץ סיבוב מלא בישיבה אחרי הקו האדום. בדקו שיבושים באזור האצטדיון."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה ותחנות רשמיות",
+          "url": "https://www.barcelonabusturistic.cat/en/blue-route"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.barcelonabusturistic.cat/en/timetables",
+        "verifiedFields": [
+          "hours",
+          "duration",
+          "childAgeBand"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-4.webp",
+        "thumbnail": "./images/places/item-4-thumb.webp",
+        "creditKey": "item-6",
+        "illustrative": false,
+        "nearbyPhoto": false
       }
     },
     "7": {
@@ -271,7 +427,7 @@
         ],
         [
           "מפת כניסות",
-          "https://www.fcbarcelona.com/en/tickets/football/getting-to-the-stadium"
+          "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day"
         ],
         [
           "ניווט בתחבורה ציבורית",
@@ -281,12 +437,65 @@
       "text": "ברצלונה נגד מנצ'סטר סיטי, שלישי 8.12.2026, 21:00 מקומי (22:00 בישראל), ליגת האלופות. כתובת Carrer d’Arístides Maillol, 08028 Barcelona. · · .\nמהמלון: Liceu, קו L3 לכיוון Zona Universitària, ירידה Les Corts או Palau Reial בהתאם לשער; הליכה כ־10–20 דקות. זמן כולל ~35–50 דקות לפני עומסים. רצוי לצאת סביב 18:30 ולהגיע כשעה וחצי–שעתיים לפני שריקת הפתיחה. כרטיס מטרו בודד €2.90. החזור צפוף; המשחק צפוי להסתיים סביב 23:00, בדקו מראש הארכת מטרו או מסלול Nitbus ומונית. אל תסמכו על אוטובוס התיירים בערב. שמרו כרטיסים דיגיטליים ופרטי שער, תעודות וטלפון טעון; פעלו לפי כללי הכניסה הרשמיים",
       "fields": {
         "address": "Carrer d’Arístides Maillol, 08028",
-        "hours": "8.12 בשעה 21:00 (22:00 בישראל)",
+        "hours": "8.12.2026, 21:00 (שעון ברצלונה)",
         "price": "מטרו €2.90 לאדם; משחק לפי הכרטיס",
         "duration": "35–50 דקות להגעה לפני עומסים",
         "access": "Liceu בקו L3 לכיוון Zona Universitària; ירידה Les Corts או Palau Reial לפי השער; 10–20 דקות הליכה",
         "booking": "כרטיס משחק חובה",
-        "about": "ברצלונה מול מנצ׳סטר סיטי. לצאת סביב 18:30, להגיע 90–120 דקות מראש. סיום סביב 23:00; לבדוק מטרו לילה, Nitbus או מונית. לשמור כרטיסים ופרטי שער."
+        "about": "FC Barcelona מול Manchester City, ליגת האלופות, Spotify Camp Nou. יש לבדוק את השער המופיע בכרטיס ולהגיע מוקדם."
+      },
+      "sourceLinks": [
+        {
+          "label": "משחק רשמי",
+          "url": "https://www.fcbarcelona.com/en/tickets/football/"
+        },
+        {
+          "label": "הגעה ביום משחק",
+          "url": "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day"
+        },
+        {
+          "label": "מפת כניסות",
+          "url": "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day"
+        },
+        {
+          "label": "ניווט בתחבורה ציבורית",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Spotify+Camp+Nou+Barcelona&travelmode=transit"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+        "verifiedFields": [
+          "date",
+          "opponent",
+          "kickoff",
+          "stadium"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-7.webp",
+        "thumbnail": "./images/places/item-7-thumb.webp",
+        "creditKey": "item-7",
+        "illustrative": false,
+        "nearbyPhoto": false,
+        "archival": true
+      },
+      "coordinates": [
+        41.3808806,
+        2.1228182
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/34607291",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 71,
+        "meters": 5314,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1228182,41.3808806?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
       }
     },
     "8": {
@@ -319,6 +528,67 @@
         "access": "כמו ההגעה לקאמפ נואו",
         "booking": "מומלץ להזמין שעה",
         "about": "גביעים, היסטוריה וחוויה דיגיטלית. לא כל כרטיס כולל יציע או מגרש."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים רשמיים",
+          "url": "https://www.fcbarcelona.com/en/entradas/camp-nou-experience/visitas-museo-barca"
+        },
+        {
+          "label": "שעות",
+          "url": "https://www.fcbarcelona.com/en/tickets/camp-nou-experience/practical-information"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Barca+Immersive+Tour+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.fcbarcelona.com/en/tickets/camp-nou-experience/practical-information",
+        "verifiedFields": [
+          "hours",
+          "matchDayHours",
+          "lastEntry"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-8.webp",
+        "thumbnail": "./images/places/item-8-thumb.webp",
+        "creditKey": "item-8",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "10:00",
+          "18:00"
+        ],
+        "2026-12-08": [
+          "10:00",
+          "15:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "18:00"
+        ]
+      },
+      "coordinates": [
+        41.3808806,
+        2.1228182
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/34607291",
+        "precision": "stadium complex"
+      },
+      "walkFromHotel": {
+        "minutes": 71,
+        "meters": 5314,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1228182,41.3808806?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
       }
     },
     "9": {
@@ -339,7 +609,7 @@
         ],
         [
           "לוח רשמי",
-          "https://guia.barcelona.cat/es/detall/horari-il-luminacio-font-magica-fonts-de-montjuic_99400787700.html"
+          "https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain"
         ]
       ],
       "text": "כתובת CaixaForum: Av. de Francesc Ferrer i Guàrdia 6–8. תחנת האוטובוס האדום CaixaForum סמוכה למזרקה (~3–5 דקות), לכיכר אספניה (~7–10 דקות) ולקניון Arenas. מהמלון: L3 ל־Espanya או הליכה ~30 דקות. שדרת Reina Maria Cristina מובילה מהכיכר אל המזרקה והארמון. חינם בחוץ. · . מופע החורף חמישי–שבת 20:00 ו־20:30 בלבד לפי העירייה; אין מופע מתוכנן ב־6–9 בדצמבר. . אין צורך בכרטיס. אפשר לראות גם בלי מופע",
@@ -351,6 +621,62 @@
         "access": "קו אדום CaixaForum; למזרקה 3–5 דקות, לכיכר 7–10 דקות; או L3 Espanya",
         "booking": "לא",
         "about": "שדרה, מזרקת הקסם וכיכר אספניה. מהמלון כ־30 דקות הליכה. מופע חורף לפי המדריך חמישי–שבת 20:00 ו־20:30."
+      },
+      "sourceLinks": [
+        {
+          "label": "תחנה",
+          "url": "https://www.barcelonabusturistic.cat/en/red-route/caixaforum-pavello-mies-van-der-rohe-stop"
+        },
+        {
+          "label": "מזרקה במפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Font+Magica+Montjuic+Barcelona"
+        },
+        {
+          "label": "לוח רשמי",
+          "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-9.webp",
+        "thumbnail": "./images/places/item-9-thumb.webp",
+        "creditKey": "item-9",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3714823,
+        2.1497204
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/217475661",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 32,
+        "meters": 2374,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1497204,41.3714823?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 45,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "10": {
@@ -373,12 +699,78 @@
       "text": "Palau Nacional, Parc de Montjuïc. תצפית על כיכר אספניה, המזרקה והעיר. תחנת MNAC במסלול האדום חוסכת טיפוס. בחוץ חינם, 20–40 דקות; ירידה לכיכר דרך מדרגות כ־15 דקות, חזרה בעלייה. מוזיאון אמנות בפנים ~€12; שני לרוב סגור, חגים לפי לוח; בחורף בדרך כלל ג׳–ש׳ 10:00–18:00 וחג/א׳ 10:00–15:00. · . עבורכם התצפית מספיקה",
       "fields": {
         "address": "Palau Nacional, Parc de Montjuïc",
-        "hours": "בחוץ באור יום; מוזיאון: שני לרוב סגור; ג׳–ש׳ 10:00–18:00, חג/א׳ 10:00–15:00 (לבדוק)",
-        "price": "בחוץ חינם; מוזיאון כ־€12",
+        "hours": "7.12: סגור (יום שני); 8.12: 10:00–15:00 (חג); 9.12: 10:00–18:00",
+        "price": "כניסה כללית €12; תצפית מבחוץ ללא כרטיס. הנחות לפי תנאי המוזיאון.",
         "duration": "20–40 דקות בחוץ",
         "access": "תחנת MNAC בקו האדום; לכיכר כ־15 דקות בירידה, חזרה בעלייה",
         "booking": "לא לתצפית",
         "about": "תצפית על כיכר אספניה, המזרקה והעיר. עבורכם התצפית מספיקה."
+      },
+      "sourceLinks": [
+        {
+          "label": "שעות וכרטיסים",
+          "url": "https://www.museunacional.cat/en"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=MNAC+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.museunacional.cat/en/opening-hours-and-prices",
+        "verifiedFields": [
+          "hours",
+          "generalAdmission"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-10.webp",
+        "thumbnail": "./images/places/item-10-thumb.webp",
+        "creditKey": "item-10",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3686024,
+        2.1534616
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/14075577293",
+        "precision": "place"
+      },
+      "hoursByDate": {
+        "2026-12-07": null,
+        "2026-12-08": [
+          "10:00",
+          "15:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "18:00"
+        ]
+      },
+      "walkFromHotel": {
+        "minutes": 32,
+        "meters": 2419,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1534616,41.3686024?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": true,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "11": {
@@ -407,6 +799,58 @@
         "access": "כיכר אספניה",
         "booking": "לא",
         "about": "זירת שוורים לשעבר, גג עגול עם מסעדות ותצפית."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://www.arenasdebarcelona.com/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Arenas+de+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-11.webp",
+        "thumbnail": "./images/places/item-11-thumb.webp",
+        "creditKey": "item-11",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3762958,
+        2.1493046
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/1105997329",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 30,
+        "meters": 2211,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1493046,41.3762958?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 45,
+        "travelFromHotelMinutes": 20,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "12": {
@@ -435,6 +879,58 @@
         "access": "קו אדום Miramar; הליכה מהמלון 35–45 דקות בעלייה; לארמון 25–35 דקות בעליות",
         "booking": "לא",
         "about": "תצפית לנמל ולרכבל הנמל. זיהוי משוער של מקום הצילום ב־2013 ליד Serenitat, לא אומת בשטח. עדיף לבקר אחרי הארמון באוטובוס."
+      },
+      "sourceLinks": [
+        {
+          "label": "תחנה",
+          "url": "https://www.barcelonabusturistic.cat/en/red-route/miramar-jardins-costa-i-llobera-stop"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Placa+de+l%27Armada+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-12.webp",
+        "thumbnail": "./images/places/item-12-thumb.webp",
+        "creditKey": "item-12",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3703975,
+        2.1720136
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/118706418",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 30,
+        "meters": 2237,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1720136,41.3703975?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": true,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "13": {
@@ -461,12 +957,85 @@
       "text": "Avinguda de Miramar 30. רכבל עולה למבצר, לא לארמון ולא לתצפית מיראמר. 7–9.12 לפי עונת חורף 10:00–18:00; כניסה אחרונה 15 דקות לפני סגירה (20 דקות למסלול מלא). הלוך־חזור ~€17.10 אונליין/€19 בקופה, בן 13 בתעריף מבוגר, ~€51.30 לשלושה באינטרנט. כרטיס מקוון בתוקף 90 יום; עדיף להחליט לפי ראות ורוח. מהמלון: Liceu → Paral·lel ב־L3, מעבר ל־Funicular בתוך התחנה → רכבל נפרד בתשלום. רכבת ההר בחורף 07:30–20:00 בימי חול, 09:00–20:00 בחג; אפשר גם אוטובוס 55/150 או מונית. ~20–30 דקות עד התחנה",
       "fields": {
         "address": "Avinguda de Miramar 30",
-        "hours": "7–9.12: 10:00–18:00; כניסה אחרונה 15–20 דקות לפני סגירה",
-        "price": "€17.10 אונליין / €19 בקופה; כ־€51.30 לשלושה אונליין",
+        "hours": "7–9.12: 10:00–18:00; כניסה אחרונה 15 דקות לפני סגירה",
+        "price": "מחיר עדכני באתר הרשמי; גיל 13 בתעריף מבוגר (הנחת ילד עד גיל 12).",
         "duration": "20–30 דקות הגעה לתחנה",
         "access": "Liceu → Paral·lel בקו L3 → Funicular → רכבל; או אוטובוס 55/150",
         "booking": "גמיש לפי מזג האוויר; כרטיס מקוון 90 יום",
         "about": "רכבל למבצר, לא לארמון. רכבת ההר בחורף 07:30–20:00 בימי חול, 09:00–20:00 בחג."
+      },
+      "sourceLinks": [
+        {
+          "label": "מחיר וקנייה",
+          "url": "https://www.telefericdemontjuic.cat/en/teleferic-fares-and-prices"
+        },
+        {
+          "label": "שעות",
+          "url": "https://www.telefericdemontjuic.cat/en/teleferic-timetables-seasons"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Teleferic+de+Montjuic+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.telefericdemontjuic.cat/en/teleferic-timetables-seasons",
+        "verifiedFields": [
+          "hours",
+          "childAgeBand"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-13.webp",
+        "thumbnail": "./images/places/item-13-thumb.webp",
+        "creditKey": "item-13",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3676503,
+        2.1672264
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/935146157",
+        "precision": "place"
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "10:00",
+          "18:00"
+        ],
+        "2026-12-08": [
+          "10:00",
+          "18:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "18:00"
+        ]
+      },
+      "walkFromHotel": {
+        "minutes": 32,
+        "meters": 2373,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1672264,41.3676503?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 75,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": true,
+        "stairs": true,
+        "freeOption": false,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "14": {
@@ -495,6 +1064,58 @@
         "access": "רכבל או אוטובוס 150",
         "booking": "לא צוין צורך מראש",
         "about": "מבצר ותצפית היקפית. חלק מהשטחים סביבו חינם."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://ajuntament.barcelona.cat/castelldemontjuic/en"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Castell+de+Montjuic"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-14.webp",
+        "thumbnail": "./images/places/item-14-thumb.webp",
+        "creditKey": "item-14",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3633756,
+        2.1661443
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/19658818",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 39,
+        "meters": 2929,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1661443,41.3633756?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 50,
+        "travelFromHotelMinutes": 35,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": true,
+        "stairs": true,
+        "freeOption": false,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "15": {
@@ -522,6 +1143,58 @@
         "access": "קו אדום Anella Olímpica",
         "booking": "לא לתצפית מבחוץ",
         "about": "אצטדיון אולימפיאדת 1992 ששימש את בארסה בשיפוץ."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://estadiolimpic.barcelona/en"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Estadi+Olimpic+Lluis+Companys"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-15.webp",
+        "thumbnail": "./images/places/item-15-thumb.webp",
+        "creditKey": "item-15",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.36472,
+        2.1556451
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/35764760",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 35,
+        "meters": 2613,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1556451,41.36472?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 40,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": true,
+        "stairs": true,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "16": {
@@ -549,6 +1222,58 @@
         "access": "תחנות הנמל ומיראמר",
         "booking": "לפי מזג האוויר",
         "about": "רכבל מעל המים, שונה מרכבל מונז׳ואיק."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://www.telefericodebarcelona.com/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Teleferic+del+Port+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-16.webp",
+        "thumbnail": "./images/places/item-16-thumb.webp",
+        "creditKey": "item-16",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3731647,
+        2.1878087
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/126760606",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 35,
+        "meters": 2638,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1878087,41.3731647?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 75,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "17": {
@@ -579,12 +1304,90 @@
       "text": "Carrer d’Isaac Newton 26. ניסויים אינטראקטיביים, פיזיקה, יער מוצף טרופי, טבע ופלנטריום. 7, 8 (חג) ו־9.12: 10:00–20:00 לפי האתר הרשמי. מבוגר €8, מתחת לגיל 16 חינם, לכן €16 לשלושתכם לפני הנחות נוספות. הפלנטריום/סדנאות נפרדים; תערוכת 3CLIPSE מתקיימת עד 21.12, שפה ושעות לבדוק בהזמנה. 2–3 שעות לפחות. מומלץ מאוד, במיוחד ביום גשום. מהמלון: הליכה לכיכר קטלוניה, FGC קו L7 ל־Av. Tibidabo, ואז ~12–18 דקות בעלייה; לחלופין מונית ~€12–20 לכיוון, 20–30 דקות. תחנת Tibidabo/Plaça Kennedy במסלול הכחול קרובה אך עדיף לבקר ביום ללא אוטובוס. אין הכרח להזמין ימים מראש אם גמישים, מומלץ כרטיס מקוון בחג ופעילויות מיוחדות מראש",
       "fields": {
         "address": "Carrer d’Isaac Newton 26",
-        "hours": "7–9.12 כולל חג: 10:00–20:00",
-        "price": "מבוגר €8; עד גיל 16 חינם; €16 לשלושתכם; פלנטריום בנפרד",
+        "hours": "7–9.12: 10:00–20:00, גם בחג",
+        "price": "€8 למבוגר; מתחת לגיל 16 חינם. שני מבוגרים וילד בן 13: €16, ללא פעילויות בתשלום נפרד.",
         "duration": "2–3 שעות",
         "access": "FGC L7 מכיכר קטלוניה ל־Av. Tibidabo ואז 12–18 דקות בעלייה; מונית €12–20, 20–30 דקות",
         "booking": "גמיש; מומלץ אונליין בחג ולפעילויות מיוחדות מראש",
         "about": "ניסויים, פיזיקה, יער טרופי ופלנטריום. תערוכת 3CLIPSE עד 21.12; לבדוק שפה ושעות. מתאים מאוד לגשם."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים",
+          "url": "https://tickets.cosmocaixa.org/cosmocaixabarcelona/es_ES/entradas/evento/16004"
+        },
+        {
+          "label": "שעות ומחירים",
+          "url": "https://cosmocaixa.org/es/info-centro"
+        },
+        {
+          "label": "פלנטריום",
+          "url": "https://cosmocaixa.org/es/p/planetario"
+        },
+        {
+          "label": "ניווט",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=CosmoCaixa+Barcelona&travelmode=transit"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://cosmocaixa.org/es/info-centro",
+        "verifiedFields": [
+          "hours",
+          "generalAdmission",
+          "under16Free"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-17.webp",
+        "thumbnail": "./images/places/item-17-thumb.webp",
+        "creditKey": "item-17",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.4124532,
+        2.1316655
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/248742203",
+        "precision": "place"
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "10:00",
+          "20:00"
+        ],
+        "2026-12-08": [
+          "10:00",
+          "20:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "20:00"
+        ]
+      },
+      "walkFromHotel": {
+        "minutes": 67,
+        "meters": 5018,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1316655,41.4124532?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 120,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "18": {
@@ -621,6 +1424,66 @@
         "access": "12–15 דקות הליכה מהמלון",
         "booking": "ערב קודם או באותו יום לפי זמינות",
         "about": "דמויות כדורגל, קולנוע ומוזיקה. לידו בית קפה El Bosc de les Fades המעוצב כיער."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים",
+          "url": "https://tickets.museocerabcn.com/"
+        },
+        {
+          "label": "אתר",
+          "url": "https://www.museocerabcn.com/en/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Museu+de+Cera+Barcelona"
+        },
+        {
+          "label": "מפה לבית הקפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=El+Bosc+de+les+Fades+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-18.webp",
+        "thumbnail": "./images/places/item-18-thumb.webp",
+        "creditKey": "item-18",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3774051,
+        2.1772696
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/166566543",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 14,
+        "meters": 1018,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1772696,41.3774051?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 75,
+        "travelFromHotelMinutes": 14,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "19": {
@@ -646,12 +1509,87 @@
       "text": "Moll d’Espanya del Port Vell. מנהרת כרישים, דגים וים. 25–30 דקות הליכה ישירה מהמלון; 90–120 דקות ביקור. מחיר רשמי €31 מגיל 11 (גם בן 13), €26 מעל 65, סה״כ €93 או €88 עם סבא זכאי. Flexiticket €36/€31 לגיל המבוגר, תוקף 90 יום. פתיחה בדרך כלל 10:00, שעת סגירה בתאריך המדויק לא חולצה מלוח האתר; כניסה אחרונה שעה לפני סגירה. הזמנת שעה מקוונת מומלצת, במיוחד בחג, אפשר לבחור יום לפי מזג אוויר. · · . אם צריך לבחור רק מוזיאון אחד, המדע משתלם יותר; שעווה מתאימה לביקור קצר",
       "fields": {
         "address": "Moll d’Espanya del Port Vell",
-        "hours": "פתיחה בדרך כלל 10:00; סגירה לבדוק; כניסה אחרונה שעה לפני סגירה",
-        "price": "€31 מגיל 11; €26 מעל 65; €93 או €88 לשלושה; Flexiticket €36/€31",
+        "hours": "7–8.12: 10:00–20:00; 9.12: 10:00–19:00",
+        "price": "€31 מגיל 11; €26 לאזרחים ותיקים מעל גיל 65. לילד בן 13 תעריף כללי.",
         "duration": "90–120 דקות",
         "access": "25–30 דקות הליכה מהמלון",
         "booking": "מומלץ להזמין שעה, במיוחד בחג",
         "about": "מנהרת כרישים ודגים. כרטיס גמיש בתוקף 90 יום. מוזיאון המדע משתלם יותר."
+      },
+      "sourceLinks": [
+        {
+          "label": "מחירים וכרטיסים",
+          "url": "https://www.aquariumbcn.com/en/plan-your-visit/prices/"
+        },
+        {
+          "label": "שעות",
+          "url": "https://www.aquariumbcn.com/en/plan-your-visit/opening-hours/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Aquarium+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.aquariumbcn.com/en/plan-your-visit/opening-hours/",
+        "verifiedFields": [
+          "hours",
+          "generalAdmission",
+          "seniorAdmission",
+          "childAgeBand"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-19.webp",
+        "thumbnail": "./images/places/item-19-thumb.webp",
+        "creditKey": "item-19",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3768486,
+        2.1844128
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/646565236",
+        "precision": "place"
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "10:00",
+          "20:00"
+        ],
+        "2026-12-08": [
+          "10:00",
+          "20:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "19:00"
+        ]
+      },
+      "walkFromHotel": {
+        "minutes": 24,
+        "meters": 1817,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1844128,41.3768486?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 100,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "20": {
@@ -684,6 +1622,50 @@
         "access": "Paradox 10–15 דקות; Big Fun 5 דקות מהמלון",
         "booking": "לבדוק זמינות",
         "about": "אשליות אופטיות וחדרי צילום. חלופות משניות; שעות חג לא אומתו."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים ושעות",
+          "url": "https://paradoxmuseumbarcelona.com/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Paradox+Museum+Barcelona"
+        },
+        {
+          "label": "אתר",
+          "url": "https://bigfunmuseum.com/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Big+Fun+Museum+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-17.webp",
+        "thumbnail": "./images/places/item-17-thumb.webp",
+        "creditKey": "item-20",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "21": {
@@ -716,6 +1698,70 @@
         "access": "15–20 דקות מהמלון",
         "booking": "לפנים להזמין שעה; למופע לא",
         "about": "חזית צבעונית ומופע מוזיקה ותאורה 26.11–6.1. לבדוק הנחת גיל 13."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים",
+          "url": "https://www.casabatllo.es/en/online-tickets/"
+        },
+        {
+          "label": "מופע",
+          "url": "https://www.casabatllo.es/en/news/casa-batllo-switches-on-its-traditional-christmas-lights-for-the-holiday-season/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Casa+Batllo+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://www.casabatllo.es/en/news/casa-batllo-switches-on-its-traditional-christmas-lights-for-the-holiday-season/",
+        "verifiedFields": [
+          "christmasLights"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-21.webp",
+        "thumbnail": "./images/places/item-21-thumb.webp",
+        "creditKey": "item-21",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3915446,
+        2.1646961
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/9427554",
+        "precision": "place"
+      },
+      "christmasLights": {
+        "dates": "26.11.2026–6.1.2027",
+        "hours": "18:30–21:30, כל חצי שעה לפי הפרסום",
+        "source": "https://www.casabatllo.es/en/news/casa-batllo-switches-on-its-traditional-christmas-lights-for-the-holiday-season/",
+        "verifiedOn": "2026-11-29"
+      },
+      "walkFromHotel": {
+        "minutes": 17,
+        "meters": 1307,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1646961,41.3915446?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 17,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "22": {
@@ -747,6 +1793,62 @@
         "access": "25 דקות מהמלון; 6–8 דקות מקאזה באטיו",
         "booking": "מומלץ כרטיס מתוזמן לפנים",
         "about": "חזית גלית וגג עם ארובות מיוחדות. מספיק מבחוץ אם אינכם חובבי אדריכלות."
+      },
+      "sourceLinks": [
+        {
+          "label": "שעות",
+          "url": "https://www.lapedrera.com/en/practical-information/"
+        },
+        {
+          "label": "כרטיסים",
+          "url": "https://www.lapedrera.com/en/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=La+Pedrera+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-22.webp",
+        "thumbnail": "./images/places/item-22-thumb.webp",
+        "creditKey": "item-22",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3953996,
+        2.1617621
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/8974896",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 24,
+        "meters": 1778,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1617621,41.3953996?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 24,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "23": {
@@ -773,6 +1875,58 @@
         "access": "צמוד לקאזה באטיו",
         "booking": "לבדוק אם נכנסים",
         "about": "חזית מודרניסטית; ראו גם Casa Lleó Morera במספר 35 מבחוץ."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://amatller.org/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Casa+Amatller+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-23.webp",
+        "thumbnail": "./images/places/item-23-thumb.webp",
+        "creditKey": "item-23",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3913381,
+        2.1646811
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/9427552",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 17,
+        "meters": 1286,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1646811,41.3913381?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 25,
+        "travelFromHotelMinutes": 17,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "24": {
@@ -794,12 +1948,80 @@
       "text": "Carrer de Mallorca 401. קו אדום; מהמלון ~30–45 דקות הליכה או מטרו L3 ל־Diagonal והחלפה ל־L5. מבחוץ חינם, כ־30 דקות; פארק Plaça de Gaudí מעבר לכביש לתמונה. בפנים אור צבעוני ואדריכלות מרשימה; מחיר רגיל €26, מתחת 30 €24, גיל ותיק זכאי €21. יחד €76 או €71 עם הנחת סבא. שעות חורף בדרך כלל ב׳–ש׳ 09:00–18:00, א׳ 10:30–18:00; חג לבדוק בלוח. 60–90 דקות. להזמין מראש אם נכנסים, אין צורך אם רק מבחוץ",
       "fields": {
         "address": "Carrer de Mallorca 401",
-        "hours": "חורף ב׳–ש׳ 09:00–18:00, א׳ 10:30–18:00; חג לבדוק",
+        "hours": "09:00–18:00 ב־7–9.12 (שעות חורף; כניסה פנימה לפי כרטיס)",
         "price": "בחוץ חינם; בפנים €26, מתחת 30 €24, ותיק €21; יחד €76 או €71",
         "duration": "30 דקות בחוץ; 60–90 בפנים",
         "access": "קו אדום; או L3 ל־Diagonal והחלפה L5; הליכה 30–45 דקות",
         "booking": "מראש לפנים בלבד",
         "about": "כנסייה מרשימה ואור צבעוני. צילום מומלץ מפארק Plaça de Gaudí."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים רשמיים",
+          "url": "https://sagradafamilia.org/en/sagrada-familia-ticket"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://sagradafamilia.org/en/schedules-how-to-get",
+        "verifiedFields": [
+          "hours"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-24.webp",
+        "thumbnail": "./images/places/item-24-thumb.webp",
+        "creditKey": "item-24",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.4035046,
+        2.1744283
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/9194723",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 41,
+        "meters": 3078,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1744283,41.4035046?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "09:00",
+          "18:00"
+        ],
+        "2026-12-08": [
+          "09:00",
+          "18:00"
+        ],
+        "2026-12-09": [
+          "09:00",
+          "18:00"
+        ]
       }
     },
     "25": {
@@ -821,12 +2043,83 @@
       "text": "Carrer d’Olot, Gràcia. פסיפסים, תצפית וגאודי, עליות ומדרגות. מחיר רגיל €18, 13 בתעריף רגיל, הנחת מבוגרים זכאים לבדוק. שעות כניסה לתכנון 09:30–17:30, כרטיס לפי שעה מראש. 90–120 דקות. תחנה בכחול ומשם הליכה בעלייה; מונית לכניסה נוחה יותר. עדיפות נמוכה עבורכם",
       "fields": {
         "address": "Carrer d’Olot, Gràcia",
-        "hours": "09:30–17:30 לתכנון",
-        "price": "€18; גיל 13 רגיל; הנחת ותיק לבדוק",
+        "hours": "09:30–17:30 בחלונות כניסה לתיירים; הגעה לפי מועד הכרטיס",
+        "price": "כרטיס רגיל €18; גיל 7–12 €13.50; גיל 13 בתעריף רגיל; מעל 65 €13.50 לפי זכאות.",
         "duration": "90–120 דקות",
         "access": "קו כחול ואז עלייה; מונית נוחה יותר",
         "booking": "מראש לפי שעה",
         "about": "פסיפסים ותצפיות, הרבה מדרגות ועליות. עדיפות נמוכה עבורכם."
+      },
+      "sourceLinks": [
+        {
+          "label": "כרטיסים",
+          "url": "https://parkguell.barcelona/en"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Park+Guell+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://parkguell.barcelona/en/planning-your-visit/prices-and-times",
+        "verifiedFields": [
+          "hours",
+          "generalAdmission",
+          "childAgeBand",
+          "seniorAdmission"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-25.webp",
+        "thumbnail": "./images/places/item-25-thumb.webp",
+        "creditKey": "item-25",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.4142348,
+        2.1524576
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/66713401",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 64,
+        "meters": 4778,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1524576,41.4142348?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 90,
+        "travelFromHotelMinutes": 45,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": true,
+        "stairs": true,
+        "freeOption": false,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "09:30",
+          "17:30"
+        ],
+        "2026-12-08": [
+          "09:30",
+          "17:30"
+        ],
+        "2026-12-09": [
+          "09:30",
+          "17:30"
+        ]
       }
     },
     "26": {
@@ -849,12 +2142,85 @@
       "text": "Carrer de Sant Antoni Maria Claret 167. בית חולים היסטורי צבעוני, תחנה בכחול, כ־10–15 דקות הליכה מסגרדה. בחוץ חינם; ביקור פנים ~€17–20. מופע אורות עונתי Els Llums de Sant Pau עשוי להתאים למשפחה; יש לבדוק תאריכים ושעות ספציפיים לפני רכישה",
       "fields": {
         "address": "Carrer de Sant Antoni Maria Claret 167",
-        "hours": "לבדוק באתר",
+        "hours": "09:30–17:00 בנובמבר–מרץ; כניסה אחרונה 30 דקות לפני סגירה",
         "price": "בחוץ חינם; פנים כ־€17–20",
         "duration": "לא צוין",
         "access": "קו כחול; 10–15 דקות מסגרדה",
         "booking": "לבדוק אם נכנסים",
         "about": "בית חולים היסטורי צבעוני. מופע Els Llums de Sant Pau עונתי; לבדוק תאריכים."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר המתחם",
+          "url": "https://santpaubarcelona.org/"
+        },
+        {
+          "label": "מופע",
+          "url": "https://elsllumsdesantpau.com/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Recinte+Modernista+Sant+Pau"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://santpaubarcelona.org/prepara-la-teva-visita/",
+        "verifiedFields": [
+          "hours",
+          "lastEntry"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-26.webp",
+        "thumbnail": "./images/places/item-26-thumb.webp",
+        "creditKey": "item-26",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.4126654,
+        2.1743359
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Sant+Pau+Recinte+Modernista&format=jsonv2",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 62,
+        "meters": 4629,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1743359,41.4126654?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 75,
+        "travelFromHotelMinutes": 35,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": true,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "09:30",
+          "17:00"
+        ],
+        "2026-12-08": [
+          "09:30",
+          "17:00"
+        ],
+        "2026-12-09": [
+          "09:30",
+          "17:00"
+        ]
       }
     },
     "27": {
@@ -879,6 +2245,58 @@
         "access": "8–10 דקות מהמלון",
         "booking": "לבדוק",
         "about": "בית גאודי נוסף עם גג וארובות."
+      },
+      "sourceLinks": [
+        {
+          "label": "אתר",
+          "url": "https://palauguell.cat/"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Palau+Guell+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-27.webp",
+        "thumbnail": "./images/places/item-27-thumb.webp",
+        "creditKey": "item-27",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3788246,
+        2.1742345
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/166565579",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 9,
+        "meters": 708,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1742345,41.3788246?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 9,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "28": {
@@ -905,6 +2323,59 @@
         "access": "3–4 דקות מהמלון",
         "booking": "לא",
         "about": "שדרת הרמבלה, פירות, מיצים ומאפים בשוק לה בוקריה."
+      },
+      "sourceLinks": [
+        {
+          "label": "שוק",
+          "url": "https://www.boqueria.barcelona/home?lang=en"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Mercat+de+la+Boqueria"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-28.webp",
+        "thumbnail": "./images/places/item-28-thumb.webp",
+        "creditKey": "item-28",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.381736,
+        2.1715515
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/6288735",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 4,
+      "walkFromHotel": {
+        "minutes": 3,
+        "meters": 228,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1715515,41.381736?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 3,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "29": {
@@ -931,6 +2402,59 @@
         "access": "8–10 דקות מהמלון",
         "booking": "לא לשיטוט",
         "about": "Petritxol → Plaça del Pi → קתדרלה → Pont del Bisbe → Sant Jaume → Plaça del Rei → El Call → Plaça Reial."
+      },
+      "sourceLinks": [
+        {
+          "label": "קתדרלה וכרטיסים",
+          "url": "https://catedralbcn.org/en/"
+        },
+        {
+          "label": "מסלול ברגל",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Placa+Reial+Barcelona&waypoints=Carrer+de+Petritxol+Barcelona%7CBarcelona+Cathedral%7CPlaca+Sant+Jaume+Barcelona%7CCarrer+de+Marlet+Barcelona&travelmode=walking"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-29.webp",
+        "thumbnail": "./images/places/item-29-thumb.webp",
+        "creditKey": "item-29",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.38384,
+        2.1745119
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/4127655",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 10,
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 632,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1745119,41.38384?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 8,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": true,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "30": {
@@ -953,6 +2477,55 @@
         "access": "8–10 דקות מהמלון",
         "booking": "לא לשיטוט",
         "about": "רובע יהודי עתיק; הפרשנות ההיסטורית למבנה בית הכנסת אינה מוסכמת לחלוטין."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Sinagoga+Major+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-30.webp",
+        "thumbnail": "./images/places/item-30-thumb.webp",
+        "creditKey": "item-30",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3828966,
+        2.1757919
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/13753609888",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 10,
+      "walkFromHotel": {
+        "minutes": 9,
+        "meters": 693,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1757919,41.3828966?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 9,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "31": {
@@ -973,12 +2546,82 @@
       "text": "Avinguda de la Catedral, כ־8–10 דקות מהמלון. דוכני קישוטים ומסורות קטלאניות; חינם, 30–45 דקות. עונת 2026 מדווחת 27.11–23.12, שעות לתכנון 10:00–21:00, לבדוק בלוח הרשמי",
       "fields": {
         "address": "Avinguda de la Catedral",
-        "hours": "27.11–23.12; 10:00–21:00 לתכנון",
+        "hours": "7–9.12: 10:00–21:00, גם בחג",
         "price": "חינם",
         "duration": "30–45 דקות",
         "access": "8–10 דקות מהמלון",
         "booking": "לא",
         "about": "דוכני חג מולד וקישוטים קטלאניים."
+      },
+      "sourceLinks": [
+        {
+          "label": "לוח",
+          "url": "https://firadesantallucia.cat/calendari.php"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Fira+de+Santa+Llucia+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "partially_verified",
+        "checkedOn": "2026-11-29",
+        "source": "https://firadesantallucia.cat/calendari.php",
+        "verifiedFields": [
+          "dates",
+          "hours"
+        ]
+      },
+      "image": {
+        "src": "./images/places/item-31.webp",
+        "thumbnail": "./images/places/item-31-thumb.webp",
+        "creditKey": "item-31",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3848547,
+        2.1761332
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Avinguda+de+la+Catedral+Barcelona&format=jsonv2",
+        "precision": "street"
+      },
+      "hoursByDate": {
+        "2026-12-07": [
+          "10:00",
+          "21:00"
+        ],
+        "2026-12-08": [
+          "10:00",
+          "21:00"
+        ],
+        "2026-12-09": [
+          "10:00",
+          "21:00"
+        ]
+      },
+      "legacyWalkMinutes": 10,
+      "walkFromHotel": {
+        "minutes": 10,
+        "meters": 735,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1761332,41.3848547?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 45,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "32": {
@@ -999,6 +2642,55 @@
         "access": "8–10 דקות מהמלון",
         "booking": "לא",
         "about": "כיכר דקלים ופנסי גאודי ליד הרמבלה."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Placa+Reial+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-32.webp",
+        "thumbnail": "./images/places/item-32-thumb.webp",
+        "creditKey": "item-32",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3800985,
+        2.1752608
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/541071062",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 10,
+      "walkFromHotel": {
+        "minutes": 9,
+        "meters": 664,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1752608,41.3800985?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 25,
+        "travelFromHotelMinutes": 9,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "33": {
@@ -1019,6 +2711,54 @@
         "access": "20–30 דקות מהמלון",
         "booking": "לא לשיטוט",
         "about": "סמטאות, Santa Maria del Mar (Plaça de Santa Maria 1), מרכז התרבות El Born (Plaça Comercial 12) ושער הניצחון."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Arc+de+Triomf+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-33.webp",
+        "thumbnail": "./images/places/item-33-thumb.webp",
+        "creditKey": "item-33",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3921143,
+        2.1809092
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/5264057227",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 21,
+        "meters": 1567,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1809092,41.3921143?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 20,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": true,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "34": {
@@ -1039,6 +2779,54 @@
         "access": "25–30 דקות מהמלון או 10 דקות משער הניצחון",
         "booking": "לא",
         "about": "מזרקת Cascada Monumental, פסלים מוזהבים ואגם. לא מופע מוזיקלי."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Cascada+Monumental+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-34.webp",
+        "thumbnail": "./images/places/item-34-thumb.webp",
+        "creditKey": "item-34",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.388416,
+        2.1862546
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/271463",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 25,
+        "meters": 1877,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1862546,41.388416?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": true,
+        "freeOption": true,
+        "effort": "high",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "35": {
@@ -1047,10 +2835,6 @@
         "חינם בשיטוט"
       ],
       "links": [
-        [
-          "אתר קניון",
-          "https://www.maremagnum.es/"
-        ],
         [
           "מסלול",
           "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Maremagnum+Barcelona&waypoints=Columbus+Monument+Barcelona&travelmode=walking"
@@ -1065,6 +2849,54 @@
         "access": "15 דקות לקולומבוס, 20–25 לקניון, 25–30 לאקווריום",
         "booking": "לא",
         "about": "פסל קולומבוס, Rambla de Mar, סירות וקניון Maremagnum. אפשר לשלב שעווה בדרך."
+      },
+      "sourceLinks": [
+        {
+          "label": "מסלול",
+          "url": "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Maremagnum+Barcelona&waypoints=Columbus+Monument+Barcelona&travelmode=walking"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-35.webp",
+        "thumbnail": "./images/places/item-35-thumb.webp",
+        "creditKey": "item-35",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3758015,
+        2.1777736
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/way/126451774",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 15,
+        "meters": 1145,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1777736,41.3758015?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 45,
+        "travelFromHotelMinutes": 15,
+        "travelEstimateMode": "walking route",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "36": {
@@ -1091,6 +2923,58 @@
         "access": "20–25 דקות מהמלון",
         "booking": "לא צוין",
         "about": "מתחם דוכני אוכל עם ישיבה משותפת ומרפסת לנמל."
+      },
+      "sourceLinks": [
+        {
+          "label": "מסעדות במתחם",
+          "url": "https://www.timeout.com/time-out-market-barcelona/restaurants"
+        },
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Time+Out+Market+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-36.webp",
+        "thumbnail": "./images/places/item-36-thumb.webp",
+        "creditKey": "item-36",
+        "illustrative": false,
+        "nearbyPhoto": true
+      },
+      "coordinates": [
+        41.3749476,
+        2.1819379
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/12200399501",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 22,
+        "meters": 1628,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1819379,41.3749476?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": false,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "37": {
@@ -1111,6 +2995,54 @@
         "access": "35–45 דקות מהמלון או 20 דקות מהנמל; קו אדום",
         "booking": "לא",
         "about": "ים וטיילת; תלוי ברוח."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Barceloneta+Beach"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-37.webp",
+        "thumbnail": "./images/places/item-37-thumb.webp",
+        "creditKey": "item-37",
+        "illustrative": false,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3793285,
+        2.192971
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/relation/7333373",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 34,
+        "meters": 2552,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.192971,41.3793285?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 45,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "transit estimate",
+        "indoor": false,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": true,
+        "effort": "medium",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "38": {
@@ -1131,6 +3063,55 @@
         "access": "6–8 דקות מהמלון",
         "booking": "לא צוין",
         "about": "פיצה נפוליטנית ופסטה בישיבה; דירוג שנאסף 4.7 (1,252 ביקורות)."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Tallers+69+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-38",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3848782,
+        2.1671023
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/7260466186",
+        "precision": "address"
+      },
+      "legacyWalkMinutes": 8,
+      "walkFromHotel": {
+        "minutes": 5,
+        "meters": 383,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1671023,41.3848782?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 5,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "39": {
@@ -1151,6 +3132,55 @@
         "access": "10–12 דקות מהמלון",
         "booking": "לא צוין",
         "about": "פיצה, פסטה וקינוחים; דירוג שנאסף 4.4 (496 ביקורות). נוח לפני המשחק."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Made+in+Sicily+Escudellers+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-39.webp",
+        "thumbnail": "./images/places/item-39-thumb.webp",
+        "creditKey": "item-39",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3798779,
+        2.1765875
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/11944264174",
+        "precision": "address"
+      },
+      "legacyWalkMinutes": 12,
+      "walkFromHotel": {
+        "minutes": 11,
+        "meters": 797,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1765875,41.3798779?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 11,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "40": {
@@ -1171,6 +3201,54 @@
         "access": "8–10 דקות מהמלון",
         "booking": "לא צוין",
         "about": "פיצה בסגנון נאפולי; פחות מתאים לישיבה ממושכת."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Llibreteria+10+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-40",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3831626,
+        2.1773855
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/6417377185",
+        "precision": "place"
+      },
+      "walkFromHotel": {
+        "minutes": 11,
+        "meters": 810,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1773855,41.3831626?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 11,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "41": {
@@ -1191,6 +3269,55 @@
         "access": "12–15 דקות מהמלון",
         "booking": "לא צוין",
         "about": "פיצה, לזניה ופסטה. המלצה משנית."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=La+Piazzetta+Gran+Via+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-41.webp",
+        "thumbnail": "./images/places/item-41-thumb.webp",
+        "creditKey": "item-41",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3839213,
+        2.1616524
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Gran+Via+de+les+Corts+Catalanes+566+Barcelona&format=jsonv2",
+        "precision": "address"
+      },
+      "legacyWalkMinutes": 15,
+      "walkFromHotel": {
+        "minutes": 13,
+        "meters": 960,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1616524,41.3839213?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 13,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "42": {
@@ -1211,6 +3338,55 @@
         "access": "דקה מהמלון",
         "booking": "לא צוין",
         "about": "המבורגרים, עוף וצ׳יפס; דירוג שנאסף 4.4 (184 ביקורות). לבדוק פתיחה לפני המשחק ובהגעה."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Chivuos+Raval+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-42",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3829239,
+        2.1699799
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/10678321070",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 1,
+      "walkFromHotel": {
+        "minutes": 1,
+        "meters": 8,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1699799,41.3829239?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 1,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "43": {
@@ -1231,6 +3407,55 @@
         "access": "10–13 דקות מהמלון",
         "booking": "לא צוין",
         "about": "המבורגרים וצ׳יפס."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=La+Central+Hamburgueseria+Via+Laietana+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-43",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.386686,
+        2.1749567
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=La+Central+Hamburgueseria+Barcelona&format=jsonv2",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 13,
+      "walkFromHotel": {
+        "minutes": 10,
+        "meters": 719,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1749567,41.386686?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "44": {
@@ -1251,6 +3476,38 @@
         "access": "10–15 דקות מהמלון",
         "booking": "לא צוין",
         "about": "פסטה בהרכבה לפי סוג ורוטב."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Macchina+Pasta+Bar+Escudellers+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-44.webp",
+        "thumbnail": "./images/places/item-44-thumb.webp",
+        "creditKey": "item-44",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 20,
+        "travelEstimateMode": "transit estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "45": {
@@ -1271,6 +3528,55 @@
         "access": "5–6 דקות מהמלון",
         "booking": "לא צוין",
         "about": "בית קפה ותיק עם ישיבה וצ׳ורוס ושוקולד סמיך. בחירה ראשונה למשפחה."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Granja+La+Pallaresa+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-45.webp",
+        "thumbnail": "./images/places/item-45-thumb.webp",
+        "creditKey": "item-45",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3828951,
+        2.1728035
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Petritxol+11+Barcelona&format=jsonv2",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 6,
+      "walkFromHotel": {
+        "minutes": 5,
+        "meters": 363,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1728035,41.3828951?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 5,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "46": {
@@ -1291,6 +3597,55 @@
         "access": "5–6 דקות מהמלון",
         "booking": "לא צוין",
         "about": "בית קפה מסורתי עם צ׳ורוס ושוקולד וישיבה."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Granja+Dulcinea+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-45.webp",
+        "thumbnail": "./images/places/item-45-thumb.webp",
+        "creditKey": "item-46",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3824721,
+        2.1734106
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Petritxol+2+Barcelona&format=jsonv2",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 6,
+      "walkFromHotel": {
+        "minutes": 6,
+        "meters": 432,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1734106,41.3824721?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 35,
+        "travelFromHotelMinutes": 6,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "47": {
@@ -1311,6 +3666,55 @@
         "access": "10–13 דקות מהמלון",
         "booking": "לא צוין",
         "about": "צ׳ורוס טרי ושוקולד; מקום קטן."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-47.webp",
+        "thumbnail": "./images/places/item-47-thumb.webp",
+        "creditKey": "item-47",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3863947,
+        2.1756977
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://www.openstreetmap.org/node/5000957821",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 13,
+      "walkFromHotel": {
+        "minutes": 10,
+        "meters": 730,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1756977,41.3863947?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "48": {
@@ -1331,6 +3735,55 @@
         "access": "7–9 דקות מהמלון",
         "booking": "לא צוין",
         "about": "צ׳ורוס קלאסי וממולא, בעיקר טייק אוויי."
+      },
+      "sourceLinks": [
+        {
+          "label": "מפה",
+          "url": "https://www.google.com/maps/search/?api=1&query=Xurreria+Manuel+San+Roman+Barcelona"
+        }
+      ],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
+      },
+      "image": {
+        "src": "./images/places/item-45.webp",
+        "thumbnail": "./images/places/item-45-thumb.webp",
+        "creditKey": "item-48",
+        "illustrative": true,
+        "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.382239,
+        2.1751246
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-29",
+        "source": "https://nominatim.openstreetmap.org/search?q=Banys+Nous+8+Barcelona&format=jsonv2",
+        "precision": "place"
+      },
+      "legacyWalkMinutes": 9,
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 607,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1751246,41.382239?overview=false",
+        "verifiedOn": "2026-11-29",
+        "mode": "walk"
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 8,
+        "travelEstimateMode": "walking route",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low",
+        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
+        "verifiedOn": null
       }
     },
     "49": {
@@ -1340,6 +3793,13 @@
       "text": "אוטובוס אדום עם ירידות, כחול בישיבה, מיראמר, ארמון לאומי, רכבל, סיוטדלה, נמל. אין צורך לבצע הכל. התצפיות חינמיות בחלקן. אם האוטובוס מתעכב, קצצו ירידות כדי לא להפסיד את הסיבוב הכחול",
       "fields": {
         "about": "אוטובוס אדום עם ירידות, כחול בישיבה, מיראמר, ארמון לאומי, רכבל, סיוטדלה, נמל. אין צורך לבצע הכל. התצפיות חינמיות בחלקן. אם האוטובוס מתעכב, קצצו ירידות כדי לא להפסיד את הסיבוב הכחול"
+      },
+      "sourceLinks": [],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
       }
     },
     "50": {
@@ -1349,6 +3809,13 @@
       "text": "CosmoCaixa – תמורה מצוינת (€16 לקבוצה), מוזיאון השעווה – קרוב וקצר, אקווריום – יקר יותר, קאזה באטיו בפנים – אם מעוניינים. אפשר לנוח במלון בין אטרקציות במרכז. רצוי להימנע מרכבל ביום של ראות ירודה או רוח חזקה",
       "fields": {
         "about": "CosmoCaixa – תמורה מצוינת (€16 לקבוצה), מוזיאון השעווה – קרוב וקצר, אקווריום – יקר יותר, קאזה באטיו בפנים – אם מעוניינים. אפשר לנוח במלון בין אטרקציות במרכז. רצוי להימנע מרכבל ביום של ראות ירודה או רוח חזקה"
+      },
+      "sourceLinks": [],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
       }
     },
     "51": {
@@ -1358,6 +3825,13 @@
       "text": "מראש אם בוחרים: סגרדה פמיליה בפנים, פארק גואל, ביקור בפנים בקאזה באטיו/לה פדררה, מוזיאון בארסה וסדנאות מדע. ערב קודם: אקווריום או שעווה לפי זמינות. גמיש: אוטובוס תיירים רגיל, רכבל לפי מזג אוויר, כרטיס בסיס למדע (עדיף לבדוק בחג), תצפיות, רובעים, שווקים. משחק – הכרטיסים ופרטי הכניסה חיוניים. אין זמינות חיה מאומתת במדריך",
       "fields": {
         "about": "מראש אם בוחרים: סגרדה פמיליה בפנים, פארק גואל, ביקור בפנים בקאזה באטיו/לה פדררה, מוזיאון בארסה וסדנאות מדע. ערב קודם: אקווריום או שעווה לפי זמינות. גמיש: אוטובוס תיירים רגיל, רכבל לפי מזג אוויר, כרטיס בסיס למדע (עדיף לבדוק בחג), תצפיות, רובעים, שווקים. משחק – הכרטיסים ופרטי הכניסה חיוניים. אין זמינות חיה מאומתת במדריך"
+      },
+      "sourceLinks": [],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
       }
     },
     "52": {
@@ -1367,6 +3841,13 @@
       "text": "שמרו את כרטיסי המשחק וכתובת המלון גם בצילום מסך, מטען נייד, מעיל, נעליים נוחות. באזור הרמבלה, במטרו ובשוק שמרו טלפון וארנק בכיס סגור/תיק קדמי. מספר חירום 112. הימנעו מהליכות ארוכות בעלייה כשאפשר מטרו או מונית. אין צורך לנסות למלא כל שעה בטיול",
       "fields": {
         "about": "שמרו את כרטיסי המשחק וכתובת המלון גם בצילום מסך, מטען נייד, מעיל, נעליים נוחות. באזור הרמבלה, במטרו ובשוק שמרו טלפון וארנק בכיס סגור/תיק קדמי. מספר חירום 112. הימנעו מהליכות ארוכות בעלייה כשאפשר מטרו או מונית. אין צורך לנסות למלא כל שעה בטיול"
+      },
+      "sourceLinks": [],
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "verifiedFields": []
       }
     }
   },
@@ -1377,7 +3858,7 @@
       "1"
     ],
     [
-      "Casa Batlló",
+      "Casa Batlló - Museu Tàpies",
       "קאזה באטיו",
       "21,23"
     ],
@@ -1387,7 +3868,7 @@
       ""
     ],
     [
-      "CaixaForum",
+      "CaixaForum – Pavelló Mies Van der Rohe",
       "מזרקת הקסם וכיכר אספניה",
       "9,11"
     ],
@@ -1397,7 +3878,7 @@
       ""
     ],
     [
-      "MNAC",
+      "Museu Nacional d’Art de Catalunya",
       "הארמון הלאומי",
       "10"
     ],
@@ -1412,12 +3893,12 @@
       ""
     ],
     [
-      "Telefèric",
+      "Telefèric de Montjuïc",
       "רכבל למבצר",
       "13,14"
     ],
     [
-      "Miramar",
+      "Miramar – Jardins Costa i Llobera",
       "תצפית – מקום הצילום",
       "12,16"
     ],
@@ -1427,27 +3908,27 @@
       "35"
     ],
     [
-      "La Rambla–Colom",
+      "La Rambla - Colom",
       "פסל קולומבוס והנמל",
       "35,36,19,18"
     ],
     [
-      "Barceloneta",
+      "Barceloneta - Museu d'Història de Catalunya",
       "חוף וטיילת",
       "37"
     ],
     [
-      "Port Olímpic–Zoo",
+      "Port Olímpic - Zoo",
       "נמל אולימפי ופארק",
       "34"
     ],
     [
-      "Bogatell",
+      "Platja del Bogatell",
       "חוף בוגאטל",
       ""
     ],
     [
-      "Nova Mar Bella",
+      "Platja Nova Mar Bella",
       "חוף",
       ""
     ],
@@ -1457,7 +3938,7 @@
       ""
     ],
     [
-      "Diagonal Mar",
+      "Parc Diagonal Mar",
       "אזור קניות",
       ""
     ],
@@ -1467,7 +3948,7 @@
       ""
     ],
     [
-      "Torre Glòries",
+      "Torre Glòries - 22@",
       "מגדל גלורייס – חלופה Badajoz 160",
       ""
     ],
@@ -1477,7 +3958,7 @@
       "24"
     ],
     [
-      "Arc de Triomf",
+      "Arc de Triomf - Estació Barcelona Nord",
       "שער הניצחון ופארק סיוטדלה",
       "33,34"
     ],
@@ -1489,22 +3970,22 @@
   ],
   "blue": [
     [
-      "Plaça Catalunya",
+      "Plaça de Catalunya",
       "כיכר קטלוניה – התחלה",
       "1"
     ],
     [
-      "Casa Batlló",
+      "Casa Batlló – Museu Tàpies",
       "קאזה באטיו",
       "21,23"
     ],
     [
-      "La Pedrera",
+      "Passeig de Gràcia – La Pedrera",
       "קאזה מילה",
       "22"
     ],
     [
-      "Sant Pau",
+      "Sant Pau Recinte Modernista",
       "מתחם סנט פאו",
       "26"
     ],
@@ -1514,7 +3995,7 @@
       "25"
     ],
     [
-      "Tibidabo / Plaça Kennedy",
+      "Tibidabo - Plaça Kennedy",
       "מוזיאון המדע",
       "17"
     ],
@@ -1529,7 +4010,7 @@
       ""
     ],
     [
-      "Palau Reial / Pavellons Güell",
+      "Palau Reial – Pavellons Güell",
       "גני הארמון המלכותי",
       ""
     ],
@@ -1563,5 +4044,1346 @@
       "חזרה לכיכר קטלוניה",
       "1"
     ]
-  ]
+  ],
+  "redMeta": [
+    {
+      "coordinates": [
+        41.386255,
+        2.169782
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/placa-de-catalunya-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Plaça Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Plaça Catalunya.webp",
+        "thumbnail": "./images/places/stop-Plaça Catalunya-thumb.webp",
+        "creditKey": "stop-Plaça Catalunya",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "38",
+          "walk": {
+            "minutes": 6,
+            "meters": 458,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.169782,41.386255;2.1671023,41.3848782?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "42",
+          "walk": {
+            "minutes": 7,
+            "meters": 528,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.169782,41.386255;2.1699799,41.3829239?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.390979180533,
+        2.1665182185884
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/casa-batllo-fundacio-antoni-tapies-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Casa Batlló - Museu Tàpies",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-21.webp",
+        "thumbnail": "./images/places/item-21-thumb.webp",
+        "creditKey": "stop-Casa Batlló",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "21",
+          "walk": {
+            "minutes": 3,
+            "meters": 250,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1665182185884,41.390979180533;2.1646961,41.3915446?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "23",
+          "walk": {
+            "minutes": 4,
+            "meters": 267,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1665182185884,41.390979180533;2.1646811,41.3913381?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.379965660841,
+        2.1568413023179
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/sant-antoni-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Sant Antoni",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Sant Antoni.webp",
+        "thumbnail": "./images/places/stop-Sant Antoni-thumb.webp",
+        "creditKey": "stop-Sant Antoni",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "41",
+          "walk": {
+            "minutes": 9,
+            "meters": 654,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1568413023179,41.379965660841;2.1616524,41.3839213?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.37105,
+        2.149667
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/caixaforum-pavello-mies-van-der-rohe-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "CaixaForum – Pavelló Mies Van der Rohe",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-9.webp",
+        "thumbnail": "./images/places/item-9-thumb.webp",
+        "creditKey": "stop-CaixaForum",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "9",
+          "walk": {
+            "minutes": 1,
+            "meters": 94,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.149667,41.37105;2.1497204,41.3714823?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "11",
+          "walk": {
+            "minutes": 11,
+            "meters": 792,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.149667,41.37105;2.1493046,41.3762958?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.36949,
+        2.146533
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/poble-espanyol-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Poble Espanyol",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Poble Espanyol.webp",
+        "thumbnail": "./images/places/stop-Poble Espanyol-thumb.webp",
+        "creditKey": "stop-Poble Espanyol",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "9",
+          "walk": {
+            "minutes": 6,
+            "meters": 467,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.146533,41.36949;2.1497204,41.3714823?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "10",
+          "walk": {
+            "minutes": 10,
+            "meters": 714,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.146533,41.36949;2.1534616,41.3686024?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.368098,
+        2.151482
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/mnac-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Museu Nacional d’Art de Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-10.webp",
+        "thumbnail": "./images/places/item-10-thumb.webp",
+        "creditKey": "stop-MNAC",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "10",
+          "walk": {
+            "minutes": 3,
+            "meters": 205,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.151482,41.368098;2.1534616,41.3686024?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.366082,
+        2.153196
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/anella-olimpica-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Anella Olímpica",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-15.webp",
+        "thumbnail": "./images/places/item-15-thumb.webp",
+        "creditKey": "stop-Anella Olímpica",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "15",
+          "walk": {
+            "minutes": 3,
+            "meters": 189,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.153196,41.366082;2.1556451,41.36472?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.367891,
+        2.159966
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/fundacio-joan-miro-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Fundació Joan Miró",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Fundació Joan Miró.webp",
+        "thumbnail": "./images/places/stop-Fundació Joan Miró-thumb.webp",
+        "creditKey": "stop-Fundació Joan Miró",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "15",
+          "walk": {
+            "minutes": 6,
+            "meters": 447,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.159966,41.367891;2.1556451,41.36472?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "10",
+          "walk": {
+            "minutes": 10,
+            "meters": 766,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.159966,41.367891;2.1534616,41.3686024?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.36886,
+        2.164551
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/teleferic-de-montjuic-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Telefèric de Montjuïc",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-13.webp",
+        "thumbnail": "./images/places/item-13-thumb.webp",
+        "creditKey": "stop-Telefèric",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "13",
+          "walk": {
+            "minutes": 5,
+            "meters": 354,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.164551,41.36886;2.1672264,41.3676503?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "14",
+          "walk": {
+            "minutes": 12,
+            "meters": 910,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.164551,41.36886;2.1661443,41.3633756?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.370237,
+        2.169511
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/miramar-jardins-costa-i-llobera-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Miramar – Jardins Costa i Llobera",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-12.webp",
+        "thumbnail": "./images/places/item-12-thumb.webp",
+        "creditKey": "stop-Miramar",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "12",
+          "walk": {
+            "minutes": 4,
+            "meters": 332,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.169511,41.370237;2.1720136,41.3703975?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.373156,
+        2.178164
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/world-trade-center-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "World Trade Center",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-World Trade Center.webp",
+        "thumbnail": "./images/places/stop-World Trade Center-thumb.webp",
+        "creditKey": "stop-World Trade Center",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "35",
+          "walk": {
+            "minutes": 5,
+            "meters": 381,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.178164,41.373156;2.1777736,41.3758015?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.376055171956,
+        2.1782546445588
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/colom-museu-maritim-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "La Rambla - Colom",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-35.webp",
+        "thumbnail": "./images/places/item-35-thumb.webp",
+        "creditKey": "stop-La Rambla–Colom",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "35",
+          "walk": {
+            "minutes": 1,
+            "meters": 90,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1782546445588,41.376055171956;2.1777736,41.3758015?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "36",
+          "walk": {
+            "minutes": 6,
+            "meters": 486,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1782546445588,41.376055171956;2.1819379,41.3749476?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "19",
+          "walk": {
+            "minutes": 11,
+            "meters": 818,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1782546445588,41.376055171956;2.1844128,41.3768486?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "18",
+          "walk": {
+            "minutes": 3,
+            "meters": 212,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1782546445588,41.376055171956;2.1772696,41.3774051?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.381003,
+        2.184009
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/museu-dhistoria-de-catalunya-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Barceloneta - Museu d'Història de Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-37.webp",
+        "thumbnail": "./images/places/item-37-thumb.webp",
+        "creditKey": "stop-Barceloneta",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "37",
+          "walk": {
+            "minutes": 14,
+            "meters": 1082,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.184009,41.381003;2.192971,41.3793285?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.387918,
+        2.197059
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/port-olimpic-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Port Olímpic - Zoo",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Port Olímpic–Zoo.webp",
+        "thumbnail": "./images/places/stop-Port Olímpic–Zoo-thumb.webp",
+        "creditKey": "stop-Port Olímpic–Zoo",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "34",
+          "walk": {
+            "minutes": 21,
+            "meters": 1547,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.197059,41.387918;2.1862546,41.388416?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.392571408366,
+        2.204416570911
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/platja-del-bogatell-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Platja del Bogatell",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Bogatell.webp",
+        "thumbnail": "./images/places/stop-Bogatell-thumb.webp",
+        "creditKey": "stop-Bogatell",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "חוף בוגאטל",
+          "coordinates": [
+            41.3939544,
+            2.2066734
+          ],
+          "source": "https://www.openstreetmap.org/relation/2175041",
+          "walk": {
+            "minutes": 4,
+            "meters": 334,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.204416570911,41.392571408366;2.2066734,41.3939544?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.400954205974,
+        2.2120741009613
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/platja-nova-mar-bella-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Platja Nova Mar Bella",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Nova Mar Bella.webp",
+        "thumbnail": "./images/places/stop-Nova Mar Bella-thumb.webp",
+        "creditKey": "stop-Nova Mar Bella",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "חוף נובה מאר בייה",
+          "coordinates": [
+            41.4017448,
+            2.2151142
+          ],
+          "source": "https://www.openstreetmap.org/relation/2175045",
+          "walk": {
+            "minutes": 5,
+            "meters": 374,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.2120741009613,41.400954205974;2.2151142,41.4017448?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.41069470518,
+        2.2186864821562
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/forum-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Fòrum",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Fòrum.webp",
+        "thumbnail": "./images/places/stop-Fòrum-thumb.webp",
+        "creditKey": "stop-Fòrum",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "מתחם הפורום",
+          "coordinates": [
+            41.4101105,
+            2.2204167
+          ],
+          "source": "https://www.openstreetmap.org/relation/9805098",
+          "walk": {
+            "minutes": 4,
+            "meters": 296,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.2186864821562,41.41069470518;2.2204167,41.4101105?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.405069841002,
+        2.2139230492985
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/parc-diagonal-mar-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Parc Diagonal Mar",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Diagonal Mar.webp",
+        "thumbnail": "./images/places/stop-Diagonal Mar-thumb.webp",
+        "creditKey": "stop-Diagonal Mar",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "פארק Diagonal Mar",
+          "coordinates": [
+            41.4080405,
+            2.2134274
+          ],
+          "source": "https://nominatim.openstreetmap.org/search?q=Parc+de+Diagonal+Mar+Barcelona&format=jsonv2",
+          "walk": {
+            "minutes": 6,
+            "meters": 448,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.2139230492985,41.405069841002;2.2134274,41.4080405?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.401053529369,
+        2.1990855392984
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/poblenou-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Poblenou",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Poblenou.webp",
+        "thumbnail": "./images/places/stop-Poblenou-thumb.webp",
+        "creditKey": "stop-Poblenou",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "רמבלה דל פובלנואו",
+          "coordinates": [
+            41.4010132,
+            2.2013336
+          ],
+          "source": "https://www.openstreetmap.org/way/239562140",
+          "walk": {
+            "minutes": 3,
+            "meters": 248,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1990855392984,41.401053529369;2.2013336,41.4010132?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.404098672929,
+        2.1893324895731
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/glories-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Torre Glòries - 22@",
+      "status": "service_change",
+      "statusNote": "תחנת Torre Glòries מבוטלת; חלופה ברחוב Badajoz 160 לפי הודעת המפעיל.",
+      "image": {
+        "src": "./images/places/stop-Torre Glòries.webp",
+        "thumbnail": "./images/places/stop-Torre Glòries-thumb.webp",
+        "creditKey": "stop-Torre Glòries",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "מגדל Torre Glòries",
+          "coordinates": [
+            41.4035197,
+            2.1895204
+          ],
+          "source": "https://www.openstreetmap.org/way/44213122",
+          "walk": {
+            "minutes": 3,
+            "meters": 202,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1893324895731,41.404098672929;2.1895204,41.4035197?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.402967466287,
+        2.1737929244411
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/sagrada-familia-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Sagrada Família",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-24.webp",
+        "thumbnail": "./images/places/item-24-thumb.webp",
+        "creditKey": "stop-Sagrada Família",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "24",
+          "walk": {
+            "minutes": 4,
+            "meters": 268,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1737929244411,41.402967466287;2.1744283,41.4035046?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.394546706739,
+        2.181884633562
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/arc-de-triomf-barcelona-nord-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Arc de Triomf - Estació Barcelona Nord",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-33.webp",
+        "thumbnail": "./images/places/item-33-thumb.webp",
+        "creditKey": "stop-Arc de Triomf",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "33",
+          "walk": {
+            "minutes": 4,
+            "meters": 299,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.181884633562,41.394546706739;2.1809092,41.3921143?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "34",
+          "walk": {
+            "minutes": 13,
+            "meters": 990,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.181884633562,41.394546706739;2.1862546,41.388416?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.386255,
+        2.169782
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/red-route/placa-de-catalunya-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Plaça Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Plaça Catalunya.webp",
+        "thumbnail": "./images/places/stop-Plaça Catalunya-thumb.webp",
+        "creditKey": "stop-Plaça Catalunya",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "38",
+          "walk": {
+            "minutes": 6,
+            "meters": 458,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.169782,41.386255;2.1671023,41.3848782?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "42",
+          "walk": {
+            "minutes": 7,
+            "meters": 528,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.169782,41.386255;2.1699799,41.3829239?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    }
+  ],
+  "redVerification": {
+    "checkedOn": "2026-11-29",
+    "source": "https://www.barcelonabusturistic.cat/en/red-route",
+    "serviceUpdates": "https://www.barcelonabusturistic.cat/en/service-information"
+  },
+  "blueMeta": [
+    {
+      "coordinates": [
+        41.3876118,
+        2.170462
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/placa-de-catalunya-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Plaça de Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Plaça Catalunya.webp",
+        "thumbnail": "./images/places/stop-Plaça Catalunya-thumb.webp",
+        "creditKey": "stop-Plaça Catalunya",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "43",
+          "walk": {
+            "minutes": 7,
+            "meters": 504,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170462,41.3876118;2.1749567,41.386686?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "38",
+          "walk": {
+            "minutes": 7,
+            "meters": 556,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170462,41.3876118;2.1671023,41.3848782?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.391129,
+        2.166333
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/casa-batllo-fundacio-antoni-tapies-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Casa Batlló – Museu Tàpies",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-21.webp",
+        "thumbnail": "./images/places/item-21-thumb.webp",
+        "creditKey": "stop-Casa Batlló",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "21",
+          "walk": {
+            "minutes": 3,
+            "meters": 228,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.166333,41.391129;2.1646961,41.3915446?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "23",
+          "walk": {
+            "minutes": 3,
+            "meters": 245,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.166333,41.391129;2.1646811,41.3913381?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.395292,
+        2.161176
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/passeig-de-gracia-la-pedrera-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Passeig de Gràcia – La Pedrera",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-22.webp",
+        "thumbnail": "./images/places/item-22-thumb.webp",
+        "creditKey": "stop-La Pedrera",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "22",
+          "walk": {
+            "minutes": 2,
+            "meters": 154,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.161176,41.395292;2.1617621,41.3953996?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.411866161,
+        2.173515804
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/sant-pau-recinte-modernista-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Sant Pau Recinte Modernista",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-26.webp",
+        "thumbnail": "./images/places/item-26-thumb.webp",
+        "creditKey": "stop-Sant Pau",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "26",
+          "walk": {
+            "minutes": 8,
+            "meters": 602,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.173515804,41.411866161;2.1743359,41.4126654?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.4130624,
+        2.1601481
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/park-guell-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Park Güell",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/item-25.webp",
+        "thumbnail": "./images/places/item-25-thumb.webp",
+        "creditKey": "stop-Park Güell",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "25",
+          "walk": {
+            "minutes": 19,
+            "meters": 1387,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1601481,41.4130624;2.1524576,41.4142348?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.410199032514,
+        2.1362683397434
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/tramvia-blau-tibidabo-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Tibidabo - Plaça Kennedy",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Tibidabo _ Plaça Kennedy.webp",
+        "thumbnail": "./images/places/stop-Tibidabo _ Plaça Kennedy-thumb.webp",
+        "creditKey": "stop-Tibidabo / Plaça Kennedy",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "17",
+          "walk": {
+            "minutes": 8,
+            "meters": 590,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1362683397434,41.410199032514;2.1316655,41.4124532?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.399491,
+        2.120093
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/sarria-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Sarrià",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Sarrià.webp",
+        "thumbnail": "./images/places/stop-Sarrià-thumb.webp",
+        "creditKey": "stop-Sarrià",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "שוק Sarrià",
+          "coordinates": [
+            41.3999142,
+            2.1206619
+          ],
+          "source": "https://www.openstreetmap.org/way/652519154",
+          "walk": {
+            "minutes": 1,
+            "meters": 70,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.120093,41.399491;2.1206619,41.3999142?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.395839,
+        2.11408
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/monestir-de-pedralbes-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Monestir de Pedralbes",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Monestir de Pedralbes.webp",
+        "thumbnail": "./images/places/stop-Monestir de Pedralbes-thumb.webp",
+        "creditKey": "stop-Monestir de Pedralbes",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "מנזר פדרלבס",
+          "coordinates": [
+            41.3956216,
+            2.1115979
+          ],
+          "source": "https://www.openstreetmap.org/relation/9036251",
+          "walk": {
+            "minutes": 4,
+            "meters": 324,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.11408,41.395839;2.1115979,41.3956216?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.389403,
+        2.119717
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/palau-reial-pavellons-guell-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Palau Reial – Pavellons Güell",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Palau Reial _ Pavellons Güell.webp",
+        "thumbnail": "./images/places/stop-Palau Reial _ Pavellons Güell-thumb.webp",
+        "creditKey": "stop-Palau Reial / Pavellons Güell",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "Pavellons Güell",
+          "coordinates": [
+            41.3893082,
+            2.1194499
+          ],
+          "source": "https://www.openstreetmap.org/way/643959778",
+          "walk": {
+            "minutes": 1,
+            "meters": 80,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.119717,41.389403;2.1194499,41.3893082?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.381194,
+        2.12042
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/futbol-club-barcelona-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Futbol Club Barcelona",
+      "status": "out_of_service",
+      "statusNote": "תחנת Futbol Club Barcelona אינה פועלת לפי הודעת המפעיל.",
+      "image": {
+        "src": "./images/places/item-7.webp",
+        "thumbnail": "./images/places/item-7-thumb.webp",
+        "creditKey": "stop-Futbol Club Barcelona",
+        "nearbyPhoto": true,
+        "archival": true
+      },
+      "nearby": [
+        {
+          "itemId": "7",
+          "walk": {
+            "minutes": 1,
+            "meters": 107,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.12042,41.381194;2.1228182,41.3808806?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.38883,
+        2.130462
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/diagonal-les-corts-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Les Corts",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Les Corts.webp",
+        "thumbnail": "./images/places/stop-Les Corts-thumb.webp",
+        "creditKey": "stop-Les Corts",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "שוק Les Corts",
+          "coordinates": [
+            41.3839826,
+            2.1297804
+          ],
+          "source": "https://www.openstreetmap.org/way/653584093",
+          "walk": {
+            "minutes": 10,
+            "meters": 720,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.130462,41.38883;2.1297804,41.3839826?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.391999816929,
+        2.1438855466467
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/francesc-macia-diagonal-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Francesc Macià",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Francesc Macià.webp",
+        "thumbnail": "./images/places/stop-Francesc Macià-thumb.webp",
+        "creditKey": "stop-Francesc Macià",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "כיכר Francesc Macià",
+          "coordinates": [
+            41.3930784,
+            2.1443294
+          ],
+          "source": "https://www.openstreetmap.org/way/257568502",
+          "walk": {
+            "minutes": 2,
+            "meters": 154,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1438855466467,41.391999816929;2.1443294,41.3930784?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.381055306788,
+        2.1449784967681
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/eixample-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Eixample",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Eixample.webp",
+        "thumbnail": "./images/places/stop-Eixample-thumb.webp",
+        "creditKey": "stop-Eixample",
+        "nearbyPhoto": true
+      },
+      "nearby": [],
+      "nearbyPlaces": [
+        {
+          "label": "פארק Joan Miró",
+          "coordinates": [
+            41.3779316,
+            2.1483536
+          ],
+          "source": "https://nominatim.openstreetmap.org/search?q=Parc+de+Joan+Miro+Barcelona&format=jsonv2",
+          "walk": {
+            "minutes": 7,
+            "meters": 558,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1449784967681,41.381055306788;2.1483536,41.3779316?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.380929255699,
+        2.1573008380738
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/sant-antoni-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Sant Antoni",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Sant Antoni.webp",
+        "thumbnail": "./images/places/stop-Sant Antoni-thumb.webp",
+        "creditKey": "stop-Sant Antoni",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "41",
+          "walk": {
+            "minutes": 7,
+            "meters": 507,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.1573008380738,41.380929255699;2.1616524,41.3839213?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    },
+    {
+      "coordinates": [
+        41.3876118,
+        2.170462
+      ],
+      "source": "https://www.barcelonabusturistic.cat/en/blue-route/placa-de-catalunya-stop",
+      "verifiedOn": "2026-11-29",
+      "officialName": "Plaça de Catalunya",
+      "status": "check_before_travel",
+      "statusNote": "יש לאמת שינויים סמוך לנסיעה.",
+      "image": {
+        "src": "./images/places/stop-Plaça Catalunya.webp",
+        "thumbnail": "./images/places/stop-Plaça Catalunya-thumb.webp",
+        "creditKey": "stop-Plaça Catalunya",
+        "nearbyPhoto": true
+      },
+      "nearby": [
+        {
+          "itemId": "43",
+          "walk": {
+            "minutes": 7,
+            "meters": 504,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170462,41.3876118;2.1749567,41.386686?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        },
+        {
+          "itemId": "38",
+          "walk": {
+            "minutes": 7,
+            "meters": 556,
+            "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170462,41.3876118;2.1671023,41.3848782?overview=false",
+            "verifiedOn": "2026-11-29",
+            "mode": "walk"
+          }
+        }
+      ]
+    }
+  ],
+  "blueVerification": {
+    "checkedOn": "2026-11-29",
+    "source": "https://www.barcelonabusturistic.cat/en/blue-route",
+    "serviceUpdates": "https://www.barcelonabusturistic.cat/en/service-information"
+  },
+  "game": {
+    "date": "2026-12-08",
+    "time": "21:00",
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "competition": "UEFA Champions League",
+    "stadium": "Spotify Camp Nou",
+    "verifiedOn": "2026-11-29",
+    "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
+    "matchDayGuide": "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day",
+    "museumId": "8"
+  }
 }
