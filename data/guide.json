@@ -1,0 +1,1567 @@
+{
+  "cats": [
+    {
+      "title": "בסיס הטיול ותחבורה",
+      "ids": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "title": "אוטובוס התיירים – Barcelona Bus Turístic",
+      "ids": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "title": "כדורגל",
+      "ids": [
+        "7",
+        "8"
+      ]
+    },
+    {
+      "title": "מונז'ואיק – תצפיות ורכבלים",
+      "ids": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "title": "מוזיאונים וחוויות – גם ביום גשום",
+      "ids": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "title": "גאודי ואדריכלות",
+      "ids": [
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27"
+      ]
+    },
+    {
+      "title": "העיר העתיקה – הכל ברגל מהמלון",
+      "ids": [
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "title": "הנמל והים",
+      "ids": [
+        "35",
+        "36",
+        "37"
+      ]
+    },
+    {
+      "title": "אוכל ליד המלון – פיצות, פסטות והמבורגרים",
+      "ids": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ]
+    },
+    {
+      "title": "צ׳ורוס, שוקולד וקפה",
+      "ids": [
+        "45",
+        "46",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "title": "איך לבחור במקום",
+      "ids": [
+        "49",
+        "50",
+        "51",
+        "52"
+      ]
+    }
+  ],
+  "items": {
+    "1": {
+      "title": "המלון – Hotel Silken Ramblas",
+      "meta": [],
+      "links": [
+        [
+          "מלון במפה",
+          "https://www.google.com/maps/search/?api=1&query=Hotel+Silken+Ramblas+Barcelona"
+        ]
+      ],
+      "text": "Carrer del Pintor Fortuny 13, Barcelona, Spain. ליד הרמבלה ושוק לה בוקריה. תחנת Liceu בקו L3 כ־5 דקות, כיכר קטלוניה כ־8–10 דקות",
+      "fields": {
+        "address": "Carrer del Pintor Fortuny 13",
+        "hours": "לפי ההזמנה",
+        "price": "לפי ההזמנה",
+        "duration": "—",
+        "access": "Liceu כ־5 דקות; כיכר קטלוניה 8–10 דקות",
+        "booking": "לפי ההזמנה",
+        "about": "מלון מרכזי ליד הרמבלה ולה בוקריה."
+      }
+    },
+    "2": {
+      "title": "תחבורה ציבורית ושדה התעופה",
+      "meta": [],
+      "links": [
+        [
+          "תעריפים",
+          "https://www.tmb.cat/en/barcelona-fares-metro-bus/transport-ticket-fares"
+        ],
+        [
+          "שעות מטרו",
+          "https://www.tmb.cat/en/barcelona-transport/operating-hours-metro-bus"
+        ],
+        [
+          "Aerobús",
+          "https://aerobusbarcelona.es/en/"
+        ]
+      ],
+      "text": "כרטיס בודד במטרו €2.90; T-casual (10 נסיעות אישיות) €13; T-familiar (8 נסיעות משותפות) €11.50 לפני עלות אפשרית של הכרטיס הפיזי. בשלושה אנשים מתקפים פעם לכל אדם. T-familiar אינו מכסה את תחנות המטרו בשדה התעופה. כרטיס מטרו ייעודי לשדה €5.90 לפי טבלת TMB. מונית לשדה ~€35–50 לרכב; Aerobús מגיע לכיכר קטלוניה, פועל 24 שעות. בדקו טרמינל ושעת טיסה",
+      "fields": {
+        "address": "ברצלונה ושדה התעופה",
+        "hours": "Aerobús פועל 24 שעות; מטרו לפי לוח TMB",
+        "price": "מטרו €2.90; T-casual €13; T-familiar €11.50; מטרו לשדה €5.90; מונית לשדה כ־€35–50",
+        "duration": "לפי היעד",
+        "access": "Aerobús לכיכר קטלוניה",
+        "booking": "לא נדרש בדרך כלל",
+        "about": "T-familiar: שמונה נסיעות משותפות, מתקפים לכל נוסע; אינו מכסה תחנות מטרו בשדה. בדקו טרמינל ועלות כרטיס פיזי."
+      }
+    },
+    "3": {
+      "title": "תאריכים חשובים",
+      "meta": [],
+      "links": [
+        [
+          "תחזית רשמית AEMET",
+          "https://www.aemet.es/en/eltiempo/prediccion/municipios/barcelona-id08019"
+        ]
+      ],
+      "text": "6.12 הגעה בערב; 7.12 יום מלא; 8.12 חג ההתעברות ללא חטא ומשחק ב־21:00; 9.12 יום מלא; 10.12 טיסה בבוקר. בחג חלק מהחנויות והשווקים סגורים. שקיעה סביב 17:20; מזג אוויר עונתי קריר, לא תחזית. . המטרו בחג אמצע שבוע פועל לפי לוח רגיל עד חצות, אלא אם מתפרסמת הארכה מיוחדת; בערב שלפני חג בדרך כלל עד 02:00",
+      "fields": {
+        "address": "ברצלונה",
+        "hours": "8.12 חג; משחק 21:00",
+        "price": "—",
+        "duration": "6–10.12.2026",
+        "access": "—",
+        "booking": "—",
+        "about": "6.12 הגעה בערב; 7 ו־9 ימים מלאים; 8 יום משחק; 10 יציאה בבוקר. שקיעה סביב 17:20. בחג חלק מהחנויות סגורות. מטרו בדרך כלל עד חצות בחג, בערב שלפניו עד 02:00; לבדוק הארכה."
+      }
+    },
+    "4": {
+      "title": "כרטיס משותף לשני המסלולים",
+      "meta": [
+        "€29.70~",
+        "09:00–18:00",
+        "כ־2 שעות לקו"
+      ],
+      "links": [
+        [
+          "כרטיסים ותנאים",
+          "https://www.barcelonabusturistic.cat/en/fares-and-prices"
+        ],
+        [
+          "שעות",
+          "https://www.barcelonabusturistic.cat/en/timetables"
+        ],
+        [
+          "שיבושים",
+          "https://www.barcelonabusturistic.cat/en/service-information"
+        ],
+        [
+          "תחנת התחלה",
+          "https://www.google.com/maps/search/?api=1&query=Barcelona+Bus+Turistic+Placa+Catalunya"
+        ]
+      ],
+      "text": "09:00 עד יציאה אחרונה מכיכר קטלוניה ב־18:00; כל סיבוב סביב שעתיים ללא עצירות, תדירות כ־10–25 דקות. הדרכה מוקלטת בעברית. כרטיס יום ~€29.70 באינטרנט (€33 בקופה), יומיים ~€39.60 (€44 בקופה); שלושה כרטיסי יום ~€89.10 ללא הנחת גיל. בן 13 בתעריף מבוגר. בדקו תעריף סבא בקנייה. הכרטיס הרגיל ניתן למימוש בתוך 180 יום לפי המפעיל, לא צריך לבחור שעה. מומלץ יום אחד, ורק אם רוצים יום יבש ונעים",
+      "fields": {
+        "address": "Plaça de Catalunya",
+        "hours": "09:00–18:00 (יציאה אחרונה)",
+        "price": "יום €29.70 אונליין / €33 בקופה; יומיים €39.60 / €44; שלושה ליום כ־€89.10",
+        "duration": "כשעתיים לקו; כל 10–25 דקות",
+        "access": "8–10 דקות מהמלון",
+        "booking": "גמיש; לפי המפעיל מימוש בתוך 180 יום",
+        "about": "שני קווים בכרטיס אחד, הדרכה בעברית. גיל 13 כמבוגר; לבדוק הנחת סבא. מומלץ ביום יבש."
+      }
+    },
+    "5": {
+      "title": "המסלול האדום – סיור עם ירידות",
+      "meta": [],
+      "links": [
+        [
+          "מפה ותחנות רשמיות",
+          "https://www.barcelonabusturistic.cat/en/red-route"
+        ]
+      ],
+      "text": "סדר התחנות לפי האתר ב־29.11: Catalunya → Casa Batlló → Sant Antoni → CaixaForum → Poble Espanyol → MNAC → Anella Olímpica → Fundació Joan Miró → Telefèric → Miramar → World Trade Center → La Rambla–Colom → Barceloneta → Port Olímpic–Zoo → Bogatell → Nova Mar Bella → Fòrum → Diagonal Mar → Poblenou → Torre Glòries (חלופה Badajoz 160) → Sagrada Família → Arc de Triomf → Catalunya. תחנת כיכר אספניה אינה ברשימה הנוכחית. ירידה ב־CaixaForum נוחה לכיכר ולמזרקה; חזרו לאותה תחנה כדי להגיע לארמון ללא טיפוס. מומלצות 3–4 ירידות: CaixaForum, MNAC, Miramar, Sagrada Família. שאר התחנות לפי כוח וזמן. המסלול חד־כיווני; לא ניתן לקפוץ לתחנה קודמת בלי סיבוב או תחבורה אחרת. אין צורך לרדת בנמל ביום האוטובוס אם מתכננים לטייל שם בנפרד",
+      "fields": {
+        "address": "Plaça de Catalunya",
+        "hours": "09:00–18:00",
+        "price": "כלול בכרטיס",
+        "duration": "כשעתיים ללא ירידות",
+        "access": "כיכר קטלוניה",
+        "booking": "ראו כרטיס משותף",
+        "about": "מומלץ לרדת ב־CaixaForum, MNAC, Miramar וסגרדה פמיליה. מסלול חד־כיווני; תחנת כיכר אספניה אינה ברשימה הנוכחית."
+      }
+    },
+    "6": {
+      "title": "המסלול הכחול – סיור פנורמי",
+      "meta": [],
+      "links": [
+        [
+          "מפה ותחנות רשמיות",
+          "https://www.barcelonabusturistic.cat/en/blue-route"
+        ]
+      ],
+      "text": "Catalunya → Casa Batlló → La Pedrera → Sant Pau → Park Güell → Tibidabo/Plaça Kennedy → Sarrià → Monestir de Pedralbes → Palau Reial/Pavellons Güell → Futbol Club Barcelona → Les Corts → Francesc Macià → Eixample → Sant Antoni → Catalunya. סגרדה פמיליה במסלול האדום ברשימה הנוכחית. הבחירה שלכם: סיבוב מלא בישיבה, בלי ירידות, אלא אם מחליטים אחרת. בתחנת הקבוצה עלולים להיות שיבושים בימי משחק או עבודות; בדקו באפליקציית Hola Barcelona. אם שני המסלולים באותו יום: התחילו באדום, השאירו זמן לכחול לפני היציאה האחרונה",
+      "fields": {
+        "address": "Plaça de Catalunya",
+        "hours": "09:00–18:00",
+        "price": "כלול בכרטיס",
+        "duration": "כשעתיים",
+        "access": "כיכר קטלוניה",
+        "booking": "ראו כרטיס משותף",
+        "about": "מומלץ סיבוב מלא בישיבה אחרי הקו האדום. בדקו שיבושים באזור האצטדיון."
+      }
+    },
+    "7": {
+      "title": "המשחק – Spotify Camp Nou",
+      "meta": [
+        "8.12 · 21:00",
+        "35–50 דק׳ הגעה",
+        "L3"
+      ],
+      "links": [
+        [
+          "משחק רשמי",
+          "https://www.fcbarcelona.com/en/tickets/football/"
+        ],
+        [
+          "הגעה ביום משחק",
+          "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day"
+        ],
+        [
+          "מפת כניסות",
+          "https://www.fcbarcelona.com/en/tickets/football/getting-to-the-stadium"
+        ],
+        [
+          "ניווט בתחבורה ציבורית",
+          "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Spotify+Camp+Nou+Barcelona&travelmode=transit"
+        ]
+      ],
+      "text": "ברצלונה נגד מנצ'סטר סיטי, שלישי 8.12.2026, 21:00 מקומי (22:00 בישראל), ליגת האלופות. כתובת Carrer d’Arístides Maillol, 08028 Barcelona. · · .\nמהמלון: Liceu, קו L3 לכיוון Zona Universitària, ירידה Les Corts או Palau Reial בהתאם לשער; הליכה כ־10–20 דקות. זמן כולל ~35–50 דקות לפני עומסים. רצוי לצאת סביב 18:30 ולהגיע כשעה וחצי–שעתיים לפני שריקת הפתיחה. כרטיס מטרו בודד €2.90. החזור צפוף; המשחק צפוי להסתיים סביב 23:00, בדקו מראש הארכת מטרו או מסלול Nitbus ומונית. אל תסמכו על אוטובוס התיירים בערב. שמרו כרטיסים דיגיטליים ופרטי שער, תעודות וטלפון טעון; פעלו לפי כללי הכניסה הרשמיים",
+      "fields": {
+        "address": "Carrer d’Arístides Maillol, 08028",
+        "hours": "8.12 בשעה 21:00 (22:00 בישראל)",
+        "price": "מטרו €2.90 לאדם; משחק לפי הכרטיס",
+        "duration": "35–50 דקות להגעה לפני עומסים",
+        "access": "Liceu בקו L3 לכיוון Zona Universitària; ירידה Les Corts או Palau Reial לפי השער; 10–20 דקות הליכה",
+        "booking": "כרטיס משחק חובה",
+        "about": "ברצלונה מול מנצ׳סטר סיטי. לצאת סביב 18:30, להגיע 90–120 דקות מראש. סיום סביב 23:00; לבדוק מטרו לילה, Nitbus או מונית. לשמור כרטיסים ופרטי שער."
+      }
+    },
+    "8": {
+      "title": "מוזיאון ברצלונה – Barça Immersive Tour",
+      "meta": [
+        "€28–35~",
+        "7/9: 10–18 · 8: 10–15",
+        "90 דק׳"
+      ],
+      "links": [
+        [
+          "כרטיסים רשמיים",
+          "https://www.fcbarcelona.com/en/entradas/camp-nou-experience/visitas-museo-barca"
+        ],
+        [
+          "שעות",
+          "https://www.fcbarcelona.com/en/tickets/camp-nou-experience/practical-information"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Barca+Immersive+Tour+Barcelona"
+        ]
+      ],
+      "text": "גביעים, היסטוריית הקבוצה, סרטים וחוויה דיגיטלית; לא כל כרטיס כולל כניסה ליציע או למגרש. 7 ו־9 בדצמבר 10:00–18:00; 8 בדצמבר 10:00–15:00, כניסה אחרונה 45 דקות לפני סגירה. משך רשמי כשעה, תכננו 90 דקות עם חנות. מחיר בסיס ~€28–35; גיל 13 לרוב כרטיס כללי, קיימת קטגוריית מעל 65. כדאי להזמין שעה מראש אם רוצים להגיע בוודאות. כניסות 9/15 באזור הקאמפ נואו, בדקו בכרטיס. · · . מתאים לגשם ולחובבי כדורגל; לא חובה אם המשחק מספיק לכם",
+      "fields": {
+        "address": "אזור Camp Nou, כניסות 9/15 לפי הכרטיס",
+        "hours": "7 ו־9.12: 10:00–18:00; 8.12: 10:00–15:00; כניסה אחרונה 45 דקות לפני סגירה",
+        "price": "כ־€28–35; לבדוק הנחת 65+ וגיל 13",
+        "duration": "60–90 דקות",
+        "access": "כמו ההגעה לקאמפ נואו",
+        "booking": "מומלץ להזמין שעה",
+        "about": "גביעים, היסטוריה וחוויה דיגיטלית. לא כל כרטיס כולל יציע או מגרש."
+      }
+    },
+    "9": {
+      "title": "CaixaForum, כיכר אספניה ומזרקת הקסם",
+      "meta": [
+        "חינם",
+        "אין מופע בתאריכים",
+        "30–60 דק׳"
+      ],
+      "links": [
+        [
+          "תחנה",
+          "https://www.barcelonabusturistic.cat/en/red-route/caixaforum-pavello-mies-van-der-rohe-stop"
+        ],
+        [
+          "מזרקה במפה",
+          "https://www.google.com/maps/search/?api=1&query=Font+Magica+Montjuic+Barcelona"
+        ],
+        [
+          "לוח רשמי",
+          "https://guia.barcelona.cat/es/detall/horari-il-luminacio-font-magica-fonts-de-montjuic_99400787700.html"
+        ]
+      ],
+      "text": "כתובת CaixaForum: Av. de Francesc Ferrer i Guàrdia 6–8. תחנת האוטובוס האדום CaixaForum סמוכה למזרקה (~3–5 דקות), לכיכר אספניה (~7–10 דקות) ולקניון Arenas. מהמלון: L3 ל־Espanya או הליכה ~30 דקות. שדרת Reina Maria Cristina מובילה מהכיכר אל המזרקה והארמון. חינם בחוץ. · . מופע החורף חמישי–שבת 20:00 ו־20:30 בלבד לפי העירייה; אין מופע מתוכנן ב־6–9 בדצמבר. . אין צורך בכרטיס. אפשר לראות גם בלי מופע",
+      "fields": {
+        "address": "Av. de Francesc Ferrer i Guàrdia 6–8",
+        "hours": "בחוץ; אין מופע מזרקה מתוכנן ב־6–9.12",
+        "price": "חינם בחוץ",
+        "duration": "30–60 דקות",
+        "access": "קו אדום CaixaForum; למזרקה 3–5 דקות, לכיכר 7–10 דקות; או L3 Espanya",
+        "booking": "לא",
+        "about": "שדרה, מזרקת הקסם וכיכר אספניה. מהמלון כ־30 דקות הליכה. מופע חורף לפי המדריך חמישי–שבת 20:00 ו־20:30."
+      }
+    },
+    "10": {
+      "title": "הארמון הלאומי – MNAC",
+      "meta": [
+        "חינם בחוץ",
+        "20–40 דק׳",
+        "תצפית"
+      ],
+      "links": [
+        [
+          "שעות וכרטיסים",
+          "https://www.museunacional.cat/en"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=MNAC+Barcelona"
+        ]
+      ],
+      "text": "Palau Nacional, Parc de Montjuïc. תצפית על כיכר אספניה, המזרקה והעיר. תחנת MNAC במסלול האדום חוסכת טיפוס. בחוץ חינם, 20–40 דקות; ירידה לכיכר דרך מדרגות כ־15 דקות, חזרה בעלייה. מוזיאון אמנות בפנים ~€12; שני לרוב סגור, חגים לפי לוח; בחורף בדרך כלל ג׳–ש׳ 10:00–18:00 וחג/א׳ 10:00–15:00. · . עבורכם התצפית מספיקה",
+      "fields": {
+        "address": "Palau Nacional, Parc de Montjuïc",
+        "hours": "בחוץ באור יום; מוזיאון: שני לרוב סגור; ג׳–ש׳ 10:00–18:00, חג/א׳ 10:00–15:00 (לבדוק)",
+        "price": "בחוץ חינם; מוזיאון כ־€12",
+        "duration": "20–40 דקות בחוץ",
+        "access": "תחנת MNAC בקו האדום; לכיכר כ־15 דקות בירידה, חזרה בעלייה",
+        "booking": "לא לתצפית",
+        "about": "תצפית על כיכר אספניה, המזרקה והעיר. עבורכם התצפית מספיקה."
+      }
+    },
+    "11": {
+      "title": "Arenas de Barcelona",
+      "meta": [
+        "חינם לגג פנימי",
+        "10–21~",
+        "30 דק׳"
+      ],
+      "links": [
+        [
+          "אתר",
+          "https://www.arenasdebarcelona.com/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Arenas+de+Barcelona"
+        ]
+      ],
+      "text": "Gran Via de les Corts Catalanes 373. זירת שוורים לשעבר שהפכה לקניון; גג עגול עם מסעדות ותצפית. כניסה לקניון וגישה פנימית לגג בדרך כלל חינם, מעלית חיצונית עשויה להיות בתשלום. שעות חנויות טיפוסיות 10:00–21:00, בחג לא מובטח; מסעדות עשויות לפעול בנפרד. ~30 דקות או ארוחה",
+      "fields": {
+        "address": "Gran Via de les Corts Catalanes 373",
+        "hours": "חנויות בדרך כלל 10:00–21:00; חג לבדוק",
+        "price": "חינם בקניון ובגישה פנימית לגג בדרך כלל; מעלית חיצונית עשויה לעלות כסף",
+        "duration": "30 דקות או ארוחה",
+        "access": "כיכר אספניה",
+        "booking": "לא",
+        "about": "זירת שוורים לשעבר, גג עגול עם מסעדות ותצפית."
+      }
+    },
+    "12": {
+      "title": "תצפית Miramar – שחזור התמונה משנת 2013",
+      "meta": [
+        "חינם",
+        "20–30 דק׳",
+        "באור יום"
+      ],
+      "links": [
+        [
+          "תחנה",
+          "https://www.barcelonabusturistic.cat/en/red-route/miramar-jardins-costa-i-llobera-stop"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Placa+de+l%27Armada+Barcelona"
+        ]
+      ],
+      "text": "Plaça de l’Armada, Jardins de Miramar. זהו הזיהוי המשוער של מקום הצילום הקודם, ליד הפסל Serenitat; לא אומת בזיהוי שטח. תצפית לנמל ולרכבל הנמל. חינם, 20–30 דקות, עדיף באור יום. תחנת Miramar–Jardins Costa i Llobera במסלול האדום, אחרי תחנת הרכבל. מונית מהמלון ~€10–15; הליכה ~35–45 דקות עם עלייה. מהתצפית לארמון ~25–35 דקות בעליות; עדיף אוטובוס לפי הכיוון (ארמון קודם) או מונית",
+      "fields": {
+        "address": "Plaça de l’Armada, Jardins de Miramar",
+        "hours": "עדיף באור יום",
+        "price": "חינם; מונית כ־€10–15",
+        "duration": "20–30 דקות",
+        "access": "קו אדום Miramar; הליכה מהמלון 35–45 דקות בעלייה; לארמון 25–35 דקות בעליות",
+        "booking": "לא",
+        "about": "תצפית לנמל ולרכבל הנמל. זיהוי משוער של מקום הצילום ב־2013 ליד Serenitat, לא אומת בשטח. עדיף לבקר אחרי הארמון באוטובוס."
+      }
+    },
+    "13": {
+      "title": "רכבל מונז'ואיק – Telefèric de Montjuïc",
+      "meta": [
+        "€17.10~",
+        "10:00–18:00",
+        "רכבל"
+      ],
+      "links": [
+        [
+          "מחיר וקנייה",
+          "https://www.telefericdemontjuic.cat/en/teleferic-fares-and-prices"
+        ],
+        [
+          "שעות",
+          "https://www.telefericdemontjuic.cat/en/teleferic-timetables-seasons"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Teleferic+de+Montjuic+Barcelona"
+        ]
+      ],
+      "text": "Avinguda de Miramar 30. רכבל עולה למבצר, לא לארמון ולא לתצפית מיראמר. 7–9.12 לפי עונת חורף 10:00–18:00; כניסה אחרונה 15 דקות לפני סגירה (20 דקות למסלול מלא). הלוך־חזור ~€17.10 אונליין/€19 בקופה, בן 13 בתעריף מבוגר, ~€51.30 לשלושה באינטרנט. כרטיס מקוון בתוקף 90 יום; עדיף להחליט לפי ראות ורוח. מהמלון: Liceu → Paral·lel ב־L3, מעבר ל־Funicular בתוך התחנה → רכבל נפרד בתשלום. רכבת ההר בחורף 07:30–20:00 בימי חול, 09:00–20:00 בחג; אפשר גם אוטובוס 55/150 או מונית. ~20–30 דקות עד התחנה",
+      "fields": {
+        "address": "Avinguda de Miramar 30",
+        "hours": "7–9.12: 10:00–18:00; כניסה אחרונה 15–20 דקות לפני סגירה",
+        "price": "€17.10 אונליין / €19 בקופה; כ־€51.30 לשלושה אונליין",
+        "duration": "20–30 דקות הגעה לתחנה",
+        "access": "Liceu → Paral·lel בקו L3 → Funicular → רכבל; או אוטובוס 55/150",
+        "booking": "גמיש לפי מזג האוויר; כרטיס מקוון 90 יום",
+        "about": "רכבל למבצר, לא לארמון. רכבת ההר בחורף 07:30–20:00 בימי חול, 09:00–20:00 בחג."
+      }
+    },
+    "14": {
+      "title": "מבצר מונז'ואיק",
+      "meta": [
+        "€12~",
+        "10:00–18:00",
+        "45–60 דק׳"
+      ],
+      "links": [
+        [
+          "אתר",
+          "https://ajuntament.barcelona.cat/castelldemontjuic/en"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Castell+de+Montjuic"
+        ]
+      ],
+      "text": "Carretera de Montjuïc 66. תצפית היקפית, מבצר והיסטוריה. חורף 10:00–18:00; כניסה ~€12, הנחות זכאים. 45–60 דקות. סביב המבצר ניתן לטייל בחינם בחלק מהשטחים. הגעה ברכבל או אוטובוס 150",
+      "fields": {
+        "address": "Carretera de Montjuïc 66",
+        "hours": "10:00–18:00 בחורף",
+        "price": "כ־€12; הנחות לזכאים",
+        "duration": "45–60 דקות",
+        "access": "רכבל או אוטובוס 150",
+        "booking": "לא צוין צורך מראש",
+        "about": "מבצר ותצפית היקפית. חלק מהשטחים סביבו חינם."
+      }
+    },
+    "15": {
+      "title": "האצטדיון האולימפי ומתחם האולימפיאדה",
+      "meta": [
+        "חינם בחוץ",
+        "20–30 דק׳"
+      ],
+      "links": [
+        [
+          "אתר",
+          "https://estadiolimpic.barcelona/en"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Estadi+Olimpic+Lluis+Companys"
+        ]
+      ],
+      "text": "Passeig Olímpic 15–17. אולימפיאדת 1992, האצטדיון ששימש את בארסה בתקופת השיפוץ. תצפית מבחוץ חינם, 20–30 דקות. פתיחת יציעים תלויה באירועים, לא מובטחת. תחנת Anella Olímpica באדום",
+      "fields": {
+        "address": "Passeig Olímpic 15–17",
+        "hours": "כניסה ליציעים תלויה באירועים",
+        "price": "חינם בחוץ",
+        "duration": "20–30 דקות",
+        "access": "קו אדום Anella Olímpica",
+        "booking": "לא לתצפית מבחוץ",
+        "about": "אצטדיון אולימפיאדת 1992 ששימש את בארסה בשיפוץ."
+      }
+    },
+    "16": {
+      "title": "רכבל הנמל – חלופה לרכבל ההר",
+      "meta": [
+        "€13–20~",
+        "תלוי רוח"
+      ],
+      "links": [
+        [
+          "אתר",
+          "https://www.telefericodebarcelona.com/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Teleferic+del+Port+Barcelona"
+        ]
+      ],
+      "text": "Telefèric del Port מחבר את Barceloneta עם Miramar מעל המים. לא אותו רכבל. מחיר לתכנון ~€13–20 לאדם בהתאם לכיוון; שעות ותפעול תלויי רוח, בדקו באתר",
+      "fields": {
+        "address": "Barceloneta / Miramar",
+        "hours": "תלוי ברוח; לבדוק באתר",
+        "price": "כ־€13–20 לפי כיוון",
+        "duration": "לא צוין",
+        "access": "תחנות הנמל ומיראמר",
+        "booking": "לפי מזג האוויר",
+        "about": "רכבל מעל המים, שונה מרכבל מונז׳ואיק."
+      }
+    },
+    "17": {
+      "title": "CosmoCaixa – מוזיאון המדע",
+      "meta": [
+        "€16 לשלושתכם",
+        "10:00–20:00",
+        "2–3 שעות"
+      ],
+      "links": [
+        [
+          "כרטיסים",
+          "https://tickets.cosmocaixa.org/cosmocaixabarcelona/es_ES/entradas/evento/16004"
+        ],
+        [
+          "שעות ומחירים",
+          "https://cosmocaixa.org/es/info-centro"
+        ],
+        [
+          "פלנטריום",
+          "https://cosmocaixa.org/es/p/planetario"
+        ],
+        [
+          "ניווט",
+          "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=CosmoCaixa+Barcelona&travelmode=transit"
+        ]
+      ],
+      "text": "Carrer d’Isaac Newton 26. ניסויים אינטראקטיביים, פיזיקה, יער מוצף טרופי, טבע ופלנטריום. 7, 8 (חג) ו־9.12: 10:00–20:00 לפי האתר הרשמי. מבוגר €8, מתחת לגיל 16 חינם, לכן €16 לשלושתכם לפני הנחות נוספות. הפלנטריום/סדנאות נפרדים; תערוכת 3CLIPSE מתקיימת עד 21.12, שפה ושעות לבדוק בהזמנה. 2–3 שעות לפחות. מומלץ מאוד, במיוחד ביום גשום. מהמלון: הליכה לכיכר קטלוניה, FGC קו L7 ל־Av. Tibidabo, ואז ~12–18 דקות בעלייה; לחלופין מונית ~€12–20 לכיוון, 20–30 דקות. תחנת Tibidabo/Plaça Kennedy במסלול הכחול קרובה אך עדיף לבקר ביום ללא אוטובוס. אין הכרח להזמין ימים מראש אם גמישים, מומלץ כרטיס מקוון בחג ופעילויות מיוחדות מראש",
+      "fields": {
+        "address": "Carrer d’Isaac Newton 26",
+        "hours": "7–9.12 כולל חג: 10:00–20:00",
+        "price": "מבוגר €8; עד גיל 16 חינם; €16 לשלושתכם; פלנטריום בנפרד",
+        "duration": "2–3 שעות",
+        "access": "FGC L7 מכיכר קטלוניה ל־Av. Tibidabo ואז 12–18 דקות בעלייה; מונית €12–20, 20–30 דקות",
+        "booking": "גמיש; מומלץ אונליין בחג ולפעילויות מיוחדות מראש",
+        "about": "ניסויים, פיזיקה, יער טרופי ופלנטריום. תערוכת 3CLIPSE עד 21.12; לבדוק שפה ושעות. מתאים מאוד לגשם."
+      }
+    },
+    "18": {
+      "title": "מוזיאון השעווה – Museu de Cera",
+      "meta": [
+        "€20–25~ למבוגר",
+        "10:00–20:00~",
+        "60–90 דק׳"
+      ],
+      "links": [
+        [
+          "כרטיסים",
+          "https://tickets.museocerabcn.com/"
+        ],
+        [
+          "אתר",
+          "https://www.museocerabcn.com/en/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Museu+de+Cera+Barcelona"
+        ],
+        [
+          "מפה לבית הקפה",
+          "https://www.google.com/maps/search/?api=1&query=El+Bosc+de+les+Fades+Barcelona"
+        ]
+      ],
+      "text": "Passatge de la Banca 7. דמויות מפורסמות, כדורגל, קולנוע ומוזיקה בסביבות צילום. 12–15 דקות מהמלון, 60–90 דקות. שעות לתכנון ~10:00–20:00; מחיר ~€20–25 למבוגר ו־€15–20 לילד, לא הצלחתי לאמת מחיר ושעות מדויקים ל־7–9.12 במערכת הכרטיסים. בדקו תעריף גיל 13 ותאריך לפני תשלום. כדאי להזמין באותו יום/ערב קודם אם בוחרים בו. · · . בסמוך El Bosc de les Fades – בית קפה מעוצב כיער, מתאים להפסקה גם בלי מוזיאון; שעות ומחירים משתנים",
+      "fields": {
+        "address": "Passatge de la Banca 7",
+        "hours": "כ־10:00–20:00; לא אומת לתאריכים",
+        "price": "מבוגר כ־€20–25; ילד כ־€15–20; לבדוק גיל 13",
+        "duration": "60–90 דקות",
+        "access": "12–15 דקות הליכה מהמלון",
+        "booking": "ערב קודם או באותו יום לפי זמינות",
+        "about": "דמויות כדורגל, קולנוע ומוזיקה. לידו בית קפה El Bosc de les Fades המעוצב כיער."
+      }
+    },
+    "19": {
+      "title": "האקווריום – L’Aquàrium",
+      "meta": [
+        "€31 מגיל 11",
+        "90–120 דק׳"
+      ],
+      "links": [
+        [
+          "מחירים וכרטיסים",
+          "https://www.aquariumbcn.com/en/plan-your-visit/prices/"
+        ],
+        [
+          "שעות",
+          "https://www.aquariumbcn.com/en/plan-your-visit/opening-hours/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Aquarium+Barcelona"
+        ]
+      ],
+      "text": "Moll d’Espanya del Port Vell. מנהרת כרישים, דגים וים. 25–30 דקות הליכה ישירה מהמלון; 90–120 דקות ביקור. מחיר רשמי €31 מגיל 11 (גם בן 13), €26 מעל 65, סה״כ €93 או €88 עם סבא זכאי. Flexiticket €36/€31 לגיל המבוגר, תוקף 90 יום. פתיחה בדרך כלל 10:00, שעת סגירה בתאריך המדויק לא חולצה מלוח האתר; כניסה אחרונה שעה לפני סגירה. הזמנת שעה מקוונת מומלצת, במיוחד בחג, אפשר לבחור יום לפי מזג אוויר. · · . אם צריך לבחור רק מוזיאון אחד, המדע משתלם יותר; שעווה מתאימה לביקור קצר",
+      "fields": {
+        "address": "Moll d’Espanya del Port Vell",
+        "hours": "פתיחה בדרך כלל 10:00; סגירה לבדוק; כניסה אחרונה שעה לפני סגירה",
+        "price": "€31 מגיל 11; €26 מעל 65; €93 או €88 לשלושה; Flexiticket €36/€31",
+        "duration": "90–120 דקות",
+        "access": "25–30 דקות הליכה מהמלון",
+        "booking": "מומלץ להזמין שעה, במיוחד בחג",
+        "about": "מנהרת כרישים ודגים. כרטיס גמיש בתוקף 90 יום. מוזיאון המדע משתלם יותר."
+      }
+    },
+    "20": {
+      "title": "חלופות נוספות",
+      "meta": [],
+      "links": [
+        [
+          "כרטיסים ושעות",
+          "https://paradoxmuseumbarcelona.com/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Paradox+Museum+Barcelona"
+        ],
+        [
+          "אתר",
+          "https://bigfunmuseum.com/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Big+Fun+Museum+Barcelona"
+        ]
+      ],
+      "text": "Paradox Museum, Plaça d’Urquinaona 3 – אשליות אופטיות וחדרי צילום, 10–15 דקות מהמלון, ~€18–25, 60–90 דקות; · . Big Fun Museum, La Rambla 88 – חדרים לצילומים, ~€15–25, 5 דקות מהמלון; · . אלו חלופות משניות; מחירים ושעות חג לא אומתו",
+      "fields": {
+        "address": "Paradox: Plaça d’Urquinaona 3; Big Fun: La Rambla 88",
+        "hours": "לא אומת",
+        "price": "Paradox כ־€18–25; Big Fun כ־€15–25",
+        "duration": "Paradox 60–90 דקות",
+        "access": "Paradox 10–15 דקות; Big Fun 5 דקות מהמלון",
+        "booking": "לבדוק זמינות",
+        "about": "אשליות אופטיות וחדרי צילום. חלופות משניות; שעות חג לא אומתו."
+      }
+    },
+    "21": {
+      "title": "Casa Batlló – קאזה באטיו",
+      "meta": [
+        "חינם בחוץ",
+        "מופע 18:30–21:30",
+        "15–20 דק׳ מהמלון"
+      ],
+      "links": [
+        [
+          "כרטיסים",
+          "https://www.casabatllo.es/en/online-tickets/"
+        ],
+        [
+          "מופע",
+          "https://www.casabatllo.es/en/news/casa-batllo-switches-on-its-traditional-christmas-lights-for-the-holiday-season/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Casa+Batllo+Barcelona"
+        ]
+      ],
+      "text": "Passeig de Gràcia 43, כ־15–20 דקות מהמלון. חזית צבעונית, עיצוב יוצא דופן. מופע חינמי של תאורה ומוזיקה 18:30–21:30 מדי חצי שעה, כשלוש דקות, 26.11–6.1 לפי האתר. מומלץ מאוד בערב. כניסה פנימה החל מ־~€29, מחיר דינמי; גיל 13 יש לבדוק קטגוריית נוער; שעות כלליות 09:00–22:30, סוגי ביקור שונים. 60–90 דקות. להזמין שעה אם רוצים פנים, אין צורך להזמין לצפייה מבחוץ",
+      "fields": {
+        "address": "Passeig de Gràcia 43",
+        "hours": "מופע 18:30–21:30 כל חצי שעה; פנים בדרך כלל 09:00–22:30 לפי סוג ביקור",
+        "price": "מופע חינם; פנים החל מכ־€29, מחיר דינמי",
+        "duration": "60–90 דקות בפנים; מופע כ־3 דקות",
+        "access": "15–20 דקות מהמלון",
+        "booking": "לפנים להזמין שעה; למופע לא",
+        "about": "חזית צבעונית ומופע מוזיקה ותאורה 26.11–6.1. לבדוק הנחת גיל 13."
+      }
+    },
+    "22": {
+      "title": "Casa Milà / La Pedrera",
+      "meta": [
+        "€29~ בפנים",
+        "09:00–18:30"
+      ],
+      "links": [
+        [
+          "שעות",
+          "https://www.lapedrera.com/en/practical-information/"
+        ],
+        [
+          "כרטיסים",
+          "https://www.lapedrera.com/en/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=La+Pedrera+Barcelona"
+        ]
+      ],
+      "text": "Passeig de Gràcia 92, כ־6–8 דקות מקאזה באטיו, כ־25 דקות מהמלון. חזית גלית וגג עם ארובות מיוחדות. 7–9.12 09:00–18:30 לפי לוח החורף. כניסה החל מ־~€29; 60–90 דקות, כרטיס מתוזמן מומלץ. מבחוץ חינם, מספיק אם לא חובבי אדריכלות",
+      "fields": {
+        "address": "Passeig de Gràcia 92",
+        "hours": "7–9.12: 09:00–18:30",
+        "price": "בחוץ חינם; פנים החל מכ־€29",
+        "duration": "60–90 דקות",
+        "access": "25 דקות מהמלון; 6–8 דקות מקאזה באטיו",
+        "booking": "מומלץ כרטיס מתוזמן לפנים",
+        "about": "חזית גלית וגג עם ארובות מיוחדות. מספיק מבחוץ אם אינכם חובבי אדריכלות."
+      }
+    },
+    "23": {
+      "title": "Casa Amatller והבתים הסמוכים",
+      "meta": [
+        "חינם בחוץ"
+      ],
+      "links": [
+        [
+          "אתר",
+          "https://amatller.org/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Casa+Amatller+Barcelona"
+        ]
+      ],
+      "text": "Passeig de Gràcia 41, צמוד לקאזה באטיו. חזית בסגנון מודרניסטי, אפשר להתרשם בחינם; ביקור בפנים ~€15–20, שעות/תאריך לבדוק. · . ראו גם Casa Lleó Morera במספר 35 מבחוץ",
+      "fields": {
+        "address": "Passeig de Gràcia 41",
+        "hours": "לבדוק באתר",
+        "price": "בחוץ חינם; בפנים כ־€15–20",
+        "duration": "לא צוין",
+        "access": "צמוד לקאזה באטיו",
+        "booking": "לבדוק אם נכנסים",
+        "about": "חזית מודרניסטית; ראו גם Casa Lleó Morera במספר 35 מבחוץ."
+      }
+    },
+    "24": {
+      "title": "Sagrada Família",
+      "meta": [
+        "חינם בחוץ",
+        "30 דק׳ בחוץ"
+      ],
+      "links": [
+        [
+          "כרטיסים רשמיים",
+          "https://sagradafamilia.org/en/sagrada-familia-ticket"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Barcelona"
+        ]
+      ],
+      "text": "Carrer de Mallorca 401. קו אדום; מהמלון ~30–45 דקות הליכה או מטרו L3 ל־Diagonal והחלפה ל־L5. מבחוץ חינם, כ־30 דקות; פארק Plaça de Gaudí מעבר לכביש לתמונה. בפנים אור צבעוני ואדריכלות מרשימה; מחיר רגיל €26, מתחת 30 €24, גיל ותיק זכאי €21. יחד €76 או €71 עם הנחת סבא. שעות חורף בדרך כלל ב׳–ש׳ 09:00–18:00, א׳ 10:30–18:00; חג לבדוק בלוח. 60–90 דקות. להזמין מראש אם נכנסים, אין צורך אם רק מבחוץ",
+      "fields": {
+        "address": "Carrer de Mallorca 401",
+        "hours": "חורף ב׳–ש׳ 09:00–18:00, א׳ 10:30–18:00; חג לבדוק",
+        "price": "בחוץ חינם; בפנים €26, מתחת 30 €24, ותיק €21; יחד €76 או €71",
+        "duration": "30 דקות בחוץ; 60–90 בפנים",
+        "access": "קו אדום; או L3 ל־Diagonal והחלפה L5; הליכה 30–45 דקות",
+        "booking": "מראש לפנים בלבד",
+        "about": "כנסייה מרשימה ואור צבעוני. צילום מומלץ מפארק Plaça de Gaudí."
+      }
+    },
+    "25": {
+      "title": "Park Güell",
+      "meta": [
+        "€18~",
+        "עליות ומדרגות"
+      ],
+      "links": [
+        [
+          "כרטיסים",
+          "https://parkguell.barcelona/en"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Park+Guell+Barcelona"
+        ]
+      ],
+      "text": "Carrer d’Olot, Gràcia. פסיפסים, תצפית וגאודי, עליות ומדרגות. מחיר רגיל €18, 13 בתעריף רגיל, הנחת מבוגרים זכאים לבדוק. שעות כניסה לתכנון 09:30–17:30, כרטיס לפי שעה מראש. 90–120 דקות. תחנה בכחול ומשם הליכה בעלייה; מונית לכניסה נוחה יותר. עדיפות נמוכה עבורכם",
+      "fields": {
+        "address": "Carrer d’Olot, Gràcia",
+        "hours": "09:30–17:30 לתכנון",
+        "price": "€18; גיל 13 רגיל; הנחת ותיק לבדוק",
+        "duration": "90–120 דקות",
+        "access": "קו כחול ואז עלייה; מונית נוחה יותר",
+        "booking": "מראש לפי שעה",
+        "about": "פסיפסים ותצפיות, הרבה מדרגות ועליות. עדיפות נמוכה עבורכם."
+      }
+    },
+    "26": {
+      "title": "Sant Pau – מתחם מודרניסטי",
+      "meta": [],
+      "links": [
+        [
+          "אתר המתחם",
+          "https://santpaubarcelona.org/"
+        ],
+        [
+          "מופע",
+          "https://elsllumsdesantpau.com/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Recinte+Modernista+Sant+Pau"
+        ]
+      ],
+      "text": "Carrer de Sant Antoni Maria Claret 167. בית חולים היסטורי צבעוני, תחנה בכחול, כ־10–15 דקות הליכה מסגרדה. בחוץ חינם; ביקור פנים ~€17–20. מופע אורות עונתי Els Llums de Sant Pau עשוי להתאים למשפחה; יש לבדוק תאריכים ושעות ספציפיים לפני רכישה",
+      "fields": {
+        "address": "Carrer de Sant Antoni Maria Claret 167",
+        "hours": "לבדוק באתר",
+        "price": "בחוץ חינם; פנים כ־€17–20",
+        "duration": "לא צוין",
+        "access": "קו כחול; 10–15 דקות מסגרדה",
+        "booking": "לבדוק אם נכנסים",
+        "about": "בית חולים היסטורי צבעוני. מופע Els Llums de Sant Pau עונתי; לבדוק תאריכים."
+      }
+    },
+    "27": {
+      "title": "Palau Güell",
+      "meta": [],
+      "links": [
+        [
+          "אתר",
+          "https://palauguell.cat/"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Palau+Guell+Barcelona"
+        ]
+      ],
+      "text": "Carrer Nou de la Rambla 3–5, כ־8–10 דקות מהמלון. בית נוסף של גאודי; גג וארובות, פחות מרוחק. ~€12–15; סגור בדרך כלל ביום שני, שעות חג לבדוק",
+      "fields": {
+        "address": "Carrer Nou de la Rambla 3–5",
+        "hours": "בדרך כלל סגור בשני; חג לבדוק",
+        "price": "כ־€12–15",
+        "duration": "לא צוין",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לבדוק",
+        "about": "בית גאודי נוסף עם גג וארובות."
+      }
+    },
+    "28": {
+      "title": "שדרת La Rambla ושוק לה בוקריה",
+      "meta": [
+        "קרוב למלון"
+      ],
+      "links": [
+        [
+          "שוק",
+          "https://www.boqueria.barcelona/home?lang=en"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Mercat+de+la+Boqueria"
+        ]
+      ],
+      "text": "השדרה מתחילה בכיכר קטלוניה ומסתיימת ליד פסל קולומבוס. שוק Mercat de la Boqueria, La Rambla 91, כ־3–4 דקות מהמלון; בדרך כלל ב׳–ש׳ 08:00–20:30, ביום החג 8.12 אל תבנו עליו בלי בדיקה. חינם, 30–60 דקות. מיצים, פירות, מאפים, אוכל מהיר",
+      "fields": {
+        "address": "La Rambla 91",
+        "hours": "שוק בדרך כלל ב׳–ש׳ 08:00–20:30; 8.12 לבדוק",
+        "price": "חינם",
+        "duration": "30–60 דקות",
+        "access": "3–4 דקות מהמלון",
+        "booking": "לא",
+        "about": "שדרת הרמבלה, פירות, מיצים ומאפים בשוק לה בוקריה."
+      }
+    },
+    "29": {
+      "title": "הרובע הגותי – Barri Gòtic",
+      "meta": [
+        "חינם בשיטוט"
+      ],
+      "links": [
+        [
+          "קתדרלה וכרטיסים",
+          "https://catedralbcn.org/en/"
+        ],
+        [
+          "מסלול ברגל",
+          "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Placa+Reial+Barcelona&waypoints=Carrer+de+Petritxol+Barcelona%7CBarcelona+Cathedral%7CPlaca+Sant+Jaume+Barcelona%7CCarrer+de+Marlet+Barcelona&travelmode=walking"
+        ]
+      ],
+      "text": "8–10 דקות מהמלון; חינם, שעה עד שעתיים בקצב נוח. מסלול: רחוב Petritxol → Plaça del Pi → קתדרלת ברצלונה → Pont del Bisbe → Plaça Sant Jaume → Plaça del Rei → הרובע היהודי → Plaça Reial. הקתדרלה הגותית שונה מסגרדה פמיליה. כניסה תיירותית בתשלום (~€14–16), שעות תלויות תפילות וחג; מבחוץ חינם",
+      "fields": {
+        "address": "Barri Gòtic, Barcelona",
+        "hours": "רחובות חופשיים; קתדרלה לפי תפילות וחג",
+        "price": "חינם בחוץ; קתדרלה כ־€14–16",
+        "duration": "1–2 שעות",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לא לשיטוט",
+        "about": "Petritxol → Plaça del Pi → קתדרלה → Pont del Bisbe → Sant Jaume → Plaça del Rei → El Call → Plaça Reial."
+      }
+    },
+    "30": {
+      "title": "El Call – הרובע היהודי",
+      "meta": [
+        "8–10 דק׳ מהמלון"
+      ],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Sinagoga+Major+Barcelona"
+        ]
+      ],
+      "text": "סמטאות סביב Carrer de Marlet, Carrer de Sant Domènec del Call ו־Carrer del Call. חינם בחוץ; 20–40 דקות. בית הכנסת העתיק Sinagoga Major, Carrer de Marlet 5, אתר קטן עם זיקה להיסטוריה היהודית, פרשנות היסטורית למבנה אינה מוסכמת לחלוטין. כניסה ~€3–5; שעות חג לא אומתו, אין צורך לבנות את המסלול סביב כניסה",
+      "fields": {
+        "address": "Carrer de Marlet 5 והסמטאות סביבו",
+        "hours": "שעות בית הכנסת בחג לא אומתו",
+        "price": "חינם בחוץ; בית הכנסת כ־€3–5",
+        "duration": "20–40 דקות",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לא לשיטוט",
+        "about": "רובע יהודי עתיק; הפרשנות ההיסטורית למבנה בית הכנסת אינה מוסכמת לחלוטין."
+      }
+    },
+    "31": {
+      "title": "שוק חג המולד Fira de Santa Llúcia",
+      "meta": [
+        "חינם"
+      ],
+      "links": [
+        [
+          "לוח",
+          "https://firadesantallucia.cat/calendari.php"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Fira+de+Santa+Llucia+Barcelona"
+        ]
+      ],
+      "text": "Avinguda de la Catedral, כ־8–10 דקות מהמלון. דוכני קישוטים ומסורות קטלאניות; חינם, 30–45 דקות. עונת 2026 מדווחת 27.11–23.12, שעות לתכנון 10:00–21:00, לבדוק בלוח הרשמי",
+      "fields": {
+        "address": "Avinguda de la Catedral",
+        "hours": "27.11–23.12; 10:00–21:00 לתכנון",
+        "price": "חינם",
+        "duration": "30–45 דקות",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לא",
+        "about": "דוכני חג מולד וקישוטים קטלאניים."
+      }
+    },
+    "32": {
+      "title": "Plaça Reial",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Placa+Reial+Barcelona"
+        ]
+      ],
+      "text": "כיכר עם דקלים ופנסי גאודי, סמוך לרמבלה, כ־8–10 דקות מהמלון; חינם, 10–20 דקות או קפה",
+      "fields": {
+        "address": "Plaça Reial",
+        "hours": "מרחב ציבורי",
+        "price": "חינם",
+        "duration": "10–20 דקות או קפה",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לא",
+        "about": "כיכר דקלים ופנסי גאודי ליד הרמבלה."
+      }
+    },
+    "33": {
+      "title": "El Born ושער הניצחון",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Arc+de+Triomf+Barcelona"
+        ]
+      ],
+      "text": "רובע נעים עם סמטאות, Santa Maria del Mar (Plaça de Santa Maria 1), מרכז התרבות El Born (Plaça Comercial 12) ו־Arc de Triomf (Passeig de Lluís Companys). 20–30 דקות הליכה מהמלון. שיטוט חינם, כניסה למבנים/סיורים עשויה לעלות כסף. מתאים אם נותר כוח; 60–90 דקות",
+      "fields": {
+        "address": "El Born; Arc de Triomf, Passeig de Lluís Companys",
+        "hours": "רחובות חופשיים",
+        "price": "שיטוט חינם; כניסות בתשלום אפשרי",
+        "duration": "60–90 דקות",
+        "access": "20–30 דקות מהמלון",
+        "booking": "לא לשיטוט",
+        "about": "סמטאות, Santa Maria del Mar (Plaça de Santa Maria 1), מרכז התרבות El Born (Plaça Comercial 12) ושער הניצחון."
+      }
+    },
+    "34": {
+      "title": "Parc de la Ciutadella – המזרקה השנייה",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Cascada+Monumental+Barcelona"
+        ]
+      ],
+      "text": "Passeig de Picasso 21. Cascada Monumental, מזרקה עם פסלים מוזהבים ומדרגות, אגם ופארק. לא מופע מוזיקלי. חינם בשעות פתיחת הפארק, עדיף באור יום. כ־25–30 דקות הליכה מהמלון או 10 דקות משער הניצחון",
+      "fields": {
+        "address": "Passeig de Picasso 21",
+        "hours": "בשעות הפארק; עדיף באור יום",
+        "price": "חינם",
+        "duration": "לא צוין",
+        "access": "25–30 דקות מהמלון או 10 דקות משער הניצחון",
+        "booking": "לא",
+        "about": "מזרקת Cascada Monumental, פסלים מוזהבים ואגם. לא מופע מוזיקלי."
+      }
+    },
+    "35": {
+      "title": "פסל קולומבוס, Port Vell ו־Maremagnum",
+      "meta": [
+        "חינם בשיטוט"
+      ],
+      "links": [
+        [
+          "אתר קניון",
+          "https://www.maremagnum.es/"
+        ],
+        [
+          "מסלול",
+          "https://www.google.com/maps/dir/?api=1&origin=Hotel+Silken+Ramblas+Barcelona&destination=Maremagnum+Barcelona&waypoints=Columbus+Monument+Barcelona&travelmode=walking"
+        ]
+      ],
+      "text": "Plaça del Portal de la Pau → Rambla de Mar → Moll d’Espanya 5. מהמלון לפסל ~15 דקות, לקניון ~20–25 דקות ולאקווריום ~25–30 דקות. טיילת חינמית, נוף לסירות וים; 45–90 דקות. אפשר לשלב מוזיאון שעווה בדרך. Maremagnum הוא קניון בנמל, שונה מקניון Arenas בכיכר אספניה; בדקו שעות חג",
+      "fields": {
+        "address": "Plaça del Portal de la Pau / Moll d’Espanya 5",
+        "hours": "טיילת חופשית; קניון בחג לבדוק",
+        "price": "חינם בטיילת",
+        "duration": "45–90 דקות",
+        "access": "15 דקות לקולומבוס, 20–25 לקניון, 25–30 לאקווריום",
+        "booking": "לא",
+        "about": "פסל קולומבוס, Rambla de Mar, סירות וקניון Maremagnum. אפשר לשלב שעווה בדרך."
+      }
+    },
+    "36": {
+      "title": "Time Out Market",
+      "meta": [
+        "€12–22~ לאדם"
+      ],
+      "links": [
+        [
+          "מסעדות במתחם",
+          "https://www.timeout.com/time-out-market-barcelona/restaurants"
+        ],
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Time+Out+Market+Barcelona"
+        ]
+      ],
+      "text": "Moll d’Espanya 5, קומה עליונה של Maremagnum. דוכני אוכל עם ישיבה משותפת ומרפסת. מתאים כשכל אחד רוצה סוג אוכל אחר; ~€12–22 לאדם. תפריטים ושעות לפי דוכן, במיוחד בחג",
+      "fields": {
+        "address": "Moll d’Espanya 5, קומה עליונה",
+        "hours": "לפי דוכן; חג לבדוק",
+        "price": "כ־€12–22 לאדם",
+        "duration": "לפי הארוחה",
+        "access": "20–25 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "מתחם דוכני אוכל עם ישיבה משותפת ומרפסת לנמל."
+      }
+    },
+    "37": {
+      "title": "Barceloneta והטיילת",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Barceloneta+Beach"
+        ]
+      ],
+      "text": "Passeig Marítim de la Barceloneta. ים, סירות, טיילת וגלידה; חינם, 30–60 דקות, תלוי ברוח. מהמלון ~35–45 דקות הליכה; מהנמל ~20 דקות. אפשר לראות גם מהאוטובוס האדום",
+      "fields": {
+        "address": "Passeig Marítim de la Barceloneta",
+        "hours": "מרחב ציבורי",
+        "price": "חינם",
+        "duration": "30–60 דקות",
+        "access": "35–45 דקות מהמלון או 20 דקות מהנמל; קו אדום",
+        "booking": "לא",
+        "about": "ים וטיילת; תלוי ברוח."
+      }
+    },
+    "38": {
+      "title": "Da Nanni – Tallers 69",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Tallers+69+Barcelona"
+        ]
+      ],
+      "text": "Carrer dels Tallers 69 · 6–8 דקות. פיצה נפוליטנית ופסטות בישיבה, דירוג 4.7 מתוך 5 (1,252 ביקורות בתוצאה). מרגריטה €10, פסטות עגבניות €14, בולונז €16, קרבונרה €17, לזניה €18. בדרך כלל 13:00–16:00 ו־19:30/20:00–00:00. מומלץ לערב רגוע",
+      "fields": {
+        "address": "Carrer dels Tallers 69",
+        "hours": "בדרך כלל 13:00–16:00 ו־19:30/20:00–00:00",
+        "price": "מרגריטה €10; פסטה עגבניות €14, בולונז €16, קרבונרה €17, לזניה €18",
+        "duration": "לפי הארוחה",
+        "access": "6–8 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "פיצה נפוליטנית ופסטה בישיבה; דירוג שנאסף 4.7 (1,252 ביקורות)."
+      }
+    },
+    "39": {
+      "title": "Made in Sicily",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Made+in+Sicily+Escudellers+Barcelona"
+        ]
+      ],
+      "text": "Carrer dels Escudellers 35 · 10–12 דקות. פיצה, פסטה, קרבונרה וקינוחים; דירוג 4.4 (496 ביקורות). ~€10–18. שעות רגילות 12:00–00:00, יתרון לפני המשחק; מטבח עשוי להיסגר מוקדם יותר",
+      "fields": {
+        "address": "Carrer dels Escudellers 35",
+        "hours": "בדרך כלל 12:00–00:00; מטבח עשוי לסגור מוקדם",
+        "price": "כ־€10–18",
+        "duration": "לפי הארוחה",
+        "access": "10–12 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "פיצה, פסטה וקינוחים; דירוג שנאסף 4.4 (496 ביקורות). נוח לפני המשחק."
+      }
+    },
+    "40": {
+      "title": "Da Nanni – פיצה ברובע הגותי",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Llibreteria+10+Barcelona"
+        ]
+      ],
+      "text": "Carrer de la Llibreteria 10 · 8–10 דקות. פיצה מהירה בסגנון נאפולי, ~€7–12, פחות נוח לארוחה ממושכת. שעות לבדוק",
+      "fields": {
+        "address": "Carrer de la Llibreteria 10",
+        "hours": "לבדוק",
+        "price": "כ־€7–12",
+        "duration": "ארוחה מהירה",
+        "access": "8–10 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "פיצה בסגנון נאפולי; פחות מתאים לישיבה ממושכת."
+      }
+    },
+    "41": {
+      "title": "La Piazzetta",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=La+Piazzetta+Gran+Via+Barcelona"
+        ]
+      ],
+      "text": "Gran Via de les Corts Catalanes 566 · ~12–15 דקות. איטלקית עם פיצה, לזניה ופסטה, ~€15–25. כתובת ושעות יש לבדוק בפתיחת המפה; המלצה משנית",
+      "fields": {
+        "address": "Gran Via de les Corts Catalanes 566 (לבדוק)",
+        "hours": "לבדוק",
+        "price": "כ־€15–25",
+        "duration": "לפי הארוחה",
+        "access": "12–15 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "פיצה, לזניה ופסטה. המלצה משנית."
+      }
+    },
+    "42": {
+      "title": "Chivuo’s – Raval",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Chivuos+Raval+Barcelona"
+        ]
+      ],
+      "text": "Carrer del Pintor Fortuny 15 · דקה מהמלון. המבורגרים, עוף וצ׳יפס. דירוג 4.4 (184 ביקורות). ~€12–18. ב׳–ה׳ בדרך כלל 13:00–15:30 ו־20:00–22:30, ראשון 13:00–22:30. מצוין מבחינת מיקום אך לא בטוח שפתוח בשעת ההגעה או לפני המשחק; בדקו",
+      "fields": {
+        "address": "Carrer del Pintor Fortuny 15",
+        "hours": "ב׳–ה׳ בדרך כלל 13:00–15:30 ו־20:00–22:30; א׳ 13:00–22:30",
+        "price": "כ־€12–18",
+        "duration": "לפי הארוחה",
+        "access": "דקה מהמלון",
+        "booking": "לא צוין",
+        "about": "המבורגרים, עוף וצ׳יפס; דירוג שנאסף 4.4 (184 ביקורות). לבדוק פתיחה לפני המשחק ובהגעה."
+      }
+    },
+    "43": {
+      "title": "La Central Hamburguesería",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=La+Central+Hamburgueseria+Via+Laietana+Barcelona"
+        ]
+      ],
+      "text": "אזור Via Laietana · ~10–13 דקות. המבורגרים וצ׳יפס, ~€13–20. שעות שגרה סביב 12:30 עד ערב מאוחר, לבדוק סניף וחג",
+      "fields": {
+        "address": "אזור Via Laietana (לבדוק סניף)",
+        "hours": "בדרך כלל מ־12:30 עד ערב מאוחר; חג לבדוק",
+        "price": "כ־€13–20",
+        "duration": "לפי הארוחה",
+        "access": "10–13 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "המבורגרים וצ׳יפס."
+      }
+    },
+    "44": {
+      "title": "Macchina Pasta Bar – אפשרות נוספת",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Macchina+Pasta+Bar+Escudellers+Barcelona"
+        ]
+      ],
+      "text": "אזור Escudellers · ~10–15 דקות. פסטה בהרכבה לפי סוג פסטה ורוטב, ~€10–16. סניף ושעות לא אומתו מחדש, בדקו לפני יציאה",
+      "fields": {
+        "address": "אזור Escudellers (סניף לא אומת)",
+        "hours": "לבדוק",
+        "price": "כ־€10–16",
+        "duration": "לפי הארוחה",
+        "access": "10–15 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "פסטה בהרכבה לפי סוג ורוטב."
+      }
+    },
+    "45": {
+      "title": "Granja La Pallaresa",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Granja+La+Pallaresa+Barcelona"
+        ]
+      ],
+      "text": "Carrer de Petritxol 11 · 5–6 דקות. בית קפה ותיק עם ישיבה, צ׳ורוס ושוקולד סמיך, ~€5–8. שעות לתכנון 09:00–13:00, 16:00–21:00. בחירה ראשונה להפסקה משפחתית",
+      "fields": {
+        "address": "Carrer de Petritxol 11",
+        "hours": "09:00–13:00, 16:00–21:00 לתכנון",
+        "price": "כ־€5–8",
+        "duration": "הפסקת קפה",
+        "access": "5–6 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "בית קפה ותיק עם ישיבה וצ׳ורוס ושוקולד סמיך. בחירה ראשונה למשפחה."
+      }
+    },
+    "46": {
+      "title": "Granja Dulcinea",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Granja+Dulcinea+Barcelona"
+        ]
+      ],
+      "text": "Carrer de Petritxol 2 · 5–6 דקות. בית קפה מסורתי עם צ׳ורוס ושוקולד; ~€5–9. ישיבה נוחה יחסית, שעות לבדוק",
+      "fields": {
+        "address": "Carrer de Petritxol 2",
+        "hours": "לבדוק",
+        "price": "כ־€5–9",
+        "duration": "הפסקת קפה",
+        "access": "5–6 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "בית קפה מסורתי עם צ׳ורוס ושוקולד וישיבה."
+      }
+    },
+    "47": {
+      "title": "Xurreria Laietana",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona"
+        ]
+      ],
+      "text": "Via Laietana 46 · 10–13 דקות. צ׳ורוס טרי ושוקולד, ~€5–6. מקום קטן, מתאים לנשנוש מהיר; שעות לתכנון 07:00–21:30",
+      "fields": {
+        "address": "Via Laietana 46",
+        "hours": "07:00–21:30 לתכנון",
+        "price": "כ־€5–6",
+        "duration": "נשנוש מהיר",
+        "access": "10–13 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "צ׳ורוס טרי ושוקולד; מקום קטן."
+      }
+    },
+    "48": {
+      "title": "Xurreria Manuel San Román",
+      "meta": [],
+      "links": [
+        [
+          "מפה",
+          "https://www.google.com/maps/search/?api=1&query=Xurreria+Manuel+San+Roman+Barcelona"
+        ]
+      ],
+      "text": "Carrer dels Banys Nous 8 · 7–9 דקות. צ׳ורוס קלאסי וממולא, ~€3–6; טייק אוויי בעיקר, שעות לתכנון 08:15–22:00",
+      "fields": {
+        "address": "Carrer dels Banys Nous 8",
+        "hours": "08:15–22:00 לתכנון",
+        "price": "כ־€3–6",
+        "duration": "נשנוש מהיר",
+        "access": "7–9 דקות מהמלון",
+        "booking": "לא צוין",
+        "about": "צ׳ורוס קלאסי וממולא, בעיקר טייק אוויי."
+      }
+    },
+    "49": {
+      "title": "יום יבש וראות טובה",
+      "meta": [],
+      "links": [],
+      "text": "אוטובוס אדום עם ירידות, כחול בישיבה, מיראמר, ארמון לאומי, רכבל, סיוטדלה, נמל. אין צורך לבצע הכל. התצפיות חינמיות בחלקן. אם האוטובוס מתעכב, קצצו ירידות כדי לא להפסיד את הסיבוב הכחול",
+      "fields": {
+        "about": "אוטובוס אדום עם ירידות, כחול בישיבה, מיראמר, ארמון לאומי, רכבל, סיוטדלה, נמל. אין צורך לבצע הכל. התצפיות חינמיות בחלקן. אם האוטובוס מתעכב, קצצו ירידות כדי לא להפסיד את הסיבוב הכחול"
+      }
+    },
+    "50": {
+      "title": "יום גשום או עייפות",
+      "meta": [],
+      "links": [],
+      "text": "CosmoCaixa – תמורה מצוינת (€16 לקבוצה), מוזיאון השעווה – קרוב וקצר, אקווריום – יקר יותר, קאזה באטיו בפנים – אם מעוניינים. אפשר לנוח במלון בין אטרקציות במרכז. רצוי להימנע מרכבל ביום של ראות ירודה או רוח חזקה",
+      "fields": {
+        "about": "CosmoCaixa – תמורה מצוינת (€16 לקבוצה), מוזיאון השעווה – קרוב וקצר, אקווריום – יקר יותר, קאזה באטיו בפנים – אם מעוניינים. אפשר לנוח במלון בין אטרקציות במרכז. רצוי להימנע מרכבל ביום של ראות ירודה או רוח חזקה"
+      }
+    },
+    "51": {
+      "title": "כרטיסים שכדאי להזמין ומה אפשר להשאיר גמיש",
+      "meta": [],
+      "links": [],
+      "text": "מראש אם בוחרים: סגרדה פמיליה בפנים, פארק גואל, ביקור בפנים בקאזה באטיו/לה פדררה, מוזיאון בארסה וסדנאות מדע. ערב קודם: אקווריום או שעווה לפי זמינות. גמיש: אוטובוס תיירים רגיל, רכבל לפי מזג אוויר, כרטיס בסיס למדע (עדיף לבדוק בחג), תצפיות, רובעים, שווקים. משחק – הכרטיסים ופרטי הכניסה חיוניים. אין זמינות חיה מאומתת במדריך",
+      "fields": {
+        "about": "מראש אם בוחרים: סגרדה פמיליה בפנים, פארק גואל, ביקור בפנים בקאזה באטיו/לה פדררה, מוזיאון בארסה וסדנאות מדע. ערב קודם: אקווריום או שעווה לפי זמינות. גמיש: אוטובוס תיירים רגיל, רכבל לפי מזג אוויר, כרטיס בסיס למדע (עדיף לבדוק בחג), תצפיות, רובעים, שווקים. משחק – הכרטיסים ופרטי הכניסה חיוניים. אין זמינות חיה מאומתת במדריך"
+      }
+    },
+    "52": {
+      "title": "בטיחות ונוחות",
+      "meta": [],
+      "links": [],
+      "text": "שמרו את כרטיסי המשחק וכתובת המלון גם בצילום מסך, מטען נייד, מעיל, נעליים נוחות. באזור הרמבלה, במטרו ובשוק שמרו טלפון וארנק בכיס סגור/תיק קדמי. מספר חירום 112. הימנעו מהליכות ארוכות בעלייה כשאפשר מטרו או מונית. אין צורך לנסות למלא כל שעה בטיול",
+      "fields": {
+        "about": "שמרו את כרטיסי המשחק וכתובת המלון גם בצילום מסך, מטען נייד, מעיל, נעליים נוחות. באזור הרמבלה, במטרו ובשוק שמרו טלפון וארנק בכיס סגור/תיק קדמי. מספר חירום 112. הימנעו מהליכות ארוכות בעלייה כשאפשר מטרו או מונית. אין צורך לנסות למלא כל שעה בטיול"
+      }
+    }
+  },
+  "red": [
+    [
+      "Plaça Catalunya",
+      "כיכר קטלוניה – התחלה",
+      "1"
+    ],
+    [
+      "Casa Batlló",
+      "קאזה באטיו",
+      "21,23"
+    ],
+    [
+      "Sant Antoni",
+      "שכונת סנט אנטוני",
+      ""
+    ],
+    [
+      "CaixaForum",
+      "מזרקת הקסם וכיכר אספניה",
+      "9,11"
+    ],
+    [
+      "Poble Espanyol",
+      "כפר ספרדי",
+      ""
+    ],
+    [
+      "MNAC",
+      "הארמון הלאומי",
+      "10"
+    ],
+    [
+      "Anella Olímpica",
+      "האצטדיון האולימפי",
+      "15"
+    ],
+    [
+      "Fundació Joan Miró",
+      "מוזיאון ז׳ואן מירו",
+      ""
+    ],
+    [
+      "Telefèric",
+      "רכבל למבצר",
+      "13,14"
+    ],
+    [
+      "Miramar",
+      "תצפית – מקום הצילום",
+      "12,16"
+    ],
+    [
+      "World Trade Center",
+      "נוף לנמל",
+      "35"
+    ],
+    [
+      "La Rambla–Colom",
+      "פסל קולומבוס והנמל",
+      "35,36,19,18"
+    ],
+    [
+      "Barceloneta",
+      "חוף וטיילת",
+      "37"
+    ],
+    [
+      "Port Olímpic–Zoo",
+      "נמל אולימפי ופארק",
+      "34"
+    ],
+    [
+      "Bogatell",
+      "חוף בוגאטל",
+      ""
+    ],
+    [
+      "Nova Mar Bella",
+      "חוף",
+      ""
+    ],
+    [
+      "Fòrum",
+      "אזור הפורום",
+      ""
+    ],
+    [
+      "Diagonal Mar",
+      "אזור קניות",
+      ""
+    ],
+    [
+      "Poblenou",
+      "שכונת פובלנואו",
+      ""
+    ],
+    [
+      "Torre Glòries",
+      "מגדל גלורייס – חלופה Badajoz 160",
+      ""
+    ],
+    [
+      "Sagrada Família",
+      "סגרדה פמיליה",
+      "24"
+    ],
+    [
+      "Arc de Triomf",
+      "שער הניצחון ופארק סיוטדלה",
+      "33,34"
+    ],
+    [
+      "Plaça Catalunya",
+      "חזרה לכיכר קטלוניה",
+      "1"
+    ]
+  ],
+  "blue": [
+    [
+      "Plaça Catalunya",
+      "כיכר קטלוניה – התחלה",
+      "1"
+    ],
+    [
+      "Casa Batlló",
+      "קאזה באטיו",
+      "21,23"
+    ],
+    [
+      "La Pedrera",
+      "קאזה מילה",
+      "22"
+    ],
+    [
+      "Sant Pau",
+      "מתחם סנט פאו",
+      "26"
+    ],
+    [
+      "Park Güell",
+      "פארק גואל",
+      "25"
+    ],
+    [
+      "Tibidabo / Plaça Kennedy",
+      "מוזיאון המדע",
+      "17"
+    ],
+    [
+      "Sarrià",
+      "שכונה ותיקה",
+      ""
+    ],
+    [
+      "Monestir de Pedralbes",
+      "מנזר פדרלבס",
+      ""
+    ],
+    [
+      "Palau Reial / Pavellons Güell",
+      "גני הארמון המלכותי",
+      ""
+    ],
+    [
+      "Futbol Club Barcelona",
+      "קאמפ נואו ומוזיאון הקבוצה",
+      "7,8"
+    ],
+    [
+      "Les Corts",
+      "שכונת לס קורטס",
+      ""
+    ],
+    [
+      "Francesc Macià",
+      "כיכר פרנססק מסיה",
+      ""
+    ],
+    [
+      "Eixample",
+      "רובע אישמפלה",
+      ""
+    ],
+    [
+      "Sant Antoni",
+      "שכונת סנט אנטוני",
+      ""
+    ],
+    [
+      "Plaça Catalunya",
+      "חזרה לכיכר קטלוניה",
+      "1"
+    ]
+  ]
+}
