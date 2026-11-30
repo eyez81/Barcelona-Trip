@@ -5,7 +5,8 @@
       "ids": [
         "1",
         "2",
-        "3"
+        "3",
+        "76"
       ]
     },
     {
@@ -81,21 +82,42 @@
       "title": "אוכל ליד המלון – פיצות, פסטות והמבורגרים",
       "ids": [
         "38",
-        "39",
         "40",
+        "53",
+        "54",
+        "55",
         "41",
-        "42",
+        "39",
+        "56",
+        "57",
+        "58",
         "43",
-        "44"
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67"
       ]
     },
     {
       "title": "צ׳ורוס, שוקולד וקפה",
       "ids": [
-        "45",
-        "46",
         "47",
-        "48"
+        "45",
+        "48",
+        "68",
+        "69",
+        "46",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75"
       ]
     },
     {
@@ -3046,23 +3068,36 @@
       }
     },
     "38": {
-      "title": "Da Nanni – Tallers 69",
-      "meta": [],
+      "title": "Da Nanni – Tallers",
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Tallers+69+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Da%20Nanni%20%E2%80%93%20Tallers%20Carrer%20dels%20Tallers%2069%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Da%20Nanni%20%E2%80%93%20Tallers%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Da%20Nanni%20%E2%80%93%20Tallers%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
         ]
       ],
       "text": "Carrer dels Tallers 69 · 6–8 דקות. פיצה נפוליטנית ופסטות בישיבה, דירוג 4.7 מתוך 5 (1,252 ביקורות בתוצאה). מרגריטה €10, פסטות עגבניות €14, בולונז €16, קרבונרה €17, לזניה €18. בדרך כלל 13:00–16:00 ו־19:30/20:00–00:00. מומלץ לערב רגוע",
       "fields": {
         "address": "Carrer dels Tallers 69",
-        "hours": "בדרך כלל 13:00–16:00 ו־19:30/20:00–00:00",
-        "price": "מרגריטה €10; פסטה עגבניות €14, בולונז €16, קרבונרה €17, לזניה €18",
-        "duration": "לפי הארוחה",
-        "access": "6–8 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "פיצה נפוליטנית ופסטה בישיבה; דירוג שנאסף 4.7 (1,252 ביקורות)."
+        "hours": "13:00–16:00; 19:30–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–19 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "6–8 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצה נפוליטנית ופסטות; ישיבה. מרגריטה כ־€10, פסטה עגבניות כ־€14.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "בחירה מובילה מהמחקר הקודם; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3073,7 +3108,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3102,36 +3137,53 @@
       },
       "planning": {
         "visitMinutes": 60,
-        "travelFromHotelMinutes": 5,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 8,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "mapQuery": "Da Nanni – Tallers Carrer dels Tallers 69",
+      "walkEstimate": {
+        "min": 6,
+        "max": 8
       }
     },
     "39": {
       "title": "Made in Sicily",
-      "meta": [],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Made+in+Sicily+Escudellers+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Made%20in%20Sicily%20Carrer%20dels%20Escudellers%2035%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Made%20in%20Sicily%20Barcelona%20menu%20opening%20hours"
         ]
       ],
       "text": "Carrer dels Escudellers 35 · 10–12 דקות. פיצה, פסטה, קרבונרה וקינוחים; דירוג 4.4 (496 ביקורות). ~€10–18. שעות רגילות 12:00–00:00, יתרון לפני המשחק; מטבח עשוי להיסגר מוקדם יותר",
       "fields": {
         "address": "Carrer dels Escudellers 35",
-        "hours": "בדרך כלל 12:00–00:00; מטבח עשוי לסגור מוקדם",
-        "price": "כ־€10–18",
-        "duration": "לפי הארוחה",
-        "access": "10–12 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "פיצה, פסטה וקינוחים; דירוג שנאסף 4.4 (496 ביקורות). נוח לפני המשחק."
+        "hours": "12:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–18 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "10–12 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצות ופסטות סיציליאניות; מתאים למשפחה.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3142,7 +3194,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3171,36 +3223,53 @@
       },
       "planning": {
         "visitMinutes": 60,
-        "travelFromHotelMinutes": 11,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 12,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "mapQuery": "Made in Sicily Carrer dels Escudellers 35",
+      "walkEstimate": {
+        "min": 10,
+        "max": 12
       }
     },
     "40": {
-      "title": "Da Nanni – פיצה ברובע הגותי",
-      "meta": [],
+      "title": "Da Nanni – Gòtic",
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Da+Nanni+Llibreteria+10+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Da%20Nanni%20%E2%80%93%20G%C3%B2tic%20Carrer%20de%20la%20Llibreteria%2010%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Da%20Nanni%20%E2%80%93%20G%C3%B2tic%20Barcelona%20menu%20opening%20hours"
         ]
       ],
       "text": "Carrer de la Llibreteria 10 · 8–10 דקות. פיצה מהירה בסגנון נאפולי, ~€7–12, פחות נוח לארוחה ממושכת. שעות לבדוק",
       "fields": {
         "address": "Carrer de la Llibreteria 10",
-        "hours": "לבדוק",
-        "price": "כ־€7–12",
-        "duration": "ארוחה מהירה",
-        "access": "8–10 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "פיצה בסגנון נאפולי; פחות מתאים לישיבה ממושכת."
+        "hours": "12:00–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€7–12 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצה נפוליטנית, בעיקר טייק אוויי; מרגריטה גדולה כ־€7.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3211,7 +3280,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3239,36 +3308,52 @@
       },
       "planning": {
         "visitMinutes": 60,
-        "travelFromHotelMinutes": 11,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה"
+      ],
+      "mapQuery": "Da Nanni – Gòtic Carrer de la Llibreteria 10",
+      "walkEstimate": {
+        "min": 8,
+        "max": 10
       }
     },
     "41": {
       "title": "La Piazzetta",
-      "meta": [],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=La+Piazzetta+Gran+Via+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=La%20Piazzetta%20Gran%20Via%20de%20les%20Corts%20Catalanes%20566%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=La%20Piazzetta%20Barcelona%20menu%20opening%20hours"
         ]
       ],
       "text": "Gran Via de les Corts Catalanes 566 · ~12–15 דקות. איטלקית עם פיצה, לזניה ופסטה, ~€15–25. כתובת ושעות יש לבדוק בפתיחת המפה; המלצה משנית",
       "fields": {
-        "address": "Gran Via de les Corts Catalanes 566 (לבדוק)",
-        "hours": "לבדוק",
-        "price": "כ־€15–25",
-        "duration": "לפי הארוחה",
-        "access": "12–15 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "פיצה, לזניה ופסטה. המלצה משנית."
+        "address": "Gran Via de les Corts Catalanes 566",
+        "hours": "13:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€14–25 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "12–15 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצות, פסטות וריזוטו; ישיבה משפחתית.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3279,7 +3364,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3308,16 +3393,24 @@
       },
       "planning": {
         "visitMinutes": 60,
-        "travelFromHotelMinutes": 13,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 15,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "mapQuery": "La Piazzetta Gran Via de les Corts Catalanes 566",
+      "walkEstimate": {
+        "min": 12,
+        "max": 15
       }
     },
     "42": {
@@ -3337,7 +3430,7 @@
         "duration": "לפי הארוחה",
         "access": "דקה מהמלון",
         "booking": "לא צוין",
-        "about": "המבורגרים, עוף וצ׳יפס; דירוג שנאסף 4.4 (184 ביקורות). לבדוק פתיחה לפני המשחק ובהגעה."
+        "about": "המבורגרים, עוף וצ׳יפס; דירוג שנאסף 4.4 (184 ביקורות). לבדוק פתיחה לפני המשחק ובהגעה. | לא ברשימה המעודכנת: תלונת ניקיון במחקר הקודם; אינה הוכחה למצב כיום."
       },
       "sourceLinks": [
         {
@@ -3375,38 +3468,39 @@
         "verifiedOn": "2026-11-29",
         "mode": "walk"
       },
-      "planning": {
-        "visitMinutes": 60,
-        "travelFromHotelMinutes": 1,
-        "travelEstimateMode": "walking route",
-        "indoor": true,
-        "childFriendly": true,
-        "hills": false,
-        "stairs": false,
-        "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
-      }
+      "excludedFromRecommendations": true
     },
     "43": {
-      "title": "La Central Hamburguesería",
-      "meta": [],
+      "title": "La Central Burgers – Via Laietana",
+      "meta": [
+        "המבורגר",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=La+Central+Hamburgueseria+Via+Laietana+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=La%20Central%20Burgers%20%E2%80%93%20Via%20Laietana%20Via%20Laietana%2045%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=La%20Central%20Burgers%20%E2%80%93%20Via%20Laietana%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=La%20Central%20Burgers%20%E2%80%93%20Via%20Laietana%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
         ]
       ],
       "text": "אזור Via Laietana · ~10–13 דקות. המבורגרים וצ׳יפס, ~€13–20. שעות שגרה סביב 12:30 עד ערב מאוחר, לבדוק סניף וחג",
       "fields": {
-        "address": "אזור Via Laietana (לבדוק סניף)",
-        "hours": "בדרך כלל מ־12:30 עד ערב מאוחר; חג לבדוק",
-        "price": "כ־€13–20",
-        "duration": "לפי הארוחה",
-        "access": "10–13 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "המבורגרים וצ׳יפס."
+        "address": "Via Laietana 45",
+        "hours": "12:30–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€12–20 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "10–13 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "המבורגר בקר, עוף וצ׳יפס. לבקש ללא בייקון.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3417,7 +3511,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3427,35 +3521,26 @@
         "illustrative": true,
         "nearbyPhoto": false
       },
-      "coordinates": [
-        41.386686,
-        2.1749567
-      ],
-      "locationVerification": {
-        "checkedOn": "2026-11-29",
-        "source": "https://nominatim.openstreetmap.org/search?q=La+Central+Hamburgueseria+Barcelona&format=jsonv2",
-        "precision": "place"
-      },
       "legacyWalkMinutes": 13,
-      "walkFromHotel": {
-        "minutes": 10,
-        "meters": 719,
-        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1749567,41.386686?overview=false",
-        "verifiedOn": "2026-11-29",
-        "mode": "walk"
-      },
       "planning": {
         "visitMinutes": 60,
-        "travelFromHotelMinutes": 10,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 13,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "המבורגר",
+      "foodTags": [
+        "המבורגר"
+      ],
+      "mapQuery": "La Central Burgers – Via Laietana Via Laietana 45",
+      "walkEstimate": {
+        "min": 10,
+        "max": 13
       }
     },
     "44": {
@@ -3475,7 +3560,7 @@
         "duration": "לפי הארוחה",
         "access": "10–15 דקות מהמלון",
         "booking": "לא צוין",
-        "about": "פסטה בהרכבה לפי סוג ורוטב."
+        "about": "פסטה בהרכבה לפי סוג ורוטב. | לא ברשימה המעודכנת: הסניף לא אומת; ראו סניפי Balmes ו־Parlament."
       },
       "sourceLinks": [
         {
@@ -3496,38 +3581,39 @@
         "illustrative": true,
         "nearbyPhoto": false
       },
-      "planning": {
-        "visitMinutes": 60,
-        "travelFromHotelMinutes": 20,
-        "travelEstimateMode": "transit estimate",
-        "indoor": true,
-        "childFriendly": true,
-        "hills": false,
-        "stairs": false,
-        "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
-      }
+      "excludedFromRecommendations": true
     },
     "45": {
       "title": "Granja La Pallaresa",
-      "meta": [],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Granja+La+Pallaresa+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Granja%20La%20Pallaresa%20Carrer%20de%20Petritxol%2011%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Granja%20La%20Pallaresa%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Granja%20La%20Pallaresa%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
         ]
       ],
       "text": "Carrer de Petritxol 11 · 5–6 דקות. בית קפה ותיק עם ישיבה, צ׳ורוס ושוקולד סמיך, ~€5–8. שעות לתכנון 09:00–13:00, 16:00–21:00. בחירה ראשונה להפסקה משפחתית",
       "fields": {
         "address": "Carrer de Petritxol 11",
-        "hours": "09:00–13:00, 16:00–21:00 לתכנון",
-        "price": "כ־€5–8",
-        "duration": "הפסקת קפה",
-        "access": "5–6 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "בית קפה ותיק עם ישיבה וצ׳ורוס ושוקולד סמיך. בחירה ראשונה למשפחה."
+        "hours": "09:00–13:00; 16:00–21:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€5–8 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "5–6 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "בית קפה מסורתי עם ישיבה; מתאים למשפחה.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "המלצת משפחה באתר למטייל; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3538,7 +3624,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3566,37 +3652,53 @@
         "mode": "walk"
       },
       "planning": {
-        "visitMinutes": 35,
-        "travelFromHotelMinutes": 5,
-        "travelEstimateMode": "walking route",
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 6,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "mapQuery": "Granja La Pallaresa Carrer de Petritxol 11",
+      "walkEstimate": {
+        "min": 5,
+        "max": 6
       }
     },
     "46": {
       "title": "Granja Dulcinea",
-      "meta": [],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Granja+Dulcinea+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Granja%20Dulcinea%20Carrer%20de%20Petritxol%202%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Granja%20Dulcinea%20Barcelona%20menu%20opening%20hours"
         ]
       ],
       "text": "Carrer de Petritxol 2 · 5–6 דקות. בית קפה מסורתי עם צ׳ורוס ושוקולד; ~€5–9. ישיבה נוחה יחסית, שעות לבדוק",
       "fields": {
         "address": "Carrer de Petritxol 2",
-        "hours": "לבדוק",
-        "price": "כ־€5–9",
-        "duration": "הפסקת קפה",
-        "access": "5–6 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "בית קפה מסורתי עם צ׳ורוס ושוקולד וישיבה."
+        "hours": "09:00–13:00; 16:30–20:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€5–8 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "5–7 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "בית קפה ותיק; ביקורות על שירות וטריות פחות עקביות.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3607,7 +3709,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3635,37 +3737,57 @@
         "mode": "walk"
       },
       "planning": {
-        "visitMinutes": 35,
-        "travelFromHotelMinutes": 6,
-        "travelEstimateMode": "walking route",
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 7,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "mapQuery": "Granja Dulcinea Carrer de Petritxol 2",
+      "walkEstimate": {
+        "min": 5,
+        "max": 7
       }
     },
     "47": {
       "title": "Xurreria Laietana",
-      "meta": [],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Xurreria%20Laietana%20Via%20Laietana%2046%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Xurreria%20Laietana%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Xurreria%20Laietana%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
         ]
       ],
       "text": "Via Laietana 46 · 10–13 דקות. צ׳ורוס טרי ושוקולד, ~€5–6. מקום קטן, מתאים לנשנוש מהיר; שעות לתכנון 07:00–21:30",
       "fields": {
         "address": "Via Laietana 46",
-        "hours": "07:00–21:30 לתכנון",
-        "price": "כ־€5–6",
-        "duration": "נשנוש מהיר",
-        "access": "10–13 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "צ׳ורוס טרי ושוקולד; מקום קטן."
+        "hours": "07:00–21:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€5–7 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "10–13 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "צ׳ורוס טרי ושוקולד סמיך; כ־€5.20 לפי דיווח לקוחות.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "למטייל ומדריכים בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3676,7 +3798,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3705,36 +3827,52 @@
       },
       "planning": {
         "visitMinutes": 30,
-        "travelFromHotelMinutes": 10,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 13,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "mapQuery": "Xurreria Laietana Via Laietana 46",
+      "walkEstimate": {
+        "min": 10,
+        "max": 13
       }
     },
     "48": {
       "title": "Xurreria Manuel San Román",
-      "meta": [],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
       "links": [
         [
-          "מפה",
-          "https://www.google.com/maps/search/?api=1&query=Xurreria+Manuel+San+Roman+Barcelona"
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Xurreria%20Manuel%20San%20Rom%C3%A1n%20Carrer%20dels%20Banys%20Nous%208%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Xurreria%20Manuel%20San%20Rom%C3%A1n%20Barcelona%20menu%20opening%20hours"
         ]
       ],
       "text": "Carrer dels Banys Nous 8 · 7–9 דקות. צ׳ורוס קלאסי וממולא, ~€3–6; טייק אוויי בעיקר, שעות לתכנון 08:15–22:00",
       "fields": {
         "address": "Carrer dels Banys Nous 8",
-        "hours": "08:15–22:00 לתכנון",
-        "price": "כ־€3–6",
-        "duration": "נשנוש מהיר",
-        "access": "7–9 דקות מהמלון",
-        "booking": "לא צוין",
-        "about": "צ׳ורוס קלאסי וממולא, בעיקר טייק אוויי."
+        "hours": "08:15–22:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€3–7 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "7–9 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "צ׳ורוס רגיל וממולא; בעיקר לקחת.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
       "sourceLinks": [
         {
@@ -3745,7 +3883,7 @@
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
-        "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
       "image": {
@@ -3774,16 +3912,23 @@
       },
       "planning": {
         "visitMinutes": 30,
-        "travelFromHotelMinutes": 8,
-        "travelEstimateMode": "walking route",
+        "travelFromHotelMinutes": 9,
+        "travelEstimateMode": "estimate",
         "indoor": true,
         "childFriendly": true,
         "hills": false,
         "stairs": false,
         "freeOption": false,
-        "effort": "low",
-        "source": "הערכת תכנון על בסיס המדריך המקורי; אינה נתון רשמי",
-        "verifiedOn": null
+        "effort": "low"
+      },
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "mapQuery": "Xurreria Manuel San Román Carrer dels Banys Nous 8",
+      "walkEstimate": {
+        "min": 7,
+        "max": 9
       }
     },
     "49": {
@@ -3848,6 +3993,1471 @@
         "checkedOn": null,
         "source": "המדריך המקורי שסופק לפרויקט, 29.11.2026",
         "verifiedFields": []
+      }
+    },
+    "53": {
+      "title": "Pasta Market",
+      "foodType": "פסטה",
+      "foodTags": [
+        "פסטה"
+      ],
+      "meta": [
+        "פסטה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Pasta%20Market%20La%20Rambla%2077%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Pasta%20Market%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Pasta%20Market%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ],
+        [
+          "אתר ותפריט",
+          "https://pasta-market.com/"
+        ]
+      ],
+      "fields": {
+        "address": "La Rambla 77",
+        "hours": "13:00–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–16 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "5–7 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פסטה בהרכבה לפי סוג ורוטב; מתאים לילדים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריך WeWalk בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Pasta Market La Rambla 77",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 5,
+        "max": 7
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 7,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-44.webp",
+        "thumbnail": "./images/places/item-44-thumb.webp",
+        "creditKey": "item-44",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "54": {
+      "title": "Macchina Pasta Bar – Balmes",
+      "foodType": "פסטה",
+      "foodTags": [
+        "פסטה"
+      ],
+      "meta": [
+        "פסטה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Macchina%20Pasta%20Bar%20%E2%80%93%20Balmes%20Carrer%20de%20Balmes%2012%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Macchina%20Pasta%20Bar%20%E2%80%93%20Balmes%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Macchina%20Pasta%20Bar%20%E2%80%93%20Balmes%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de Balmes 12",
+        "hours": "12:00–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€8–15 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פסטה בהרכבה עצמית.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Macchina Pasta Bar – Balmes Carrer de Balmes 12",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 8,
+        "max": 10
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-44.webp",
+        "thumbnail": "./images/places/item-44-thumb.webp",
+        "creditKey": "item-44",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "55": {
+      "title": "Le Romane",
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Le%20Romane%20Carrer%20de%20Muntaner%20103%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Le%20Romane%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de Muntaner 103",
+        "hours": "13:00–00:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€15–25 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצה רומאית לחלוקה, פסטות וקינוחים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Le Romane Carrer de Muntaner 103",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 20,
+        "max": 25
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-38",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "56": {
+      "title": "Buon Appetito",
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Buon%20Appetito%20Avinguda%20del%20Marqu%C3%A8s%20de%20l%E2%80%99Argentera%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Buon%20Appetito%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Avinguda del Marquès de l’Argentera",
+        "hours": "13:00–16:00; 20:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€15–25 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצות ופסטות ליד אל בורן; מספר בית לא אומת.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Buon Appetito Avinguda del Marquès de l’Argentera",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 20,
+        "max": 25
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-38",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "57": {
+      "title": "Gusto",
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה",
+        "פסטה"
+      ],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Gusto%20Carrer%20del%20Rossell%C3%B3%20108%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Gusto%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer del Rosselló 108",
+        "hours": "12:30–16:30; 19:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€15–25 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "25–30 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פיצה בתנור עצים ופסטות טריות.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Gusto Carrer del Rosselló 108",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 25,
+        "max": 30
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 30,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-38",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "58": {
+      "title": "Macchina Pasta Bar – Parlament",
+      "foodType": "פסטה",
+      "foodTags": [
+        "פסטה"
+      ],
+      "meta": [
+        "פסטה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Macchina%20Pasta%20Bar%20%E2%80%93%20Parlament%20Carrer%20del%20Parlament%201%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Macchina%20Pasta%20Bar%20%E2%80%93%20Parlament%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer del Parlament 1",
+        "hours": "12:30–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€8–15 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "18–22 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "פסטה בהרכבה באזור סנט אנטוני.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Macchina Pasta Bar – Parlament Carrer del Parlament 1",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 18,
+        "max": 22
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-44.webp",
+        "thumbnail": "./images/places/item-44-thumb.webp",
+        "creditKey": "item-44",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "59": {
+      "title": "Buenos Aires Grill",
+      "foodType": "בשרים",
+      "foodTags": [
+        "בשרים"
+      ],
+      "meta": [
+        "בשרים",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Buenos%20Aires%20Grill%20Carrer%20de%20Val%C3%A8ncia%20189%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Buenos%20Aires%20Grill%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Buenos%20Aires%20Grill%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de València 189",
+        "hours": "13:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€25–45 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "סטייקים ובקר על הגריל בסגנון ארגנטינאי.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Buenos Aires Grill Carrer de València 189",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 20,
+        "max": 25
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "60": {
+      "title": "Patagonia Beef & Wine",
+      "foodType": "בשרים",
+      "foodTags": [
+        "בשרים"
+      ],
+      "meta": [
+        "בשרים",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Patagonia%20Beef%20%26%20Wine%20Gran%20Via%20de%20les%20Corts%20Catalanes%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Patagonia%20Beef%20%26%20Wine%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Patagonia%20Beef%20%26%20Wine%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Gran Via de les Corts Catalanes (יש לאמת מספר)",
+        "hours": "13:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€37 ומעלה לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "18–22 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "מסעדת סטייקים; תפריט Patagonia כ־€37 לפי המחקר הקודם.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Patagonia Beef & Wine Gran Via de les Corts Catalanes",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 18,
+        "max": 22
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "61": {
+      "title": "The Burger Road – Raval",
+      "foodType": "המבורגר",
+      "foodTags": [
+        "המבורגר"
+      ],
+      "meta": [
+        "המבורגר",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=The%20Burger%20Road%20%E2%80%93%20Raval%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=The%20Burger%20Road%20%E2%80%93%20Raval%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Raval (כתובת מדויקת במפה; לא אומתה)",
+        "hours": "11:00–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–17 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "4–6 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "בקר ועוף, צ׳יפס וטורטיות. לפי המחקר הקודם בשר חלאל; לבדוק במקום.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "The Burger Road – Raval",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 4,
+        "max": 6
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 6,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-42",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "62": {
+      "title": "Hideout Burger",
+      "foodType": "המבורגר",
+      "foodTags": [
+        "המבורגר"
+      ],
+      "meta": [
+        "המבורגר",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Hideout%20Burger%20Carrer%20del%20Consell%20de%20Cent%20242%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Hideout%20Burger%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer del Consell de Cent 242",
+        "hours": "13:00–23:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€12–20 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "17–22 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "סמאש בורגר וצ׳יפס.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Hideout Burger Carrer del Consell de Cent 242",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 17,
+        "max": 22
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-42",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "63": {
+      "title": "The Burger Maker",
+      "foodType": "המבורגר",
+      "foodTags": [
+        "המבורגר"
+      ],
+      "meta": [
+        "המבורגר",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=The%20Burger%20Maker%20Via%20Laietana%2012%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=The%20Burger%20Maker%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Via Laietana 12",
+        "hours": "12:00–03:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–18 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "15–18 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "בקר, עוף, כנפיים ומילקשייקים; לפי המחקר הקודם חלאל. אפשרות לילה.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "The Burger Maker Via Laietana 12",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 15,
+        "max": 18
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 18,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-42",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "64": {
+      "title": "True Burgers",
+      "foodType": "המבורגר",
+      "foodTags": [
+        "המבורגר"
+      ],
+      "meta": [
+        "המבורגר",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=True%20Burgers%20Carrer%20de%20Muntaner%2092%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=True%20Burgers%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de Muntaner 92",
+        "hours": "10:00–16:00; 19:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€12–20 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "המבורגרים ורטבים ביתיים; בסיס ביקורות קטן יחסית.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "True Burgers Carrer de Muntaner 92",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 20,
+        "max": 25
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 25,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-42.webp",
+        "thumbnail": "./images/places/item-42-thumb.webp",
+        "creditKey": "item-42",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "65": {
+      "title": "Honest Greens – La Rambla",
+      "foodType": "אוכל טרי",
+      "foodTags": [
+        "אוכל טרי"
+      ],
+      "meta": [
+        "אוכל טרי",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Honest%20Greens%20%E2%80%93%20La%20Rambla%20La%20Rambla%20109%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Honest%20Greens%20%E2%80%93%20La%20Rambla%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "La Rambla 109",
+        "hours": "08:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–18 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "2–4 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "קערות ירקות וחלבונים, ארוחה בהרכבה.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Honest Greens – La Rambla La Rambla 109",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 2,
+        "max": 4
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 4,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "66": {
+      "title": "Honest Greens – Rambla Catalunya",
+      "foodType": "אוכל טרי",
+      "foodTags": [
+        "אוכל טרי"
+      ],
+      "meta": [
+        "אוכל טרי",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Honest%20Greens%20%E2%80%93%20Rambla%20Catalunya%20Rambla%20de%20Catalunya%203%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Honest%20Greens%20%E2%80%93%20Rambla%20Catalunya%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Honest%20Greens%20%E2%80%93%20Rambla%20Catalunya%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Rambla de Catalunya 3",
+        "hours": "08:30–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€10–18 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "9–12 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "ארוחות קלות וירקות עם חלבונים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Honest Greens – Rambla Catalunya Rambla de Catalunya 3",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 9,
+        "max": 12
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 12,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "67": {
+      "title": "Luigi Ristorante",
+      "foodType": "פיצה",
+      "foodTags": [
+        "פיצה"
+      ],
+      "meta": [
+        "פיצה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Luigi%20Ristorante%20Via%20Laietana%2041%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Luigi%20Ristorante%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Luigi%20Ristorante%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Via Laietana 41",
+        "hours": "12:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€15–25 לאדם (הערכה)",
+        "duration": "45–75 דקות",
+        "access": "10–13 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "תפריט איטלקי מגוון; במחקר הקודם דירוג ברף המינימום.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "המלצה באתר למטייל; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Luigi Ristorante Via Laietana 41",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 10,
+        "max": 13
+      },
+      "planning": {
+        "visitMinutes": 60,
+        "travelFromHotelMinutes": 13,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-38.webp",
+        "thumbnail": "./images/places/item-38-thumb.webp",
+        "creditKey": "item-38",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "68": {
+      "title": "Masia de Sabor Churreria",
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Masia%20de%20Sabor%20Churreria%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Masia%20de%20Sabor%20Churreria%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Barcelona (כתובת מדויקת במפה; לא אומתה)",
+        "hours": "13:00–23:00; רביעי מ־13:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€5–10 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "9–12 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "צ׳ורוס עם גלידה ושוקולד וקינוחים יצירתיים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Masia de Sabor Churreria",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 9,
+        "max": 12
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 12,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-45.webp",
+        "thumbnail": "./images/places/item-45-thumb.webp",
+        "creditKey": "item-45",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "69": {
+      "title": "Be Chocolat – Gòtic",
+      "foodType": "צ׳ורוס",
+      "foodTags": [
+        "צ׳ורוס"
+      ],
+      "meta": [
+        "צ׳ורוס",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Be%20Chocolat%20%E2%80%93%20G%C3%B2tic%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Be%20Chocolat%20%E2%80%93%20G%C3%B2tic%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Barri Gòtic (כתובת מדויקת במפה; לא אומתה)",
+        "hours": "11:30–21:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€5–9 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "6–8 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "שוקולד וצ׳ורוס לפי הזמנה; בעיקר לקחת.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Be Chocolat – Gòtic",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 6,
+        "max": 8
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 8,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": "",
+      "image": {
+        "src": "./images/places/item-45.webp",
+        "thumbnail": "./images/places/item-45-thumb.webp",
+        "creditKey": "item-45",
+        "illustrative": true,
+        "nearbyPhoto": false
+      }
+    },
+    "70": {
+      "title": "Anita Gelato",
+      "foodType": "גלידה",
+      "foodTags": [
+        "גלידה"
+      ],
+      "meta": [
+        "גלידה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Anita%20Gelato%20Carrer%20de%20Ferran%204%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Anita%20Gelato%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de Ferran 4",
+        "hours": "10:00–01:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€4–8 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "גלידה, תוספות וקינוחים; אפשרות מאוחרת.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Anita Gelato Carrer de Ferran 4",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 8,
+        "max": 10
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "71": {
+      "title": "OGGI Gelato",
+      "foodType": "גלידה",
+      "foodTags": [
+        "גלידה"
+      ],
+      "meta": [
+        "גלידה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=OGGI%20Gelato%20Carrer%20Comtal%2015%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=OGGI%20Gelato%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer Comtal 15",
+        "hours": "11:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€4–7 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "גלידה איטלקית במרקם קרמי.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "OGGI Gelato Carrer Comtal 15",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 8,
+        "max": 10
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 10,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "72": {
+      "title": "Mannà Gelats",
+      "foodType": "גלידה",
+      "foodTags": [
+        "גלידה"
+      ],
+      "meta": [
+        "גלידה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Mann%C3%A0%20Gelats%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Mann%C3%A0%20Gelats%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Barcelona (כתובת מדויקת במפה; לא אומתה)",
+        "hours": "14:00–21:30; רביעי עד 20:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€3.50–7 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "6–8 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "גלידה בעבודת יד וסורבה; פיסטוק מומלץ.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Mannà Gelats",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 6,
+        "max": 8
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 8,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "73": {
+      "title": "Amorino",
+      "foodType": "גלידה",
+      "foodTags": [
+        "גלידה"
+      ],
+      "meta": [
+        "גלידה",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Amorino%20Carrer%20de%20Portaferrissa%207%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Amorino%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Amorino%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de Portaferrissa 7",
+        "hours": "12:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€4–9 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "4–5 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "גלידה בצורת פרח, קרפים ומקרונים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "למטייל – המלצה על הרשת; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Amorino Carrer de Portaferrissa 7",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 4,
+        "max": 5
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 5,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "74": {
+      "title": "Pastisseria Hofmann",
+      "foodType": "קינוחים",
+      "foodTags": [
+        "קינוחים"
+      ],
+      "meta": [
+        "קינוחים",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Pastisseria%20Hofmann%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Pastisseria%20Hofmann%20Barcelona%20menu%20opening%20hours"
+        ],
+        [
+          "חיפוש המלצות בעברית",
+          "https://www.google.com/search?q=Pastisseria%20Hofmann%20%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94%20%D7%94%D7%9E%D7%9C%D7%A6%D7%95%D7%AA"
+        ]
+      ],
+      "fields": {
+        "address": "El Born (כתובת מדויקת במפה; לא אומתה)",
+        "hours": "09:00–20:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€4–9 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "17–22 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "קונדיטוריה ידועה; קרואסון מסקרפונה.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "ynet – כתבת אוכל; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Pastisseria Hofmann",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 17,
+        "max": 22
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 22,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "75": {
+      "title": "Bubó",
+      "foodType": "קינוחים",
+      "foodTags": [
+        "קינוחים"
+      ],
+      "meta": [
+        "קינוחים",
+        "מחיר ושעות להערכה"
+      ],
+      "links": [
+        [
+          "מיקום וביקורות בגוגל מפות",
+          "https://www.google.com/maps/search/?api=1&query=Bub%C3%B3%20Carrer%20de%20les%20Caputxes%2010%20Barcelona%20Spain"
+        ],
+        [
+          "חיפוש תפריט ושעות עדכניות",
+          "https://www.google.com/search?q=Bub%C3%B3%20Barcelona%20menu%20opening%20hours"
+        ]
+      ],
+      "fields": {
+        "address": "Carrer de les Caputxes 10",
+        "hours": "09:00–20:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
+        "price": "€6–12 לאדם (הערכה)",
+        "duration": "20–40 דקות",
+        "access": "17–20 דקות הליכה מהמלון (הערכה)",
+        "booking": "לא אומת; לבדוק אם רוצים להזמין",
+        "about": "עוגות אישיות, שוקולד וקינוחים מעוצבים.",
+        "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
+        "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
+      },
+      "mapQuery": "Bubó Carrer de les Caputxes 10",
+      "verification": {
+        "status": "not_verified",
+        "checkedOn": null,
+        "source": "מחקר האוכל בשיחה; לא אומת מחדש",
+        "verifiedFields": []
+      },
+      "walkEstimate": {
+        "min": 17,
+        "max": 20
+      },
+      "planning": {
+        "visitMinutes": 30,
+        "travelFromHotelMinutes": 20,
+        "travelEstimateMode": "estimate",
+        "indoor": true,
+        "childFriendly": true,
+        "hills": false,
+        "stairs": false,
+        "freeOption": false,
+        "effort": "low"
+      },
+      "text": ""
+    },
+    "76": {
+      "title": "Aerobús – משדה התעופה ולשדה",
+      "meta": [
+        "A1 / A2",
+        "24 שעות ביממה"
+      ],
+      "fields": {
+        "address": "T1 קומה 0 (נחיתות) / Plaça Catalunya מול El Corte Inglés",
+        "hours": "24/7, כל השנה; בלילה בדרך כלל 10–20 דקות (בדקו לוח חי)",
+        "price": "€7.75 לכיוון לאדם; €13.30 הלוך ושוב. לשלושה: €23.25 לכיוון או €39.90 הלוך ושוב.",
+        "duration": "כ־30–35 דקות נסיעה + כ־6–9 דקות הליכה למלון (הערכה)",
+        "access": "6.12: נחיתה 22:00, יציאה משוערת 23:00 או מאוחר יותר. T1: A1; T2: A2. עקבו אחר Bus/Aerobús. יורדים בתחנה הסופית Plaça Catalunya. לכיוון המלון: הרמבלה ואז Pintor Fortuny 13.",
+        "booking": "לא חובה; אשראי באוטובוס או במכונה. אפשר לקנות הלוך ושוב ולשמור QR.",
+        "about": "10.12 בבוקר: חוזרים לתחנת Aerobús בכיכר קטלוניה, בוחרים A1 ל־T1 או A2 ל־T2 לפי כרטיס הטיסה. בדרך לשדה: Sepúlveda, Espanya, טרמינל. מומלץ לתכנן הגעה לשדה 3 שעות לפני הטיסה, ולהוסיף כשעה לנסיעה והמתנה. ארקיע בהפעלת Electra צפויה ב־T1 אך יש לוודא לפי מספר הטיסה.",
+        "diet": "",
+        "review": ""
+      },
+      "links": [
+        [
+          "אתר רשמי ורכישת כרטיסים",
+          "https://aerobusbarcelona.es/en/"
+        ],
+        [
+          "מחירים",
+          "https://aerobusbarcelona.es/en/rates/"
+        ],
+        [
+          "לוחות זמנים ומידע חי",
+          "https://aerobusbarcelona.es/en/lines-stops-and-schedules/"
+        ],
+        [
+          "קו A1 מהשדה",
+          "https://aerobusbarcelona.es/en/lines-stops-and-schedules/a1-line-return/"
+        ],
+        [
+          "שאלות ותשלום",
+          "https://aerobusbarcelona.es/en/faqs/"
+        ],
+        [
+          "תחנת T1 במפה",
+          "https://www.google.com/maps/search/?api=1&query=Aerobus%20Terminal%201%20Airport%20Barcelona%20Spain"
+        ],
+        [
+          "תחנת T2 במפה",
+          "https://www.google.com/maps/search/?api=1&query=Aerobus%20Terminal%202B%20Airport%20Barcelona%20Spain"
+        ],
+        [
+          "תחנת כיכר קטלוניה",
+          "https://www.google.com/maps/search/?api=1&query=Aerobus%20Pla%C3%A7a%20Catalunya%20Barcelona%20Spain"
+        ],
+        [
+          "הליכה מהתחנה למלון",
+          "https://www.google.com/maps/dir/?api=1&origin=Aerobus%20Pla%C3%A7a%20Catalunya%20Barcelona&destination=Hotel%20Silken%20Ramblas%20Barcelona&travelmode=walking"
+        ],
+        [
+          "הליכה מהמלון לתחנה",
+          "https://www.google.com/maps/dir/?api=1&origin=Hotel%20Silken%20Ramblas%20Barcelona&destination=Aerobus%20Pla%C3%A7a%20Catalunya%20Barcelona&travelmode=walking"
+        ]
+      ],
+      "mapQuery": "Aerobus Plaça Catalunya",
+      "verification": {
+        "status": "partial",
+        "checkedOn": "2026-11-30",
+        "source": "https://aerobusbarcelona.es/en/",
+        "verifiedFields": [
+          "price",
+          "hours"
+        ]
       }
     }
   },
@@ -5385,5 +6995,136 @@
     "source": "https://www.fcbarcelona.com/en/football/first-team/schedule",
     "matchDayGuide": "https://www.fcbarcelona.com/en/club/getting-here/spotify-camp-nou/match-day",
     "museumId": "8"
-  }
+  },
+  "airportId": "76",
+  "foodIds": [
+    38,
+    40,
+    53,
+    54,
+    55,
+    41,
+    39,
+    56,
+    57,
+    58,
+    43,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    47,
+    45,
+    48,
+    68,
+    69,
+    46,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "sweetIds": [
+    47,
+    45,
+    48,
+    68,
+    69,
+    46,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "dictionary": [
+    [
+      "Ternera / vacuno",
+      "בקר"
+    ],
+    [
+      "Pollo",
+      "עוף"
+    ],
+    [
+      "Cordero",
+      "כבש"
+    ],
+    [
+      "Cerdo / puerco",
+      "חזיר"
+    ],
+    [
+      "Jamón",
+      "לרוב שינקן מחזיר"
+    ],
+    [
+      "Bacon / panceta",
+      "בייקון"
+    ],
+    [
+      "Chorizo",
+      "לרוב נקניק חזיר"
+    ],
+    [
+      "Pescado",
+      "דגים"
+    ],
+    [
+      "Mariscos",
+      "פירות ים"
+    ],
+    [
+      "Anchoas",
+      "אנשובי"
+    ],
+    [
+      "Manteca de cerdo",
+      "שומן חזיר"
+    ],
+    [
+      "Sin cerdo",
+      "ללא חזיר"
+    ],
+    [
+      "Bien hecho",
+      "עשוי היטב"
+    ],
+    [
+      "Carne picada",
+      "בשר טחון – לברר סוג"
+    ],
+    [
+      "Salsa boloñesa",
+      "רוטב בולונז – לברר אם מכיל חזיר"
+    ],
+    [
+      "Carbonara",
+      "לרוב מכילה בשר חזיר"
+    ],
+    [
+      "Queso",
+      "גבינה"
+    ],
+    [
+      "Tomate",
+      "עגבנייה"
+    ],
+    [
+      "Vegetariano",
+      "צמחוני"
+    ],
+    [
+      "Caldo",
+      "ציר – לברר מרכיבים"
+    ]
+  ]
 }
