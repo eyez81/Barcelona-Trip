@@ -3496,7 +3496,7 @@
         "hours": "12:30–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€12–20 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "10–13 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־10 דקות הליכה מהמלון במסלול הולכי רגל (719 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "המבורגר בקר, עוף וצ׳יפס. לבקש ללא בייקון.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -3538,9 +3538,21 @@
         "המבורגר"
       ],
       "mapQuery": "La Central Burgers – Via Laietana Via Laietana 45",
-      "walkEstimate": {
-        "min": 10,
-        "max": 13
+      "coordinates": [
+        41.386686,
+        2.1749567
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/4714763277",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 10,
+        "meters": 719,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1749567,41.386686?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "44": {
@@ -4028,7 +4040,7 @@
         "hours": "13:00–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€10–16 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "5–7 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־5 דקות הליכה מהמלון במסלול הולכי רגל (362 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "פסטה בהרכבה לפי סוג ורוטב; מתאים לילדים.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4040,10 +4052,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 5,
-        "max": 7
       },
       "planning": {
         "visitMinutes": 60,
@@ -4063,6 +4071,22 @@
         "creditKey": "item-44",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3813931,
+        2.1728216
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/7284578514",
+        "precision": "address"
+      },
+      "walkFromHotel": {
+        "minutes": 5,
+        "meters": 362,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1728216,41.3813931?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "54": {
@@ -4094,7 +4118,7 @@
         "hours": "12:00–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€8–15 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־8 דקות הליכה מהמלון במסלול הולכי רגל (547 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "פסטה בהרכבה עצמית.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4106,10 +4130,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 8,
-        "max": 10
       },
       "planning": {
         "visitMinutes": 60,
@@ -4129,6 +4149,22 @@
         "creditKey": "item-44",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3864545,
+        2.1666834
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/1083144030",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 547,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1666834,41.3864545?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "55": {
@@ -4157,7 +4193,7 @@
         "hours": "13:00–00:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€15–25 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־21 דקות הליכה מהמלון במסלול הולכי רגל (1573 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "פיצה רומאית לחלוקה, פסטות וקינוחים.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4169,10 +4205,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 20,
-        "max": 25
       },
       "planning": {
         "visitMinutes": 60,
@@ -4192,6 +4224,22 @@
         "creditKey": "item-38",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3887973,
+        2.1563315
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/1771477963",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 21,
+        "meters": 1573,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1563315,41.3887973?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "56": {
@@ -4283,7 +4331,7 @@
         "hours": "12:30–16:30; 19:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€15–25 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "25–30 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־29 דקות הליכה מהמלון במסלול הולכי רגל (2152 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "פיצה בתנור עצים ופסטות טריות.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4295,10 +4343,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 25,
-        "max": 30
       },
       "planning": {
         "visitMinutes": 60,
@@ -4318,6 +4362,22 @@
         "creditKey": "item-38",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3882678,
+        2.1509375
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/1508521892",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 29,
+        "meters": 2152,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1509375,41.3882678?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "58": {
@@ -4345,7 +4405,7 @@
         "hours": "12:30–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€8–15 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "18–22 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־17 דקות הליכה מהמלון במסלול הולכי רגל (1250 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "פסטה בהרכבה באזור סנט אנטוני.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4357,10 +4417,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 18,
-        "max": 22
       },
       "planning": {
         "visitMinutes": 60,
@@ -4380,6 +4436,22 @@
         "creditKey": "item-44",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3754794,
+        2.1610292
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/4668742389",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 17,
+        "meters": 1250,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1610292,41.3754794?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "59": {
@@ -4411,7 +4483,7 @@
         "hours": "13:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€25–45 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־19 דקות הליכה מהמלון במסלול הולכי רגל (1370 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "סטייקים ובקר על הגריל בסגנון ארגנטינאי.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4424,10 +4496,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 20,
-        "max": 25
-      },
       "planning": {
         "visitMinutes": 60,
         "travelFromHotelMinutes": 25,
@@ -4439,7 +4507,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3893514,
+        2.1586869
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/12154393969",
+        "precision": "address"
+      },
+      "walkFromHotel": {
+        "minutes": 19,
+        "meters": 1370,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1586869,41.3893514?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "60": {
       "title": "Patagonia Beef & Wine",
@@ -4466,26 +4550,22 @@
         ]
       ],
       "fields": {
-        "address": "Gran Via de les Corts Catalanes (יש לאמת מספר)",
+        "address": "Gran Via de les Corts Catalanes 660",
         "hours": "13:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€37 ומעלה לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "18–22 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־16 דקות הליכה מהמלון במסלול הולכי רגל (1139 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "מסעדת סטייקים; תפריט Patagonia כ־€37 לפי המחקר הקודם.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
         "review": "מדריכי תיירות בעברית; מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
-      "mapQuery": "Patagonia Beef & Wine Gran Via de les Corts Catalanes",
+      "mapQuery": "Patagonia Beef & Wine Gran Via 660 Barcelona",
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 18,
-        "max": 22
       },
       "planning": {
         "visitMinutes": 60,
@@ -4498,7 +4578,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3911199,
+        2.170955
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/819552786",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 16,
+        "meters": 1139,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.170955,41.3911199?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "61": {
       "title": "The Burger Road – Raval",
@@ -4587,7 +4683,7 @@
         "hours": "13:00–23:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€12–20 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "17–22 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־15 דקות הליכה מהמלון במסלול הולכי רגל (1120 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "סמאש בורגר וצ׳יפס.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4599,10 +4695,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 17,
-        "max": 22
       },
       "planning": {
         "visitMinutes": 60,
@@ -4622,6 +4714,22 @@
         "creditKey": "item-42",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3868221,
+        2.1602683
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/11309477018",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 15,
+        "meters": 1120,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1602683,41.3868221?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "63": {
@@ -4649,7 +4757,7 @@
         "hours": "12:00–03:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€10–18 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "15–18 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־15 דקות הליכה מהמלון במסלול הולכי רגל (1116 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "בקר, עוף, כנפיים ומילקשייקים; לפי המחקר הקודם חלאל. אפשרות לילה.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4661,10 +4769,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 15,
-        "max": 18
       },
       "planning": {
         "visitMinutes": 60,
@@ -4684,6 +4788,22 @@
         "creditKey": "item-42",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.383029,
+        2.1801992
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/5151532723",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 15,
+        "meters": 1116,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1801992,41.383029?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "64": {
@@ -4711,7 +4831,7 @@
         "hours": "10:00–16:00; 19:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€12–20 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "20–25 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־20 דקות הליכה מהמלון במסלול הולכי רגל (1482 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "המבורגרים ורטבים ביתיים; בסיס ביקורות קטן יחסית.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4723,10 +4843,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 20,
-        "max": 25
       },
       "planning": {
         "visitMinutes": 60,
@@ -4746,6 +4862,22 @@
         "creditKey": "item-42",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3884477,
+        2.15719
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/12154398468",
+        "precision": "address"
+      },
+      "walkFromHotel": {
+        "minutes": 20,
+        "meters": 1482,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.15719,41.3884477?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "65": {
@@ -4773,7 +4905,7 @@
         "hours": "08:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€10–18 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "2–4 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־2 דקות הליכה מהמלון במסלול הולכי רגל (112 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "קערות ירקות וחלבונים, ארוחה בהרכבה.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4786,10 +4918,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 2,
-        "max": 4
-      },
       "planning": {
         "visitMinutes": 60,
         "travelFromHotelMinutes": 4,
@@ -4801,7 +4929,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3835738,
+        2.1710953
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/824997347",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 2,
+        "meters": 112,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1710953,41.3835738?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "66": {
       "title": "Honest Greens – Rambla Catalunya",
@@ -4832,7 +4976,7 @@
         "hours": "08:30–23:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€10–18 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "9–12 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־9 דקות הליכה מהמלון במסלול הולכי רגל (662 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "ארוחות קלות וירקות עם חלבונים.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4845,10 +4989,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 9,
-        "max": 12
-      },
       "planning": {
         "visitMinutes": 60,
         "travelFromHotelMinutes": 12,
@@ -4860,7 +5000,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.387556,
+        2.1679623
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/8684414437",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 9,
+        "meters": 662,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1679623,41.387556?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "67": {
       "title": "Luigi Ristorante",
@@ -4891,7 +5047,7 @@
         "hours": "12:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€15–25 לאדם (הערכה)",
         "duration": "45–75 דקות",
-        "access": "10–13 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־10 דקות הליכה מהמלון במסלול הולכי רגל (703 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "תפריט איטלקי מגוון; במחקר הקודם דירוג ברף המינימום.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -4903,10 +5059,6 @@
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 10,
-        "max": 13
       },
       "planning": {
         "visitMinutes": 60,
@@ -4926,6 +5078,22 @@
         "creditKey": "item-38",
         "illustrative": true,
         "nearbyPhoto": false
+      },
+      "coordinates": [
+        41.3862659,
+        2.1753788
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/3270120640",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 10,
+        "meters": 703,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1753788,41.3862659?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
       }
     },
     "68": {
@@ -5077,7 +5245,7 @@
         "hours": "10:00–01:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€4–8 לאדם (הערכה)",
         "duration": "20–40 דקות",
-        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־8 דקות הליכה מהמלון במסלול הולכי רגל (565 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "גלידה, תוספות וקינוחים; אפשרות מאוחרת.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -5090,10 +5258,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 8,
-        "max": 10
-      },
       "planning": {
         "visitMinutes": 30,
         "travelFromHotelMinutes": 10,
@@ -5105,7 +5269,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3804094,
+        2.1744016
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/12064647160",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 565,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1744016,41.3804094?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "71": {
       "title": "OGGI Gelato",
@@ -5132,7 +5312,7 @@
         "hours": "11:00–00:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€4–7 לאדם (הערכה)",
         "duration": "20–40 דקות",
-        "access": "8–10 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־8 דקות הליכה מהמלון במסלול הולכי רגל (563 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "גלידה איטלקית במרקם קרמי.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -5145,10 +5325,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 8,
-        "max": 10
-      },
       "planning": {
         "visitMinutes": 30,
         "travelFromHotelMinutes": 10,
@@ -5160,7 +5336,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3865699,
+        2.1733829
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/12002317603",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 563,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1733829,41.3865699?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "72": {
       "title": "Mannà Gelats",
@@ -5183,26 +5375,22 @@
         ]
       ],
       "fields": {
-        "address": "Barcelona (כתובת מדויקת במפה; לא אומתה)",
+        "address": "Carrer dels Banys Nous 22",
         "hours": "14:00–21:30; רביעי עד 20:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€3.50–7 לאדם (הערכה)",
         "duration": "20–40 דקות",
-        "access": "6–8 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־8 דקות הליכה מהמלון במסלול הולכי רגל (592 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "גלידה בעבודת יד וסורבה; פיסטוק מומלץ.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
         "review": "מבוסס על המחקר הקודם. דירוג מספרי עדכני וניקיון לא אומתו מחדש."
       },
-      "mapQuery": "Mannà Gelats",
+      "mapQuery": "Mannà Gelats Banys Nous 22 Barcelona",
       "verification": {
         "status": "not_verified",
         "checkedOn": null,
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
-      },
-      "walkEstimate": {
-        "min": 6,
-        "max": 8
       },
       "planning": {
         "visitMinutes": 30,
@@ -5215,7 +5403,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.383077,
+        2.1745649
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/4844000854",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 8,
+        "meters": 592,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1745649,41.383077?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "73": {
       "title": "Amorino",
@@ -5246,7 +5450,7 @@
         "hours": "12:30–22:30 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€4–9 לאדם (הערכה)",
         "duration": "20–40 דקות",
-        "access": "4–5 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־5 דקות הליכה מהמלון במסלול הולכי רגל (314 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "גלידה בצורת פרח, קרפים ומקרונים.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -5259,10 +5463,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 4,
-        "max": 5
-      },
       "planning": {
         "visitMinutes": 30,
         "travelFromHotelMinutes": 5,
@@ -5274,7 +5474,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3833907,
+        2.1724912
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/5168232622",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 5,
+        "meters": 314,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1724912,41.3833907?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "74": {
       "title": "Pastisseria Hofmann",
@@ -5360,7 +5576,7 @@
         "hours": "09:00–20:00 (שעות רגילות להערכה; חג 8.12 לבדוק)",
         "price": "€6–12 לאדם (הערכה)",
         "duration": "20–40 דקות",
-        "access": "17–20 דקות הליכה מהמלון (הערכה)",
+        "access": "כ־17 דקות הליכה מהמלון במסלול הולכי רגל (1256 מ׳; הערכת תכנון)",
         "booking": "לא אומת; לבדוק אם רוצים להזמין",
         "about": "עוגות אישיות, שוקולד וקינוחים מעוצבים.",
         "diet": "לבקש ללא חזיר, דגים ופירות ים; אין אישור כשרות או הפרדה במטבח.",
@@ -5373,10 +5589,6 @@
         "source": "מחקר האוכל בשיחה; לא אומת מחדש",
         "verifiedFields": []
       },
-      "walkEstimate": {
-        "min": 17,
-        "max": 20
-      },
       "planning": {
         "visitMinutes": 30,
         "travelFromHotelMinutes": 20,
@@ -5388,7 +5600,23 @@
         "freeOption": false,
         "effort": "low"
       },
-      "text": ""
+      "text": "",
+      "coordinates": [
+        41.3831347,
+        2.1818463
+      ],
+      "locationVerification": {
+        "checkedOn": "2026-11-30",
+        "source": "https://www.openstreetmap.org/node/4406319896",
+        "precision": "business"
+      },
+      "walkFromHotel": {
+        "minutes": 17,
+        "meters": 1256,
+        "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/2.170047,41.3829722;2.1818463,41.3831347?overview=false",
+        "verifiedOn": "2026-11-30",
+        "mode": "walk"
+      }
     },
     "76": {
       "title": "Aerobús – משדה התעופה ולשדה",
