@@ -1,4 +1,4 @@
-const CACHE='barcelona-guide-v4';
+const CACHE='barcelona-guide-v5-food-airport';
 const CORE=['./','./index.html','./css/style.css','./js/app.js','./data/guide.json','./data/photos.json','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./assets/fonts/heebo-hebrew-400-normal.woff2','./assets/fonts/heebo-hebrew-700-normal.woff2','./vendor/leaflet.js','./vendor/leaflet.css','./vendor/images/marker-icon.png','./vendor/images/marker-shadow.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);await cache.addAll(CORE);
